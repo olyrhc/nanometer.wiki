@@ -6,6 +6,20 @@ Your *KORG nanoKONTROL2* first needs to be setup correctly in order for the nano
 
 When you open up the Kontrol Editor, it will first ask you to select a target device. If your nanoKONTROL2 is connected via USB, it should appear in the list. Click OK.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # Peak meter
 
 
