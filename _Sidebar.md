@@ -1,2 +1,2 @@
-[Setup and Installation](#setup-installation)
-[Peak Meter](#peak-meter)
+* [Setup and Installation](#setup-and-installation)
+* [Peak Meter](#peak-meter)
