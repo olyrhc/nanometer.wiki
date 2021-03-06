@@ -1,26 +1,135 @@
 Welcome to the nanometer wiki!
 
-# Setup and Installation
+# The peak meter function
+The KORG nanoKONTROL2 has 8 rows of Solo, Mute and Record buttons with lights. The nanometer-script
+triggers these lights on and off which gives the effect of two moving light-bars, or "peak meters" that
+react to the sound produced by FL Studio.
 
-Your *KORG nanoKONTROL2* first needs to be setup correctly in order for the nanometer-script to work. To do this, you must first download and install the Korg Kontrol Editor if you haven't done so already. It can be downloaded directly from KORG [here](https://www.korg.com/us/support/download/product/1/133/)
+The nanometer-script will automatically detect if the current audio-signal is Stereo or Mono.
+A stereo-signal will produce two light rows, one each on the Solo and Record-buttons, the former for
+the left channel and the latter for the right channel. A mono-signal will instead engage all three rows
+(Solo, Mute and Record) at the same time.
 
-When you open up the Kontrol Editor, it will first ask you to select a target device. If your nanoKONTROL2 is connected via USB, it should appear in the list. Click OK.
+The lights reacts to sound starting at -48dB and above. If the signal goes above 0dB (i.e. is "clipping"), the nanometer-script will indicate this by lighting up the last light in that row for approximately 3 seconds. This feature can be disabled with the "Clipping" option. Please refer to the config.
+
+By default, the peak meter function is always enabled and will react to any sound coming out of the Master-track. This can be changed with the "SelectedPeak" option. Please refer to the config for more peak meter options.
+
+# The Pause mode
+Pause mode automatically becomes active when FL Studio and the nanoKONTROL2 has been inactive for a period of at least 5 minutes. This can be changed with the "SleepTimer" option. Please refer to the config.
+
+In this mode, the SOLO, MUTE and RECORD buttons will light up randomly in intervals until either a button is pressed or the script detects some activity in FL Studio.
+
+# The transport-buttons
+
+The transport-buttons consists of REWIND, FORWARD, STOP, PLAY and RECORD. They will trigger the corresponding functions in FL Studio.
+
+The STOP button doubles as the loop-mode toggle switch. To change between Pattern/Song-mode; press and hold down the Stop-button for 1 second.
+
+Note: The RECORD-button will flash in sync to the tempo while recording.
+
+## Quick save
+
+Hold down CYCLE and press the RECORD button to save the current project in FL Studio. The RECORD button will quickly flash 3 times to indicate that the save was triggered.
+
+
+# Control modes
+
+The nanometer script currently has three individual control-modes: The mixer, the channelrack and the Playlist. At startup, the mixer mode is active. To switch mode, press the CYCLE button.
 
 
 
+# The Mixer
+
+The nanometer script gives you full control of all the insert tracks in the mixer including the master
+track. The nanoKONTROL2 has 8 control groups, each with it's own slider, knob and buttons for SOLO, MUTE and REC. At startup, the 8 control groups will control insert tracks 1 to 8.
+
+## Moving the controlled tracks
+
+The 8 insert tracks that are currently controlled by the nanoKONTROL2 are marked in green by default and has brackets around their names (please refer to the config). Press the PREV/NEXT MARKER buttons to move the controlled tracks left or right of their current position by 1 track for each press.
+
+You can also relocate all the controlled tracks anywhere in the mixer by clicking on the track you want to control and and then press the SET MARKER button. The whole group will then move to the track you selected.
+
+**Note:** The master track can be locked to the first control group with the "StickyMaster" option. Please refer to the config.
+
+## Selecting tracks
+
+Press the PREV/NEXT TRACK buttons to select the previous or next track in the mixer. By default, it steps through all the tracks in the mixer. You may change the "TrackRangeOnly" option to only step through the tracks within the current controlled group instead. Please refer to the config.
+
+## Sliders / Knobs
+
+The sliders and knobs on the nanoKONTROL2 controls the faders and the panning in the mixer. The default behaviour will instantly move the faders and panning in the mixer to the corresponding position of the physical slider/knob.
+
+**Notes:**
+
+1) The "PickupValues" option affects how the faders/knobs in FL Studio reacts to the physical sliders/knobs. Please refer to the config.
+
+2) Be aware that the colors of the controlled tracks in the mixer can interfere with your own color-scheme, particularly when saving a project while the mixer-mode is active. Please refer to the FAQ for more info on how to mitigate this problem.
+
+## SOLO and MUTE buttons
+
+The SOLO and MUTE buttons are used to toggle Solo/Mute for each of the 8 insert tracks in the controlled group. The buttons will be lit while the tracks in the control groups are soloed/muted. This only works while
+the peak meter is inactive.
+
+**Note:** The peak meter can be disabled permanently with the "PeakMeter" option. Please refer to the config.
+
+## REC button
+
+Press the REC button in each of the control groups to select the mixer track of that particular group. This behaviour can be changed with the "ArmedTracks" option to control the arm switch of each track instead. Please refer to the config.
 
 
 
+# The Channelrack
+
+**Note:** The nanometer script treats the channelrack functions as an individual mode. While the channelrack control mode is active, the mixer and playlist controls will be disabled. You can easily switch between the modes by pressing the CYCLE button.
+
+Select channel
+
+Pressing the PREV/NEXT MARKER buttons will step between the channels in the channelrack.
+
+## SOLO/MUTE channels
+
+The SOLO and MUTE buttons in the first control group will Solo/Mute the selected channel. The buttons will also light up to indicate if the selected channel is currently soloed or muted.
+
+Show plugin window
+
+Press SET MARKER to display the plugin window of the selected channel. Pressing it a second time will close the window.
+
+## Mixer Track Routing
+
+The knob in the first control group can be used change the mixer track routing of the currently selected channel. Turning the knob will scroll through the targeted tracks.
+
+Note: The default setting may cause the targeted tracks to "jump" when the physical knob is not aligned with the targeted track. This can be prevented by enabling the "PickupValues" option. Please refer to the config.
 
 
+# The Playlist / Pianoroll
 
+Note: The nanometer script treats the playlist functions as an individual mode. While the playlist control mode is active, the mixer and channelrack controls will be disabled. You can easily switch between the modes by pressing the CYCLE button.
 
+## Selecting patterns
 
+Press the PREV/NEXT TRACK buttons to step between patterns in the pattern panel / picker panel.
 
+## Open the Pianoroll
 
+Press SET MARKER to toggle the pianoroll window on or off.
 
+## Adding & deleting markers
 
-# Peak meter
+Hold down CYCLE and press SET MARKER to add a new marker at the current position in the playlist. If the current position already has a marker, it will be deleted instead.
+
+## Scrolling between markers
+
+Press the PREV/NEXT MARKER buttons to move the playhead between any markers present in the playlist. If there are no markers, the playhead will move to the previous or next bar instead.
+
+## Zooming horizontally and vertically in the playlist
+
+Move the slider in the first control group to zoom horizontally in/out of the playlist view. The slider in the second control group will zoom vertically.
+
+**Hint:** Both sliders can be moved simultaneously to zoom horizontally and vertically at the same time!
+
+## Adjust the tempo
+
+The knob in the first control group can be used to adjust the tempo from 80 to 206 BPM in 1 BPM steps. The range can be changed in the config. This function is also affected by the "PickupValues" option. Please refer to the config.
 
 
 
