@@ -22,5 +22,5 @@
 * [Open the Pianoroll](#open-the-pianoroll)
 * [Adding & deleting markers](#adding-&-deleting-markers)
 * [Scrolling between markers](#scrolling-between-markers)
-* [Zooming horizontally and vertically in the playlist](#zooming-horizontally-and-vertically-in-the-playlist)
+* [Zooming horizontally and vertically](#zooming-horizontally-and-vertically-in-the-playlist)
 * [Adjust the tempo](#adjust-the-tempo)
