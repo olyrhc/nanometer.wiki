@@ -1,4 +1,4 @@
-# Table of contents
+## Table of contents
 
 * [Setup and Installation](#setup-and-installation)
 * [Peak meter function](#peak-meter-function)
@@ -6,7 +6,7 @@
 * [Transport-buttons](#transport-buttons)
 * [Quick save](#quick-save)
 * [Control modes](#control-modes)
-* [The Mixer](#the-mixer)
+ * [The Mixer](#the-mixer)
 * [Moving the controlled tracks](#moving-the-controlled-tracks)
 * [Selecting tracks](#selecting-tracks)
 * [Sliders / Knobs](#sliders-/-knobs)
