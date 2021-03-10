@@ -52,7 +52,8 @@ You can also relocate all the controlled tracks anywhere in the mixer by clickin
 **Note:** The master track can be locked to the first control group with the "StickyMaster" option. Please refer to the config.
 
 ### Selecting tracks
-<img src="images/track_buttons.png" width="50%">
+<img src="images/track_buttons.png" width="10%">
+
 Press the PREV/NEXT TRACK buttons to select the previous or next track in the mixer. By default, it steps through all the tracks in the mixer. You may change the "TrackRangeOnly" option to only step through the tracks within the current controlled group instead. Please refer to the config.
 
 ### Sliders / Knobs
