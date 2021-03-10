@@ -1,8 +1,8 @@
 ## Table of contents
 
-### [The peak meter function](#the-peak-meter-function)
-### [Pause mode](#pause-mode)
-### [The transport buttons](#transport-buttons)
+#### [The peak meter function](#the-peak-meter-function)
+#### [Pause mode](#pause-mode)
+#### [The transport buttons](#transport-buttons)
 * [Pattern/Song mode](#pattern-song-mode)
 * [Quick save](#quick-save)
 ### [Control modes](#control-modes)
