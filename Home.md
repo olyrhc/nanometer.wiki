@@ -1,7 +1,5 @@
 Welcome to the nanometer wiki!
 
-<img src="images/korg_transport.png" width="50%">
-
 # The peak meter function
 The KORG nanoKONTROL2 has 8 rows of Solo, Mute and Record buttons with lights. The nanometer-script
 triggers these lights on and off which gives the effect of two moving light-bars, or "peak meters" that
@@ -53,11 +51,11 @@ You can also relocate all the controlled tracks anywhere in the mixer by clickin
 
 **Note:** The master track can be locked to the first control group with the "StickyMaster" option. Please refer to the config.
 
-## Selecting tracks
-
+### Selecting tracks
+<img src="images/track_buttons.png" width="50%">
 Press the PREV/NEXT TRACK buttons to select the previous or next track in the mixer. By default, it steps through all the tracks in the mixer. You may change the "TrackRangeOnly" option to only step through the tracks within the current controlled group instead. Please refer to the config.
 
-## Sliders / Knobs
+### Sliders / Knobs
 
 The sliders and knobs on the nanoKONTROL2 controls the faders and the panning in the mixer. The default behaviour will instantly move the faders and panning in the mixer to the corresponding position of the physical slider/knob.
 
@@ -67,69 +65,69 @@ The sliders and knobs on the nanoKONTROL2 controls the faders and the panning in
 
 2) Be aware that the colors of the controlled tracks in the mixer can interfere with your own color-scheme, particularly when saving a project while the mixer-mode is active. Please refer to the FAQ for more info on how to mitigate this problem.
 
-## SOLO and MUTE buttons
+### SOLO and MUTE buttons
 
 The SOLO and MUTE buttons are used to toggle Solo/Mute for each of the 8 insert tracks in the controlled group. The buttons will be lit while the tracks in the control groups are soloed/muted. This only works while
 the peak meter is inactive.
 
 **Note:** The peak meter can be disabled permanently with the "PeakMeter" option. Please refer to the config.
 
-## REC button
+### REC button
 
 Press the REC button in each of the control groups to select the mixer track of that particular group. This behaviour can be changed with the "ArmedTracks" option to control the arm switch of each track instead. Please refer to the config.
 
 
 
-# The Channelrack
+## The Channelrack
 
 **Note:** The nanometer script treats the channelrack functions as an individual mode. While the channelrack control mode is active, the mixer and playlist controls will be disabled. You can easily switch between the modes by pressing the CYCLE button.
 
-Select channel
+### Select channel
 
 Pressing the PREV/NEXT MARKER buttons will step between the channels in the channelrack.
 
-## SOLO/MUTE channels
+### SOLO/MUTE channels
 
 The SOLO and MUTE buttons in the first control group will Solo/Mute the selected channel. The buttons will also light up to indicate if the selected channel is currently soloed or muted.
 
-Show plugin window
+### Show plugin window
 
 Press SET MARKER to display the plugin window of the selected channel. Pressing it a second time will close the window.
 
-## Mixer Track Routing
+### Mixer Track Routing
 
 The knob in the first control group can be used change the mixer track routing of the currently selected channel. Turning the knob will scroll through the targeted tracks.
 
 Note: The default setting may cause the targeted tracks to "jump" when the physical knob is not aligned with the targeted track. This can be prevented by enabling the "PickupValues" option. Please refer to the config.
 
 
-# The Playlist / Pianoroll
+## The Playlist / Pianoroll
 
 Note: The nanometer script treats the playlist functions as an individual mode. While the playlist control mode is active, the mixer and channelrack controls will be disabled. You can easily switch between the modes by pressing the CYCLE button.
 
-## Selecting patterns
+### Selecting patterns
 
 Press the PREV/NEXT TRACK buttons to step between patterns in the pattern panel / picker panel.
 
-## Open the Pianoroll
+### Open the Pianoroll
 
 Press SET MARKER to toggle the pianoroll window on or off.
 
-## Adding & deleting markers
+### Adding & deleting markers
 
 Hold down CYCLE and press SET MARKER to add a new marker at the current position in the playlist. If the current position already has a marker, it will be deleted instead.
 
-## Scrolling between markers
+### Scrolling between markers
 
 Press the PREV/NEXT MARKER buttons to move the playhead between any markers present in the playlist. If there are no markers, the playhead will move to the previous or next bar instead.
 
-## Zooming horizontally and vertically in the playlist
+### Zooming horizontally and vertically in the playlist
 
 Move the slider in the first control group to zoom horizontally in/out of the playlist view. The slider in the second control group will zoom vertically.
 
 **Hint:** Both sliders can be moved simultaneously to zoom horizontally and vertically at the same time!
 
-## Adjust the tempo
+### Adjust the tempo
 
 The knob in the first control group can be used to adjust the tempo from 80 to 206 BPM in 1 BPM steps. The range can be changed in the config. This function is also affected by the "PickupValues" option. Please refer to the config.
 
