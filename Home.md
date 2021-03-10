@@ -1,4 +1,4 @@
-Welcome to the nanometer wiki!
+**Welcome to the nanometer wiki!**
 
 ## The peak meter function
 The KORG nanoKONTROL2 has 8 rows of Solo, Mute and Record buttons with lights. The nanometer-script
@@ -23,9 +23,11 @@ In this mode, the SOLO, MUTE and RECORD buttons will light up randomly in interv
 
 The transport-buttons consists of REWIND, FORWARD, STOP, PLAY and RECORD. They will trigger the corresponding functions in FL Studio.
 
+### Pattern/Song-mode
+
 The STOP button doubles as the loop-mode toggle switch. To change between Pattern/Song-mode; press and hold down the Stop-button for 1 second.
 
-Note: The RECORD-button will flash in sync to the tempo while recording.
+**Note:** The RECORD-button will flash in sync to the tempo while recording.
 
 ### Quick save
 
@@ -121,7 +123,7 @@ Hold down CYCLE and press SET MARKER to add a new marker at the current position
 
 Press the PREV/NEXT MARKER buttons to move the playhead between any markers present in the playlist. If there are no markers, the playhead will move to the previous or next bar instead.
 
-### Zooming horizontally and vertically in the playlist
+### Zooming horizontally and vertically
 
 Move the slider in the first control group to zoom horizontally in/out of the playlist view. The slider in the second control group will zoom vertically.
 
@@ -130,6 +132,3 @@ Move the slider in the first control group to zoom horizontally in/out of the pl
 ### Adjust the tempo
 
 The knob in the first control group can be used to adjust the tempo from 80 to 206 BPM in 1 BPM steps. The range can be changed in the config. This function is also affected by the "PickupValues" option. Please refer to the config.
-
-
-
