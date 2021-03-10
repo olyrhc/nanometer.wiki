@@ -14,7 +14,7 @@ The lights reacts to sound starting at -48dB and above. If the signal goes above
 
 By default, the peak meter function is always enabled and will react to any sound coming out of the Master-track. This can be changed with the "SelectedPeak" option. Please refer to the config for more peak meter options.
 
-## The Pause mode
+## Pause mode
 Pause mode automatically becomes active when FL Studio and the nanoKONTROL2 has been inactive for a period of at least 5 minutes. This can be changed with the "SleepTimer" option. Please refer to the config.
 
 In this mode, the SOLO, MUTE and RECORD buttons will light up randomly in intervals until either a button is pressed or the script detects some activity in FL Studio.
@@ -40,7 +40,7 @@ The nanometer script currently has three individual control-modes: The mixer, th
 
 
 
-## The Mixer
+## Mixer controls
 
 The nanometer script gives you full control of all the insert tracks in the mixer including the master
 track. The nanoKONTROL2 has 8 control groups, each with it's own slider, knob and buttons for SOLO, MUTE and REC. At startup, the 8 control groups will control insert tracks 1 to 8.
@@ -80,7 +80,7 @@ Press the REC button in each of the control groups to select the mixer track of 
 
 
 
-## The Channelrack
+## Channelrack controls
 
 **Note:** The nanometer script treats the channelrack functions as an individual mode. While the channelrack control mode is active, the mixer and playlist controls will be disabled. You can easily switch between the modes by pressing the CYCLE button.
 
@@ -103,7 +103,7 @@ The knob in the first control group can be used change the mixer track routing o
 Note: The default setting may cause the targeted tracks to "jump" when the physical knob is not aligned with the targeted track. This can be prevented by enabling the "PickupValues" option. Please refer to the config.
 
 
-## The Playlist / Pianoroll
+## Playlist / Pianoroll controls
 
 Note: The nanometer script treats the playlist functions as an individual mode. While the playlist control mode is active, the mixer and channelrack controls will be disabled. You can easily switch between the modes by pressing the CYCLE button.
 
