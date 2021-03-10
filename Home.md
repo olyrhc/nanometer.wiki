@@ -1,6 +1,6 @@
 Welcome to the nanometer wiki!
 
-<img src="images/korg_transport.png" max-width="50%">
+<img src="images/korg_transport.png" width="50%">
 
 # The peak meter function
 The KORG nanoKONTROL2 has 8 rows of Solo, Mute and Record buttons with lights. The nanometer-script
