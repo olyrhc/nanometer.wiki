@@ -1,6 +1,6 @@
 Welcome to the nanometer wiki!
 
-# The peak meter function
+## The peak meter function
 The KORG nanoKONTROL2 has 8 rows of Solo, Mute and Record buttons with lights. The nanometer-script
 triggers these lights on and off which gives the effect of two moving light-bars, or "peak meters" that
 react to the sound produced by FL Studio.
@@ -14,12 +14,12 @@ The lights reacts to sound starting at -48dB and above. If the signal goes above
 
 By default, the peak meter function is always enabled and will react to any sound coming out of the Master-track. This can be changed with the "SelectedPeak" option. Please refer to the config for more peak meter options.
 
-# The Pause mode
+## The Pause mode
 Pause mode automatically becomes active when FL Studio and the nanoKONTROL2 has been inactive for a period of at least 5 minutes. This can be changed with the "SleepTimer" option. Please refer to the config.
 
 In this mode, the SOLO, MUTE and RECORD buttons will light up randomly in intervals until either a button is pressed or the script detects some activity in FL Studio.
 
-# The transport-buttons
+## The transport-buttons
 
 The transport-buttons consists of REWIND, FORWARD, STOP, PLAY and RECORD. They will trigger the corresponding functions in FL Studio.
 
@@ -27,12 +27,12 @@ The STOP button doubles as the loop-mode toggle switch. To change between Patter
 
 Note: The RECORD-button will flash in sync to the tempo while recording.
 
-## Quick save
+### Quick save
 
 Hold down CYCLE and press the RECORD button to save the current project in FL Studio. The RECORD button will quickly flash 3 times to indicate that the save was triggered.
 
 
-# Control modes
+## Control modes
 
 The nanometer script currently has three individual control-modes: The mixer, the channelrack and the Playlist. At startup, the mixer mode is active. To switch mode, press the CYCLE button.
 
@@ -52,7 +52,7 @@ You can also relocate all the controlled tracks anywhere in the mixer by clickin
 **Note:** The master track can be locked to the first control group with the "StickyMaster" option. Please refer to the config.
 
 ### Selecting tracks
-<img src="images/track_buttons.png" width="10%">
+<img src="images/track_buttons.png" width="80">
 
 Press the PREV/NEXT TRACK buttons to select the previous or next track in the mixer. By default, it steps through all the tracks in the mixer. You may change the "TrackRangeOnly" option to only step through the tracks within the current controlled group instead. Please refer to the config.
 
