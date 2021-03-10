@@ -1,5 +1,7 @@
 Welcome to the nanometer wiki!
 
+[image](/Images/Korg_transport.png)
+
 # The peak meter function
 The KORG nanoKONTROL2 has 8 rows of Solo, Mute and Record buttons with lights. The nanometer-script
 triggers these lights on and off which gives the effect of two moving light-bars, or "peak meters" that
