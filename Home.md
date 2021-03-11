@@ -31,7 +31,7 @@ _**Notes:**_
 1) _For more detailed instructions on how to install the Korg Kontrol Editor and write the scene-data file, please refer to [this page]()._
 2) _The location of the user-data folder depends on your OS and how it's been set up in FL Studio. You can learn more about how to locate your user-data folder in [FL Studios manual](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/envsettings_files.htm)._
 
-## The peak meter lights
+## Peak meter lights
 The KORG nanoKONTROL2 has 8 rows of Solo, Mute and Record buttons with lights. The nanometer-script
 triggers these lights on and off which gives the effect of two moving light-bars, or "peak meters" that
 react to the sound produced by FL Studio.
@@ -52,7 +52,7 @@ Pause mode automatically becomes active when FL Studio and the nanoKONTROL2 has 
 
 _**Note:** The inactivity time can be changed with the_ `SleepTimer` _option. Please refer to the config._
 
-## The transport-buttons
+## Transport-buttons
 
 The transport-buttons consists of REWIND, FORWARD, STOP, PLAY and RECORD. They will trigger the corresponding functions in FL Studio.  
 _**Note:** The RECORD-button will flash in sync to the tempo while recording._
@@ -76,7 +76,7 @@ The nanometer script currently has three individual control-modes: The mixer, th
 The nanometer script gives you full control of all the insert tracks in the mixer including the master
 track. The nanoKONTROL2 has 8 control groups, each with it's own slider, knob and buttons for SOLO, MUTE and REC. At startup, the 8 control groups will control insert tracks 1 to 8.
 
-### Moving the controlled tracks
+### Moving controlled tracks
 
 The 8 insert tracks that are currently controlled by the nanoKONTROL2 are marked in green by default and has brackets around their names (please refer to the config). Press the PREV/NEXT MARKER buttons to move the controlled tracks left or right of their current position by 1 track for each press.
 
@@ -90,7 +90,7 @@ Press the <img src="images/track_buttons.png" alt="PREV/NEXT TRACK" width="80"> 
 
 _**Note:** This can be changed with the_ `TrackRangeOnly` _option to only step through the tracks within the current controlled group instead. Please refer to the config._
 
-### Sliders / Knobs
+### Sliders and Knobs
 
 The sliders and knobs on the nanoKONTROL2 controls the faders and the panning in the mixer. The default behaviour will instantly move the faders and panning in the mixer to the corresponding position of the physical slider/knob.
 
@@ -135,7 +135,7 @@ The knob in the first control group can be used change the mixer track routing o
 _**Note:** The default setting may cause the targeted tracks to "jump" when the physical knob is not aligned with the targeted track. This can be prevented by enabling the_ `PickupValues` _option. Please refer to the config._
 
 
-## Playlist / Pianoroll controls
+## Playlist controls
 
 _**Note:** The nanometer script treats the playlist functions as an individual mode. While the playlist control mode is active, the mixer and channelrack controls will be disabled. You can easily switch between the modes by pressing the CYCLE button._
 
@@ -147,7 +147,7 @@ Press the PREV/NEXT TRACK buttons to step between patterns in the pattern panel 
 
 Press SET MARKER to toggle the pianoroll window on or off.
 
-### Adding & deleting markers
+### Adding and deleting markers
 
 Hold down CYCLE and press SET MARKER to add a new marker at the current position in the playlist. If the current position already has a marker, it will be deleted instead.
 
