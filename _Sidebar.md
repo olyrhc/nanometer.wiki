@@ -3,7 +3,7 @@
 ### [The peak meter function](#the-peak-meter-function)
 ### [Pause mode](#pause-mode)
 ### [The transport buttons](#the-transport-buttons)
-* [Pattern & Song mode](#pattern/song-mode)
+* [Pattern or Song mode](#pattern-or-song-mode)
 * [Quick save](#quick-save)
 ### [Control modes](#control-modes)
 ### [Mixer controls](#mixer-controls)
