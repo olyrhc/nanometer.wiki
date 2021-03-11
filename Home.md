@@ -22,7 +22,7 @@ Before installing the script, your Korg nanoKONTROL2 must be setup to handle the
 Open the included scene-data file "nanometer.nktrl2_data" in the Korg Kontrol Editor and write the scene-data to your unit. This will erase any previous scene-data you had before, so make sure you have a backup of it if you for some reason need to restore it later.
 
 Once the scene-data file has been setup, it's time to install the script itself. 
-Copy the entire folder named "KORG nanoKONTROL 2" (containing the two script files) into FL Studios user-data folder at the location where the MIDI-scripts are located.
+Copy the entire folder named `KORG nanoKONTROL 2` (containing the two script files) into FL Studios user-data folder at the location where the MIDI-scripts are located.
 
 In Windows, this usually means:
 	`C:\Users\<Your Name>\Documents\Image-Line\FL Studio\Settings\Hardware\`
