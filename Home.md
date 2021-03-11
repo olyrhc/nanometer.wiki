@@ -1,6 +1,35 @@
 **Welcome to the nanometer wiki!**
 
-## The peak meter function
+Introduction
+------------
+nanometer is a script/program written in Python for FL Studio 20.7.3 and later. The main purpose of the script is to turn the Korg nanoKONTROL2 MIDI-device into a multi-functional control tool that not only controls the mixer but a number of other things as well.
+
+The script also mirrors the peak meter in FL Studios mixer by rapid toggling of the light-buttons on the nanoKONTROL2 which together creates a cohesive peak meter made of lights. It's made to be as accurate as possible and works quite well, but is mainly intended as eye-candy.
+
+Prerequisites and Installation
+------------------------------
+The nanometer-script consists of three files:
+
+ *	**device_nanoKONTROL2.py**
+	The main script
+ *	**config.py**
+	Configuration script
+ *	**nanometer.nktrl2_data**
+	Scene-data file for the KORG Kontrol Editor
+
+Before installing the script, your Korg nanoKONTROL2 must be setup to handle the MIDI CC-codes that the script uses to communicate with the device. To do this, you need to download and install the Korg Kontrol Editor first.
+
+Open the included scene-data file "nanometer.nktrl2_data" in the Korg Kontrol Editor and write the scene-data to your unit. This will erase any previous scene-data you had before, so make sure you have a backup of it if you for some reason need to restore it later.
+
+**Note:** For more detailed instructions on how to install the Korg Kontrol Editor and write the scene-data file, please refer to [this page]().
+
+Once the scene-data file has been setup, it's time to install the script itself. 
+Copy the folder named "KORG nanoKONTROL 2" (containing the two script files) to FL Studios script-folder. In Windows, this is usually located in the following location:
+	C:\Users\<Your Name>\Documents\Image-Line\FL Studio\Settings\Hardware\
+
+The location depends on your OS and how it's been set up in FL Studio. You can learn more about how to locate your user-data folder in [FL Studios manual](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/envsettings_files.htm).
+
+## The peak meter lights
 The KORG nanoKONTROL2 has 8 rows of Solo, Mute and Record buttons with lights. The nanometer-script
 triggers these lights on and off which gives the effect of two moving light-bars, or "peak meters" that
 react to the sound produced by FL Studio.
