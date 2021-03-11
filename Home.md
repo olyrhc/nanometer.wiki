@@ -23,7 +23,7 @@ In this mode, the SOLO, MUTE and RECORD buttons will light up randomly in interv
 
 The transport-buttons consists of REWIND, FORWARD, STOP, PLAY and RECORD. They will trigger the corresponding functions in FL Studio.
 
-### Pattern/Song mode
+### Pattern or Song-mode
 
 The STOP button doubles as the loop-mode toggle switch. To change between Pattern/Song-mode; press and hold down the Stop-button for 1 second.
 
