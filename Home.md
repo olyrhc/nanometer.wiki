@@ -22,7 +22,9 @@ Before installing the script, your Korg nanoKONTROL2 must be setup to handle the
 Open the included scene-data file "nanometer.nktrl2_data" in the Korg Kontrol Editor and write the scene-data to your unit. This will erase any previous scene-data you had before, so make sure you have a backup of it if you for some reason need to restore it later.
 
 Once the scene-data file has been setup, it's time to install the script itself. 
-Copy the folder named "KORG nanoKONTROL 2" (containing the two script files) to FL Studios script-folder. In Windows, this is usually located in the following location:
+Copy the entire folder named "KORG nanoKONTROL 2" (containing the two script files) into FL Studios user-data folder at the location where the MIDI-scripts are located.
+
+In Windows, this usually means:
 	`C:\Users\<Your Name>\Documents\Image-Line\FL Studio\Settings\Hardware\`
 
 _**Notes:**_
@@ -114,15 +116,15 @@ _**Note:** This behaviour can be changed with the_ `ArmedTracks` _option to cont
 
 _**Note:** The nanometer script treats the channelrack functions as an individual mode. While the channelrack control mode is active, the mixer and playlist controls will be disabled. You can easily switch between the modes by pressing the CYCLE button._
 
-### Select channel
+### Selecting channels
 
 Pressing the PREV/NEXT MARKER buttons will step between the channels in the channelrack.
 
-### SOLO/MUTE channels
+### Soloing and muting channels
 
 The SOLO and MUTE buttons in the first control group will Solo/Mute the selected channel. The buttons will also light up to indicate if the selected channel is currently soloed or muted.
 
-### Show plugin window
+### Displaying a plugin window
 
 Press SET MARKER to display the plugin window of the selected channel. Pressing it a second time will close the window.
 
@@ -141,7 +143,7 @@ _**Note:** The nanometer script treats the playlist functions as an individual m
 
 Press the PREV/NEXT TRACK buttons to step between patterns in the pattern panel / picker panel.
 
-### Open the Pianoroll
+### Opening the Pianoroll
 
 Press SET MARKER to toggle the pianoroll window on or off.
 
@@ -159,7 +161,8 @@ Move the slider in the first control group to zoom horizontally in/out of the pl
 
 _**Hint:** Both sliders can be moved simultaneously to zoom horizontally and vertically at the same time!_
 
-### Adjust the tempo
+### Adjusting the tempo
 
 The knob in the first control group can be used to adjust the tempo from 80 to 206 BPM in 1 BPM steps. The range can be changed in the config.  
+
 _**Note:** This function is also affected by the_ `PickupValues` _option._
