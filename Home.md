@@ -32,7 +32,7 @@ _**Notes:**_
 2) _The location of the user-data folder depends on your OS and how it's been set up in FL Studio. You can learn more about how to locate your user-data folder in [FL Studios manual](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/envsettings_files.htm)._
 
 ## Peak meter lights
-The KORG nanoKONTROL2 has 8 rows of Solo, Mute and Record buttons with lights. The nanometer-script
+The KORG nanoKONTROL2 has 8 rows of <img src="images/solo_button.png" alt="SOLO" width="80">, <img src="images/mute_button.png" alt="MUTE" width="80"> and <img src="images/rec_button.png" alt="REC" width="80"> buttons with lights. The nanometer-script
 triggers these lights on and off which gives the effect of two moving light-bars, or "peak meters" that
 react to the sound produced by FL Studio.
 
@@ -55,6 +55,7 @@ _**Note:** The inactivity time can be changed with the_ `SleepTimer` _option. Pl
 ## Transport-buttons
 
 The transport-buttons consists of REWIND, FORWARD, STOP, PLAY and RECORD. They will trigger the corresponding functions in FL Studio.  
+
 _**Note:** The RECORD-button will flash in sync to the tempo while recording._
 
 ### Pattern or Song-mode
