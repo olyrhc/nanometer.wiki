@@ -54,9 +54,9 @@ _**Note:** The inactivity time can be changed with the_ `SleepTimer` _option. Pl
 
 ## Transport-buttons
 
-The transport-buttons consists of REWIND, FORWARD, STOP, PLAY and RECORD. They will trigger the corresponding functions in FL Studio.  
+The transport-buttons consists of <img src="images/rewind_button.png" alt="REWIND" width="27">, <img src="images/forward_button.png" alt="FORWARD" width="27">, <img src="images/stop_button.png" alt="STOP" width="27">, <img src="images/play_button.png" alt="PLAY" width="27"> and <img src="images/record_button.png" alt="RECORD" width="27">. They will trigger the corresponding functions in FL Studio.  
 
-_**Note:** The RECORD-button will flash in sync to the tempo while recording._
+_**Note:** The <img src="images/record_button.png" alt="RECORD" width="27"> button will flash in sync to the tempo while recording._
 
 ### Pattern or Song-mode
 
