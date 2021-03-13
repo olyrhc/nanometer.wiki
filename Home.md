@@ -37,9 +37,9 @@ triggers these lights on and off which gives the effect of two moving light-bars
 react to the sound produced by FL Studio.
 
 The nanometer-script will automatically detect if the current audio-signal is Stereo or Mono.
-A stereo-signal will produce two light rows, one each on the Solo and Record-buttons, the former for
+A stereo-signal will produce two light rows, one each on the <img src="images/solo_button.png" alt="SOLO" width="25"> and <img src="images/rec_button.png" alt="REC" width="25"> buttons, the former for
 the left channel and the latter for the right channel. A mono-signal will instead engage all three rows
-(Solo, Mute and Record) at the same time.
+(<img src="images/solo_button.png" alt="SOLO" width="25">, <img src="images/mute_button.png" alt="MUTE" width="25"> and <img src="images/rec_button.png" alt="REC" width="25">) at the same time.
 
 The lights reacts to sound starting at -48dB and above. If the signal goes above 0dB (i.e. is "clipping"), the nanometer-script will indicate this by lighting up the last light in that row for approximately 3 seconds.
 
@@ -48,7 +48,7 @@ _**Notes:**_
 2) _The peak meter function is always enabled by default and will react to any sound coming out of the Master-track. This can be changed with the_ `SelectedPeak` _option. Please refer to the config for more peak meter options._
 
 ## Pause mode
-Pause mode automatically becomes active when FL Studio and the nanoKONTROL2 has been inactive for a period of at least 5 minutes. In this mode, the SOLO, MUTE and RECORD buttons will light up randomly in intervals until either a button is pressed or the script detects some activity in FL Studio.
+Pause mode automatically becomes active when FL Studio and the nanoKONTROL2 has been inactive for a period of at least 5 minutes. In this mode, the <img src="images/solo_button.png" alt="SOLO" width="25">, <img src="images/mute_button.png" alt="MUTE" width="25"> and <img src="images/rec_button.png" alt="REC" width="25"> buttons will light up randomly in intervals until either a button is pressed or the script detects some activity in FL Studio.
 
 _**Note:** The inactivity time can be changed with the_ `SleepTimer` _option. Please refer to the config._
 
