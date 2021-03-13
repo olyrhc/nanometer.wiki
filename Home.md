@@ -64,12 +64,12 @@ The <img src="images/stop_button.png" alt="STOP" width="27"> button doubles as t
 
 ### Quick save
 
-Hold down <img src="images/cycle_button.png" alt="CYCLE" width="23"> and press the <img src="images/record_button.png" alt="RECORD" width="27"> button to save the current project in FL Studio. The <img src="images/record_button.png" alt="RECORD" width="27"> button will quickly flash 3 times to indicate that the save was triggered.
+Hold down <img src="images/cycle_button.png" alt="CYCLE" width="33"> and press the <img src="images/record_button.png" alt="RECORD" width="27"> button to save the current project in FL Studio. The <img src="images/record_button.png" alt="RECORD" width="27"> button will quickly flash 3 times to indicate that the save was triggered.
 
 
 ## Control modes
 
-The nanometer script currently has three individual control-modes: The mixer, the channelrack and the Playlist. At startup, the mixer mode is active. To switch mode, press the <img src="images/cycle_button.png" alt="CYCLE" width="23"> button.
+The nanometer script currently has three individual control-modes: The mixer, the channelrack and the Playlist. At startup, the mixer mode is active. To switch mode, press the <img src="images/cycle_button.png" alt="CYCLE" width="33"> button.
 
 
 ## Mixer controls
@@ -81,7 +81,7 @@ track. The nanoKONTROL2 has 8 control groups, each with it's own slider, knob an
 
 The 8 insert tracks that are currently controlled by the nanoKONTROL2 are marked in green by default and has brackets around their names (please refer to the config). Press the <img src="images/marker_buttons.png" alt="PREV/NEXT MARKER" width="80"> buttons to move the controlled tracks left or right of their current position by 1 track for each press.
 
-You can also relocate all the controlled tracks anywhere in the mixer by clicking on the track you want to control and and then press the <img src="images/set_button.png" alt="SET MARKER" width="23"> button. The whole group will then move to the track you selected.
+You can also relocate all the controlled tracks anywhere in the mixer by clicking on the track you want to control and and then press the <img src="images/set_button.png" alt="SET MARKER" width="33"> button. The whole group will then move to the track you selected.
 
 _**Note:** The master track can be locked to the first control group with the_ `StickyMaster` _option. Please refer to the config._
 
@@ -114,7 +114,7 @@ _**Note:** This behaviour can be changed with the_ `ArmedTracks` _option to cont
 
 ## Channelrack controls
 
-_**Note:** The nanometer script treats the channelrack functions as an individual mode. While the channelrack control mode is active, the mixer and playlist controls will be disabled. You can easily switch between the modes by pressing the <img src="images/cycle_button.png" alt="CYCLE" width="23"> button._
+_**Note:** The nanometer script treats the channelrack functions as an individual mode. While the channelrack control mode is active, the mixer and playlist controls will be disabled. You can easily switch between the modes by pressing the <img src="images/cycle_button.png" alt="CYCLE" width="33"> button._
 
 ### Selecting channels
 
@@ -126,7 +126,7 @@ The <img src="images/solo_button.png" alt="SOLO" width="25"> and <img src="image
 
 ### Displaying a plugin window
 
-Press <img src="images/set_button.png" alt="SET MARKER" width="23"> to display the plugin window of the selected channel. Pressing it a second time will close the window.
+Press <img src="images/set_button.png" alt="SET MARKER" width="33"> to display the plugin window of the selected channel. Pressing it a second time will close the window.
 
 ### Mixer Track Routing
 
@@ -137,7 +137,7 @@ _**Note:** The default setting may cause the targeted tracks to "jump" when the 
 
 ## Playlist controls
 
-_**Note:** The nanometer script treats the playlist functions as an individual mode. While the playlist control mode is active, the mixer and channelrack controls will be disabled. You can easily switch between the modes by pressing the <img src="images/cycle_button.png" alt="CYCLE" width="23"> button._
+_**Note:** The nanometer script treats the playlist functions as an individual mode. While the playlist control mode is active, the mixer and channelrack controls will be disabled. You can easily switch between the modes by pressing the <img src="images/cycle_button.png" alt="CYCLE" width="33"> button._
 
 ### Selecting patterns
 
@@ -145,11 +145,11 @@ Press the <img src="images/track_buttons.png" alt="PREV/NEXT TRACK" width="80"> 
 
 ### Opening the Pianoroll
 
-Press <img src="images/set_button.png" alt="SET MARKER" width="23"> to toggle the pianoroll window on or off.
+Press <img src="images/set_button.png" alt="SET MARKER" width="33"> to toggle the pianoroll window on or off.
 
 ### Adding and deleting markers
 
-Hold down <img src="images/cycle_button.png" alt="CYCLE" width="23"> and press <img src="images/set_button.png" alt="SET MARKER" width="23"> to add a new marker at the current position in the playlist. If the current position already has a marker, it will be deleted instead.
+Hold down <img src="images/cycle_button.png" alt="CYCLE" width="33"> and press <img src="images/set_button.png" alt="SET MARKER" width="33"> to add a new marker at the current position in the playlist. If the current position already has a marker, it will be deleted instead.
 
 ### Scrolling between markers
 
