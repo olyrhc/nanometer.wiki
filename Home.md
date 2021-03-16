@@ -40,12 +40,15 @@ Click on **Controller type** under the **Input** field.
 <img src="images/settings_controltype.png">  
 It will bring up a big list of devices. If the script was installed correctly, you should be able to select `nanometer (KORG nanoKONTROL2)(user)` in the list.
 
-Lastly, make sure the device is enabled (there should be a green light to the left of **Controller type**. If it's not green, click on it). If everything was done correctly, it should look something like this.
+Lastly, make sure the device is enabled (there should be a green light to the left of **Controller type**. If it's not green, click on it).  
+<img src="images/settings_enable.png">
+
+If everything was done correctly, it should look something like this.
 <img src="images/settings_finished.png">
 
 Before you close the MIDI settings window, press **Refresh device list** once so the new changes takes hold.
 
-Installation is now complete and the script should work. Play a sound in FL Studio and see if the lights on your KORG nanoKONTROL2 lights up.
+Installation is now complete and the script should work. Try it out by playing a sound in FL Studio and see if the buttons on your KORG nanoKONTROL2 lights up.
 
 _**Notes:**_
 1) _For more detailed instructions on how to install the Korg Kontrol Editor and write the scene-data file, please refer to [this page]()._
