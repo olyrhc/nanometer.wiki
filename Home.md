@@ -25,11 +25,33 @@ Once the scene-data file has been setup, it's time to install the script itself.
 Copy the entire folder named `KORG nanoKONTROL 2` (containing the two script files) into FL Studios user-data folder at the location where the MIDI-scripts are located.
 
 In Windows, this usually means:
-	`C:\Users\<Your Name>\Documents\Image-Line\FL Studio\Settings\Hardware\`
+	**`C:\Users\<Your Name>\Documents\Image-Line\FL Studio\Settings\Hardware\`**
+
+When the files are in place, the script needs to be assigned to the KORG nanoKONTROL2 device in FL Studio.
+Launch FL Studio and go to Options -> MIDI-Settings (in the menu).
+
+Click on nanoKONTROL2 in the `Output` field and set `Port` to a unique number (not in use by any other device).
+<img src="images/settings_output.png">
+Do the same in the `Input` field. Make sure the `Port` number matches the number you chose in the `Output` field above.
+<img src="images/settings_input.png">
+
+Click on `Controller type` under the `Input` field.
+<img src="images/settings_controltype.png">
+It will bring up a big list of devices. If the script was installed correctly, you should be able to select `nanometer (KORG nanoKONTROL2)(user)` in the list. Finally, make sure the device is enabled (there should be a green light to the left of `Controller type`. If it's not green, click on it).
+
+If everything was done correctly, it should look something like this.
+<img src="images/settings_finished.png">
+
+Press "Refresh device list" once so the new changes takes hold.
+<img src="images/settings_refresh.png">
+You can now close the MIDI Settings window.
+
+Installation is now complete and the script should work. Play a sound in FL Studio and see if the lights on your KORG nanoKONTROL2 lights up.
 
 _**Notes:**_
 1) _For more detailed instructions on how to install the Korg Kontrol Editor and write the scene-data file, please refer to [this page]()._
 2) _The location of the user-data folder depends on your OS and how it's been set up in FL Studio. You can learn more about how to locate your user-data folder in [FL Studios manual](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/envsettings_files.htm)._
+3) _You can pick any `Port` number in the MIDI-Settings as long as it's not in use by any other device._
 
 ## Peak meter lights
 The KORG nanoKONTROL2 has 8 rows of <img src="images/solo_button.png" alt="SOLO" width="25">, <img src="images/mute_button.png" alt="MUTE" width="25"> and <img src="images/rec_button.png" alt="REC" width="25"> buttons with lights. The nanometer-script
