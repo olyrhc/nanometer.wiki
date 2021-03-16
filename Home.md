@@ -41,7 +41,7 @@ Click on **Controller type** under the **Input** field.
 It will bring up a big list of devices. If the script was installed correctly, you should be able to select `nanometer (KORG nanoKONTROL2)(user)` in the list.
 
 Lastly, make sure the device is enabled (there should be a green light to the left of **Controller type**. If it's not green, click on it).  
-<img src="images/settings_output.png">
+<img src="images/settings_enable.png">
 
 If everything was done correctly, it should look something like this.
 <img src="images/settings_finished.png">
