@@ -28,7 +28,7 @@ In Windows, this usually means:
 	**`C:\Users\<Your Name>\Documents\Image-Line\FL Studio\Settings\Hardware\`**
 
 When the files are in place, the script needs to be assigned to the KORG nanoKONTROL2 device in FL Studio.
-Launch FL Studio and go to Options -> MIDI-Settings (in the menu).
+Launch FL Studio and go to Options -> MIDI settings (in the menu).
 
 Click on nanoKONTROL2 in the **Output** field and set **Port** to a unique number (not in use by any other device).
 <img src="images/settings_output.png">
@@ -38,12 +38,12 @@ Do the same in the **Input** field. Make sure the **Port** number matches the nu
 
 Click on **Controller type** under the **Input** field.  
 <img src="images/settings_controltype.png">  
-It will bring up a big list of devices. If the script was installed correctly, you should be able to select `nanometer (KORG nanoKONTROL2)(user)` in the list. Finally, make sure the device is enabled (there should be a green light to the left of **Controller type**. If it's not green, click on it).
+It will bring up a big list of devices. If the script was installed correctly, you should be able to select `nanometer (KORG nanoKONTROL2)(user)` in the list.
 
-If everything was done correctly, it should look something like this.
+Lastly, make sure the device is enabled (there should be a green light to the left of **Controller type**. If it's not green, click on it). If everything was done correctly, it should look something like this.
 <img src="images/settings_finished.png">
 
-Before you exit close the MIDI-Settings window, press **Refresh device list** once so the new changes takes hold.
+Before you close the MIDI settings window, press **Refresh device list** once so the new changes takes hold.
 
 Installation is now complete and the script should work. Play a sound in FL Studio and see if the lights on your KORG nanoKONTROL2 lights up.
 
