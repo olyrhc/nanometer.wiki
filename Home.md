@@ -38,7 +38,8 @@ Do the same in the **Input** field. Make sure the **Port** number matches the nu
 
 Click on **Controller type** under the **Input** field.  
 <img src="images/settings_controltype.png">  
-It will bring up a big list of devices. If the script was installed correctly, you should be able to select `nanometer (KORG nanoKONTROL2)(user)` in the list.
+It will bring up a big list of devices. Click on the nanometer script in the list. If the script was installed correctly, it should show up as:  
+`nanometer (KORG nanoKONTROL2)(user)`
 
 Lastly, make sure the device is enabled. There should be a green light to the left of **Controller type**. (If it's not green, click on it).  
 <img src="images/settings_enable.png">
@@ -61,7 +62,7 @@ The KORG nanoKONTROL2 has 3 horizontal rows of <img src="images/solo_button.png"
 
 Stereo sounds will be indicated by two lightbars, one each on the <img src="images/solo_button.png" alt="SOLO" width="25"> and <img src="images/rec_button.png" alt="REC" width="25"> rows, the former for the left channel and the latter for the right channel. Mono sounds will instead be indicated by a single lightbar on the <img src="images/mute_button.png" alt="MUTE" width="25"> row. The nanometer script automatically distinguishes between stereo/mono and will switch between the lightbars immediately when the signal changes.
 
-The lights reacts to sound starting at -48dB and above. If the signal goes above 0dB (i.e. is "clipping"), the nanometer-script will indicate this by keeping the last button in that respective row lit for approximately 2-3 seconds.
+The lights react to sound starting at -48dB and above. If the signal goes above 0dB (i.e. is "clipping"), the nanometer-script will indicate this by keeping the last button in that respective row lit for approximately 2-3 seconds.
 
 _**Notes:**_
 1) _The_ `BigMeter` _option can be used to replace the stereo/mono lightbars with a single lightbar that engages all three rows simultaneously._
@@ -119,7 +120,7 @@ _**Note:** This can be changed with the_ `TrackRangeOnly` _option to only step t
 The sliders and knobs on the nanoKONTROL2 controls the faders and the panning in the mixer. The default behaviour will instantly move the faders and panning in the mixer to the corresponding position of the physical slider/knob.
 
 _**Notes:**_
-1) _The_ `PickupValues` _option affects how the faders/knobs in FL Studio reacts to the physical sliders/knobs. Please refer to the config._
+1) _The_ `PickupValues` _option affects how the faders/knobs in FL Studio react to the physical sliders/knobs. Please refer to the config._
 2) _Be aware that the colors of the controlled tracks in the mixer can interfere with your own color-scheme, particularly when saving a project while the mixer-mode is active. Please refer to the FAQ for more info on how to mitigate this problem._
 
 ### SOLO and MUTE buttons
