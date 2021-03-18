@@ -57,7 +57,7 @@ _**Notes:**_
 
 
 ## Peak meter lights
-The KORG nanoKONTROL2 has 3 rows of <img src="images/solo_button.png" alt="SOLO" width="25">, <img src="images/mute_button.png" alt="MUTE" width="25"> and <img src="images/rec_button.png" alt="REC" width="25"> buttons with lights. The nanometer-script triggers these lights on and off which gives the effect of lightbars, or "peak meters" that react to the sound output from FL Studio.
+The KORG nanoKONTROL2 has 3 horizontal rows of <img src="images/solo_button.png" alt="SOLO" width="25">, <img src="images/mute_button.png" alt="MUTE" width="25"> and <img src="images/rec_button.png" alt="REC" width="25"> buttons with lights. The nanometer-script triggers these lights on and off which gives the effect of lightbars, or "peak meters" that react to the sound output from FL Studio.
 
 Stereo sounds will be indicated by two lightbars, one each on the <img src="images/solo_button.png" alt="SOLO" width="25"> and <img src="images/rec_button.png" alt="REC" width="25"> rows, the former for the left channel and the latter for the right channel. Mono sounds will instead be indicated by a single lightbar on the <img src="images/mute_button.png" alt="MUTE" width="25"> row. The nanometer script automatically distinguishes between stereo/mono and will switch between the lightbars immediately when the signal changes.
 
@@ -96,7 +96,7 @@ The nanometer script currently has three individual control-modes: The mixer, th
 ## Mixer controls
 
 The nanometer script gives you full control of all the insert tracks in the mixer including the master
-track. The nanoKONTROL2 has 8 control groups, each with it's own slider, knob and buttons for <img src="images/solo_button.png" alt="SOLO" width="25">, <img src="images/mute_button.png" alt="MUTE" width="25"> and <img src="images/rec_button.png" alt="REC" width="25">. At startup, the control groups will control insert tracks 1 to 8.
+track. The nanoKONTROL2 has 8 control groups, each with it's own slider, knob and buttons for <img src="images/solo_button.png" alt="S" width="25">OLO, <img src="images/mute_button.png" alt="M" width="25">UTE and <img src="images/rec_button.png" alt="R" width="25">EC. At startup, the control groups will control insert tracks 1 to 8.
 
 ### Moving controlled tracks
 
