@@ -68,25 +68,25 @@ _**Notes:**_
 2) _The clipping-feature can be disabled with the_ `Clipping` _option._
 3) _The peak meter function is always enabled by default and will react to any sound coming out of the Master-track. This can be changed with the_ `SelectedPeak` _option. Please refer to the config for more peak meter options._
 
-## Pause mode
-Pause mode automatically becomes active when FL Studio and the nanoKONTROL2 has been inactive for a period of at least 5 minutes. In this mode, the <img src="images/solo_button.png" alt="SOLO" width="25">, <img src="images/mute_button.png" alt="MUTE" width="25"> and <img src="images/rec_button.png" alt="REC" width="25"> buttons will light up randomly in intervals until either a button is pressed or the script detects some activity in FL Studio.
-
-_**Note:** The inactivity time can be changed with the_ `SleepTimer` _option. Please refer to the config._
 
 ## Transport-buttons
 
-The transport-buttons consists of <img src="images/rewind_button.png" alt="REWIND" width="27">, <img src="images/forward_button.png" alt="FORWARD" width="27">, <img src="images/stop_button.png" alt="STOP" width="27">, <img src="images/play_button.png" alt="PLAY" width="27"> and <img src="images/record_button.png" alt="RECORD" width="27">. They will trigger the corresponding functions in FL Studio.  
+The transport-buttons consists of REWIND: <img src="images/rewind_button.png" width="27">, FORWARD: <img src="images/forward_button.png" width="27">, STOP: <img src="images/stop_button.png" width="27">, PLAY: <img src="images/play_button.png" width="27"> and RECORD: <img src="images/record_button.png" width="27">. They will trigger the corresponding functions in FL Studio.  
 
 _**Note:** The <img src="images/record_button.png" alt="RECORD" width="27"> button will flash in sync to the tempo while recording._
 
-### Pattern or Song-mode
+### Pattern or Song mode
 
-The <img src="images/stop_button.png" alt="STOP" width="27"> button doubles as the loop-mode toggle switch. To change between Pattern/Song-mode; press the button and hold it down for 1 second.
+The <img src="images/stop_button.png" alt="STOP" width="27"> button doubles as the pattern/song mode toggle switch. To change between pattern/song mode; press the button and hold it down for 1 second.
 
 ### Quick save
 
 Hold down <img src="images/cycle_button.png" alt="CYCLE" width="35"> and press the <img src="images/record_button.png" alt="RECORD" width="27"> button to save the current project in FL Studio. The button will flash 3 times to indicate that the save was triggered.
 
+## Pause mode
+Pause mode automatically becomes active when FL Studio and the nanoKONTROL2 has been inactive for a period of at least 5 minutes. In this mode, the <img src="images/solo_button.png" alt="SOLO" width="25">, <img src="images/mute_button.png" alt="MUTE" width="25"> and <img src="images/rec_button.png" alt="REC" width="25"> buttons will light up randomly in intervals until either a button is pressed or the script detects some activity in FL Studio.
+
+_**Note:** The inactivity time can be changed with the_ `SleepTimer` _option. Please refer to the config._
 
 ## Control modes
 
