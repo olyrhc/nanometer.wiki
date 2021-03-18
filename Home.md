@@ -96,7 +96,7 @@ The nanometer script currently has three individual control-modes: The mixer, th
 ## Mixer controls
 
 The nanometer script gives you full control of all the insert tracks in the mixer including the master
-track. The nanoKONTROL2 has 8 control groups, each with it's own slider, knob and buttons for <img src="images/solo_button.png" alt="S" width="25">OLO, <img src="images/mute_button.png" alt="M" width="25">UTE and <img src="images/rec_button.png" alt="R" width="25">EC. At startup, the control groups will control insert tracks 1 to 8.
+track. The nanoKONTROL2 has 8 control groups, each with it's own slider, knob and buttons for SOLO: <img src="images/solo_button.png" width="25">, MUTE: <img src="images/mute_button.png" width="25"> and REC: <img src="images/rec_button.png" width="25">. At startup, the control groups will control insert tracks 1 to 8.
 
 ### Moving controlled tracks
 
