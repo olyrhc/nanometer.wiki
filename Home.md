@@ -55,21 +55,18 @@ _**Notes:**_
 2) _The location of the user-data folder depends on your OS and how it's been set up in FL Studio. You can learn more about how to locate your user-data folder in [FL Studios manual](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/envsettings_files.htm)._
 3) _You can pick any **Port** number in the MIDI settings as long as it's not in use by another device._
 
+
 ## Peak meter lights
-The KORG nanoKONTROL2 has 8 rows of <img src="images/solo_button.png" alt="SOLO" width="25">, <img src="images/mute_button.png" alt="MUTE" width="25"> and <img src="images/rec_button.png" alt="REC" width="25"> buttons with lights. The nanometer-script
-triggers these lights on and off which gives the effect of two moving light-bars, or "peak meters" that
-react to the sound produced by FL Studio.
+The KORG nanoKONTROL2 has 3 rows of <img src="images/solo_button.png" alt="SOLO" width="25">, <img src="images/mute_button.png" alt="MUTE" width="25"> and <img src="images/rec_button.png" alt="REC" width="25"> buttons with lights. The nanometer-script triggers these lights on and off which gives the effect of lightbars, or "peak meters" that react to the sound output from FL Studio.
 
-The nanometer-script will automatically detect if the current audio-signal is Stereo or Mono.
-A stereo-signal will produce two light rows, one each on the <img src="images/solo_button.png" alt="SOLO" width="25"> and <img src="images/rec_button.png" alt="REC" width="25"> buttons, the former for
-the left channel and the latter for the right channel. A mono-signal will instead engage all three rows
-(<img src="images/solo_button.png" alt="SOLO" width="25">, <img src="images/mute_button.png" alt="MUTE" width="25"> and <img src="images/rec_button.png" alt="REC" width="25">) at the same time.
+Stereo sounds will be indicated by two lightbars, one each on the <img src="images/solo_button.png" alt="SOLO" width="25"> and <img src="images/rec_button.png" alt="REC" width="25"> rows, the former for the left channel and the latter for the right channel. Mono sounds will instead be indicated by a single lightbar on the <img src="images/mute_button.png" alt="MUTE" width="25"> row. The nanometer script automatically distinguishes between stereo/mono and will switch between the lightbars immediately when the signal changes.
 
-The lights reacts to sound starting at -48dB and above. If the signal goes above 0dB (i.e. is "clipping"), the nanometer-script will indicate this by lighting up the last light in that row for approximately 3 seconds.
+The lights reacts to sound starting at -48dB and above. If the signal goes above 0dB (i.e. is "clipping"), the nanometer-script will indicate this by keeping the last button in that respective row lit for approximately 2-3 seconds.
 
 _**Notes:**_
-1) _The clipping-feature can be disabled with the_ `Clipping` _option._
-2) _The peak meter function is always enabled by default and will react to any sound coming out of the Master-track. This can be changed with the_ `SelectedPeak` _option. Please refer to the config for more peak meter options._
+1) _The_ `BigMeter` _option can be used to replace the stereo/mono lightbars with a single lightbar that engages all three rows simultaneously._
+2) _The clipping-feature can be disabled with the_ `Clipping` _option._
+3) _The peak meter function is always enabled by default and will react to any sound coming out of the Master-track. This can be changed with the_ `SelectedPeak` _option. Please refer to the config for more peak meter options._
 
 ## Pause mode
 Pause mode automatically becomes active when FL Studio and the nanoKONTROL2 has been inactive for a period of at least 5 minutes. In this mode, the <img src="images/solo_button.png" alt="SOLO" width="25">, <img src="images/mute_button.png" alt="MUTE" width="25"> and <img src="images/rec_button.png" alt="REC" width="25"> buttons will light up randomly in intervals until either a button is pressed or the script detects some activity in FL Studio.
@@ -88,7 +85,7 @@ The <img src="images/stop_button.png" alt="STOP" width="27"> button doubles as t
 
 ### Quick save
 
-Hold down <img src="images/cycle_button.png" alt="CYCLE" width="35"> and press the <img src="images/record_button.png" alt="RECORD" width="27"> button to save the current project in FL Studio. The button will quickly flash 3 times to indicate that the save was triggered.
+Hold down <img src="images/cycle_button.png" alt="CYCLE" width="35"> and press the <img src="images/record_button.png" alt="RECORD" width="27"> button to save the current project in FL Studio. The button will flash 3 times to indicate that the save was triggered.
 
 
 ## Control modes
@@ -99,15 +96,17 @@ The nanometer script currently has three individual control-modes: The mixer, th
 ## Mixer controls
 
 The nanometer script gives you full control of all the insert tracks in the mixer including the master
-track. The nanoKONTROL2 has 8 control groups, each with it's own slider, knob and buttons for <img src="images/solo_button.png" alt="SOLO" width="25">, <img src="images/mute_button.png" alt="MUTE" width="25"> and <img src="images/rec_button.png" alt="REC" width="25">. At startup, the 8 control groups will control insert tracks 1 to 8.
+track. The nanoKONTROL2 has 8 control groups, each with it's own slider, knob and buttons for <img src="images/solo_button.png" alt="SOLO" width="25">, <img src="images/mute_button.png" alt="MUTE" width="25"> and <img src="images/rec_button.png" alt="REC" width="25">. At startup, the control groups will control insert tracks 1 to 8.
 
 ### Moving controlled tracks
 
-The 8 insert tracks that are currently controlled by the nanoKONTROL2 are marked in green by default and has brackets around their names (please refer to the config). Press the <img src="images/marker_buttons.png" alt="PREV/NEXT MARKER" width="80"> buttons to move the controlled tracks left or right of their current position by 1 track for each press.
+The 8 insert tracks that are currently controlled by the nanoKONTROL2 are marked in green by default and has brackets around their names. Press the <img src="images/marker_buttons.png" alt="PREV/NEXT MARKER" width="80"> buttons to move the marked tracks left or right of their current position by 1 track for each press.
 
-You can also relocate all the controlled tracks anywhere in the mixer by clicking on the track you want to control and and then press the <img src="images/set_button.png" alt="SET MARKER" width="35"> button. The whole group will then move to the track you selected.
+You can also relocate all the controlled tracks anywhere in the mixer by clicking on the track you want to control and pressing the <img src="images/set_button.png" alt="SET MARKER" width="35"> button. The marked/controlled tracks will then be moved to the track you selected.
 
-_**Note:** The master track can be locked to the first control group with the_ `StickyMaster` _option. Please refer to the config._
+_**Notes:**_
+1) The color marking and name bracketing can be disabled.
+2) _The master track can be locked to the first control group with the_ `StickyMaster` _option. Please refer to the config for more mixer options._
 
 ### Selecting tracks
 
@@ -125,9 +124,9 @@ _**Notes:**_
 
 ### SOLO and MUTE buttons
 
-The <img src="images/solo_button.png" alt="SOLO" width="25"> and <img src="images/mute_button.png" alt="MUTE" width="25"> buttons are used to toggle Solo/Mute for each of the 8 insert tracks in the controlled group. The buttons will be lit while the tracks in the control groups are soloed/muted. This only works while the peak meter is inactive.
+The <img src="images/solo_button.png" alt="SOLO" width="25"> and <img src="images/mute_button.png" alt="MUTE" width="25"> buttons are used to toggle Solo/Mute for each of the 8 insert tracks marked in the mixer. The buttons will be lit while the tracks are in their respective soloed/muted state. This only works while the peak meter lightbars are inactive.
 
-_**Note:** The peak meter can be disabled permanently with the_ `PeakMeter` _option. Please refer to the config._
+_**Note:** The peak meter lightbars can be disabled permanently with the_ `PeakMeter` _option. Please refer to the config._
 
 ### REC button
 
@@ -146,7 +145,7 @@ Pressing the <img src="images/marker_buttons.png" alt="PREV/NEXT MARKER" width="
 
 ### Soloing and muting channels
 
-The <img src="images/solo_button.png" alt="SOLO" width="25"> and <img src="images/mute_button.png" alt="MUTE" width="25"> buttons in the first control group will Solo/Mute the selected channel. The buttons will also light up to indicate if the selected channel is currently soloed or muted.
+The <img src="images/solo_button.png" alt="SOLO" width="25"> and <img src="images/mute_button.png" alt="MUTE" width="25"> buttons in the first control group will Solo/Mute the currently selected channel. When soloed/muted, the buttons will be lit to indicate the current state.
 
 ### Displaying a plugin window
 
@@ -154,7 +153,7 @@ Press <img src="images/set_button.png" alt="SET MARKER" width="35"> to display t
 
 ### Mixer Track Routing
 
-The knob in the first control group can be used change the mixer track routing of the currently selected channel. Turning the knob will scroll through the targeted tracks.
+The knob in the first control group can be used change the mixer track routing of the currently selected channel. Turning the knob will scroll through the targeted tracks in the mixer.
 
 _**Note:** The default setting may cause the targeted tracks to "jump" when the physical knob is not aligned with the targeted track. This can be prevented by enabling the_ `PickupValues` _option. Please refer to the config._
 
