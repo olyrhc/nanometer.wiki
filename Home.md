@@ -38,8 +38,7 @@ Do the same in the **Input** field. Make sure the **Port** number matches the nu
 
 Click on **Controller type** under the **Input** field.  
 <img src="images/settings_controltype.png">  
-It will bring up a big list of devices. Click on the nanometer script in the list. If the script was installed correctly, it should show up as:  
-`nanometer (KORG nanoKONTROL2)(user)`
+It will bring up a huge list of devices to choose from. Click on the nanometer script in the list. If the script was installed correctly, it should show up as: `nanometer (KORG nanoKONTROL2)(user)`
 
 Lastly, make sure the device is enabled. There should be a green light to the left of **Controller type**. (If it's not green, click on it).  
 <img src="images/settings_enable.png">
@@ -54,7 +53,7 @@ The installation is now complete and the script should be active. Try it out by 
 _**Notes:**_
 1) _For more detailed instructions on how to install the Korg Kontrol Editor and write the scene-data file, please refer to [this page]()._
 2) _The location of the user-data folder depends on your OS and how it's been set up in FL Studio. You can learn more about how to locate your user-data folder in [FL Studios manual](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/envsettings_files.htm)._
-3) _You can pick any **Port** number in the MIDI settings as long as it's not in use by another device._
+3) _The script will not work if you set its **Port** number to a number that's already used by another device!_
 
 
 ## Peak meter lights
