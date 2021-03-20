@@ -1,4 +1,4 @@
-## The config
+## Configuration
 
 The nanometer script can easily be configured through the `config.py` file which contains various options and settings that can be enabled or disabled.
 
@@ -17,13 +17,13 @@ _**Note:** The nanometer script needs to be restarted for any changes you've mad
 ||
 |**TransportChan**|
 |Values accepted: 1 to 16|
-|Default value = 14|
+|Default value: 14|
 |Description: The MIDI channel used for the transport controls. Don't change this unless you have a reason to.|
 ||
 ||
 |**SleepTimer**|
 |Values accepted: 0 to 300|
-|Default value = 5|
+|Default value: 5|
 |Description: The number of minutes before the nanometer script enters the pause mode. Setting this to 0 will disable the pause-mode.|
 ||
 ||
