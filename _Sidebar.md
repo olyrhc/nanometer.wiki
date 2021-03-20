@@ -7,7 +7,7 @@
 * [Quick save](Home/#quick-save)
 * [Pause mode](Home/#pause-mode)
 * [Control modes](Home/#control-modes)
-* [**Mixer controls**](Home/#mixer-controls)
+* [**Mixer controls**](https://github.com/olyrhc/nanometer/wiki#mixer-controls)
 * [Moving controlled tracks](Home/#moving-controlled-tracks)
 * [Selecting tracks](Home/#selecting-tracks)
 * [Sliders and knobs](Home/#sliders-and-knobs)
