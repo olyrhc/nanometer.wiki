@@ -1,5 +1,5 @@
 ## Table of contents
-* [Introduction](wiki#introduction)
+* [Introduction](/Home#introduction)
 * [Prerequisites and installation](#prerequisites-and-installation)
 * [Peak meter lights](#peak-meter-lights)
 * [Transport buttons](#transport-buttons)
