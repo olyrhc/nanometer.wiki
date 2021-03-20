@@ -66,8 +66,7 @@ The lights react to sound starting at -48dB and above. If the signal goes above 
 _**Notes:**_
 1) _The_ `BigMeter` _option can be used to replace the stereo/mono lightbars with a single lightbar that engages all three rows simultaneously._
 2) _The clipping-feature can be disabled with the_ `Clipping` _option._
-3) _The peak meter function is always enabled by default and will react to any sound coming out of the Master-track. This can be changed with the_ `SelectedPeak` _option. Please refer to the config for more peak meter options._
-
+3) _The peak meter function is always enabled by default and will react to any sound coming out of the Master-track. This can be changed with the_ `SelectedPeak` _option. Please refer to the [config](/olyrhc/nanometer/wiki/Config) for more peak meter options._
 
 ## Transport-buttons
 
@@ -86,12 +85,13 @@ Hold down <img src="images/cycle_button.png" alt="CYCLE" width="35"> and press t
 ## Pause mode
 Pause mode automatically becomes active when FL Studio and the nanoKONTROL2 has been inactive for a period of at least 5 minutes. In this mode, the <img src="images/solo_button.png" alt="SOLO" width="25">, <img src="images/mute_button.png" alt="MUTE" width="25"> and <img src="images/rec_button.png" alt="REC" width="25"> buttons will light up randomly in intervals until either a button is pressed or the script detects some activity in FL Studio.
 
-_**Note:** The inactivity time can be changed with the_ `SleepTimer` _option. Please refer to the config._
+_**Note:** The inactivity time can be changed with the_ `SleepTimer` _option. Please refer to the [config](/olyrhc/nanometer/wiki/Config)._
 
 ## Control modes
 
 The nanometer script currently has three individual control-modes: The mixer, the channelrack and the Playlist. At startup, the mixer mode is active. To switch mode, press the <img src="images/cycle_button.png" alt="CYCLE" width="35"> button.
 
+_**Note:** Each individual control mode can be disabled permanently. Please refer to the [config](/olyrhc/nanometer/wiki/Config)._
 
 ## Mixer controls
 
@@ -106,38 +106,38 @@ You can also relocate all the controlled tracks anywhere in the mixer by clickin
 
 _**Notes:**_
 1) The color marking and name bracketing can be disabled.
-2) _The master track can be locked to the first control group with the_ `StickyMaster` _option. Please refer to the config for more mixer options._
+2) _The master track can be locked to the first control group with the_ `StickyMaster` _option. Please refer to the [config](/olyrhc/nanometer/wiki/Config) for more mixer options._
 
 ### Selecting tracks
 
 Press the <img src="images/track_buttons.png" alt="PREV/NEXT TRACK" width="80"> buttons to select the previous or next track in the mixer. By default, it steps through all the tracks in the mixer.  
 
-_**Note:** This can be changed with the_ `TrackRangeOnly` _option to only step through the tracks within the current controlled group instead. Please refer to the config._
+_**Note:** This can be changed with the_ `TrackRangeOnly` _option to only step through the tracks within the current controlled group instead. Please refer to the [config](/olyrhc/nanometer/wiki/Config)._
 
 ### Sliders and Knobs
 
 The sliders and knobs on the nanoKONTROL2 controls the faders and the panning in the mixer. The default behaviour will instantly move the faders and panning in the mixer to the corresponding position of the physical slider/knob.
 
 _**Notes:**_
-1) _The_ `PickupValues` _option affects how the faders/knobs in FL Studio react to the physical sliders/knobs. Please refer to the config._
+1) _The_ `PickupValues` _option affects how the faders/knobs in FL Studio react to the physical sliders/knobs. Please refer to the [config](/olyrhc/nanometer/wiki/Config)._
 2) _Be aware that the colors of the controlled tracks in the mixer can interfere with your own color-scheme, particularly when saving a project while the mixer-mode is active. Please refer to the FAQ for more info on how to mitigate this problem._
 
 ### SOLO and MUTE buttons
 
 The <img src="images/solo_button.png" alt="SOLO" width="25"> and <img src="images/mute_button.png" alt="MUTE" width="25"> buttons are used to toggle Solo/Mute for each of the 8 insert tracks marked in the mixer. The buttons will be lit while the tracks are in their respective soloed/muted state. This only works while the peak meter lightbars are inactive.
 
-_**Note:** The peak meter lightbars can be disabled permanently with the_ `PeakMeter` _option. Please refer to the config._
+_**Note:** The peak meter lightbars can be disabled permanently with the_ `PeakMeter` _option. Please refer to the [config](/olyrhc/nanometer/wiki/Config)._
 
 ### REC button
 
 Press the <img src="images/rec_button.png" alt="REC" width="25"> button in each of the control groups to select the mixer track of that particular group.  
 
-_**Note:** This behaviour can be changed with the_ `ArmedTracks` _option to control the arm switch of each track instead. Please refer to the config._
+_**Note:** This behaviour can be changed with the_ `ArmedTracks` _option to control the arm switch of each track instead. Please refer to the [config](/olyrhc/nanometer/wiki/Config)._
 
 
 ## Channelrack controls
 
-_**Note:** The nanometer script treats the channelrack functions as an individual mode. While the channelrack control mode is active, the mixer and playlist controls will be disabled. You can easily switch between the modes by pressing the <img src="images/cycle_button.png" alt="CYCLE" width="35"> button._
+_**Note:** The nanometer script treats the channelrack controls as an individual mode. While the channelrack control mode is active, the mixer and playlist controls will be disabled. You can easily switch between the modes by pressing the <img src="images/cycle_button.png" alt="CYCLE" width="35"> button._
 
 ### Selecting channels
 
@@ -155,12 +155,12 @@ Press <img src="images/set_button.png" alt="SET MARKER" width="35"> to display t
 
 The knob in the first control group can be used change the mixer track routing of the currently selected channel. Turning the knob will scroll through the targeted tracks in the mixer.
 
-_**Note:** The default setting may cause the targeted tracks to "jump" when the physical knob is not aligned with the targeted track. This can be prevented by enabling the_ `PickupValues` _option. Please refer to the config._
+_**Note:** The default setting may cause the targeted tracks to "jump" when the physical knob is not aligned with the targeted track. This can be prevented by enabling the_ `PickupValues` _option. Please refer to the [config](/olyrhc/nanometer/wiki/Config)._
 
 
 ## Playlist controls
 
-_**Note:** The nanometer script treats the playlist functions as an individual mode. While the playlist control mode is active, the mixer and channelrack controls will be disabled. You can easily switch between the modes by pressing the <img src="images/cycle_button.png" alt="CYCLE" width="35"> button._
+_**Note:** The nanometer script treats the playlist controls as an individual mode. While the playlist control mode is active, the mixer and channelrack controls will be disabled. You can easily switch between the modes by pressing the <img src="images/cycle_button.png" alt="CYCLE" width="35"> button._
 
 ### Selecting patterns
 
@@ -186,6 +186,6 @@ _**Hint:** Both sliders can be moved simultaneously to zoom horizontally and ver
 
 ### Adjusting the tempo
 
-The knob in the first control group can be used to adjust the tempo from 80 to 206 BPM in 1 BPM steps. The range can be changed in the config.  
+The knob in the first control group can be used to adjust the tempo from 80 to 206 BPM in 1 BPM steps. The range can be changed in the [config](/olyrhc/nanometer/wiki/Config).  
 
 _**Note:** This function is also affected by the_ `PickupValues` _option._
