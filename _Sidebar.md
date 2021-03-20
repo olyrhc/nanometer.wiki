@@ -25,5 +25,5 @@
 * [Scrolling between markers](Home/#scrolling-between-markers)
 * [Zooming horizontally and vertically](Home/#zooming-horizontally-and-vertically)
 * [Adjusting the tempo](Home/#adjusting-the-tempo)
-## Configuring the script
+##
 * [Configuration](Config)
