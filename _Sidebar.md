@@ -25,5 +25,5 @@
 * [Scrolling between markers](#scrolling-between-markers)
 * [Zooming horizontally and vertically](#zooming-horizontally-and-vertically)
 * [Adjusting the tempo](#adjusting-the-tempo)
-The config
-* [a relative link](Config.md)
+## Configuration options
+* [The config](Config)
