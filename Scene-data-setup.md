@@ -3,10 +3,10 @@ Your KORG nanoKONTROL2 first needs to be setup correctly in order for the nanome
 
 Before you launch the Kontrol Editor, make sure that your nanoKONTROL2 is properly connected to your computer and that no other software that communicates with MIDI devices (FL Studio for instance) is running.
 
-1) Launch the KORG Kontrol Editor. It will display a list of target devices. If your nanoKONTROL2 is connected, it should appear in this list.  
+1) Launch the KORG Kontrol Editor. It will display a list of target devices. If your nanoKONTROL2 is connected, it should appear in this list. Click OK.  
 ![](images/korg_editor1.png)
 
-2) Click OK. The editor will display a view of the button layout of the nanoKONTROL2.  
+2) The editor will display a view of the button layout of the nanoKONTROL2.  
 ![](images/korg_editor2.png)
 
 3) Click & Drag the icon of the nanometer.nktrl2_data file and drop it on the Kontrol Editor window. A dialog box will appear that asks if you want to save the changes. If your current scene-data settings are important to you, you can click **Yes** here and save them before you continue. Otherwise, click **No**.  
