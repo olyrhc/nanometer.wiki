@@ -3,7 +3,7 @@ Your KORG nanoKONTROL2 first needs to be setup correctly in order for the nanome
 
 Before you launch the Kontrol Editor, make sure that your nanoKONTROL2 is properly connected to your computer and that no other software that communicates with MIDI devices (FL Studio for instance) is running.
 
-1) Launch the KORG Kontrol Editor. It will display a list of detected MIDI hardware. If your nanoKONTROL2 is connected, it should appear in this list.  
+1) Launch the KORG Kontrol Editor. It will display a list of target devices. If your nanoKONTROL2 is connected, it should appear in this list.  
 ![](images/korg_editor1.png)
 
 2) Click OK. The editor will display a view of the button layout of the nanoKONTROL2.  
