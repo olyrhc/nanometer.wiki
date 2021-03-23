@@ -9,7 +9,7 @@ Before you launch the Kontrol Editor, make sure that your nanoKONTROL2 is proper
 2) The editor will display a view of the button layout of the nanoKONTROL2.  
 ![](images/korg_editor2.png)
 
-3) Click & Drag the icon of the nanometer.nktrl2_data file and drop it on the Kontrol Editor window. A dialog box will appear that asks if you want to save the changes. If your current scene-data settings are important to you, you can click **Yes** here and save them before you continue. Otherwise, click **No**.  
+3) Click & Drag the icon of the `nanometer.nktrl2_data` file and drop it on the Kontrol Editor window. A dialog box will appear that asks if you want to save the changes. If your current scene-data settings are important to you, you can click **Yes** here and save them before you continue. Otherwise, click **No**.  
 ![](images/korg_editor3.png)
 
 4) The numbers in the fields over the buttons should now look exactly like the picture below.  
@@ -21,4 +21,4 @@ Before you launch the Kontrol Editor, make sure that your nanoKONTROL2 is proper
 6) A dialog box will appear that asks you to confirm that you wish to overwrite the old settings. Click OK.  
 ![](images/korg_editor6.png)
 
-The nanometer scene_data settings are now stored on your nanoKontrol2 unit. You can close the Kontrol Editor and resume with the installation of the script.
+The nanometer scene-data settings are now stored on your nanoKontrol2 unit. You can close the Kontrol Editor and resume with the installation of the script.
