@@ -5,7 +5,9 @@ Before you launch the Kontrol Editor, make sure that your nanoKONTROL2 is proper
 
 1) Launch the KORG Kontrol Editor. If your nanoKONTROL2 is connected, it should appear in this list. ![](images/korg_editor1.png)
 2) Click OK. The editor will display a view of the button layout of the nanoKONTROL2.![](images/korg_editor2.png)
-3) Click & Drag the icon of the nanometer.nktrl2_data file and drop it on the Kontrol Editor window. A request will appear that asks if you want to save the changes. If your current scene-data settings are important to you, you can click **Yes** here and save them before you continue. Otherwise, click **No**.  ![](images/korg_editor3.png)
+3) Click & Drag the icon of the nanometer.nktrl2_data file and drop it on the Kontrol Editor window. A request will appear that asks if you want to save the changes. If your current scene-data settings are important to you, you can click **Yes** here and save them before you continue. Otherwise, click **No**.  
+
+![](images/korg_editor3.png)
 4. The numbers in the fields over the buttons should now look exactly like the picture below.![](images/korg_editor4.png)
 5) Click on "Communication" in the Kontrol Editor menu and choose "Write Scene Data".  <img src="images/korg_editor5.png">
 6. You will see a warning request that asks you to confirm that you want to overwrite the old settings. Click OK.![](images/korg_editor6.png)
