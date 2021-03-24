@@ -21,6 +21,6 @@ You can set the color with the `HighlightColor` option in the config. Due to the
 5) Click in the box with the title "_Command to execute_" and type in: `getTrackColor(9)` and press enter.  
 ![](images/script_output1.png)
 6) Look for the negative number in the Output-window. Thus is the number you want!  
-![](images/script_output1.png)
+![](images/script_output2.png)
 7) Write this number in the config-file like this: `HighlightColor = -13279841`.
 8) Save the config and click on the "Reload script" button in the Script Output window. The highlighted mixertracks are now blue!
