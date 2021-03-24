@@ -11,19 +11,18 @@ _**Note:** If you don't want the controlled mixertracks to be highlighted at all
 #### I don't like the color used for the highlighted tracks!
 ### Solution:
 
-You can set the color with the `HighlightColor` option in the [config](/olyrhc/nanometer/wiki/Config). Due to the way FL Studio works, the option only accepts negative float-values in RGBA-format. To get the correct value for a chosen color, you can do the following:
+You can set it to your prefered color with the `HighlightColor` option in the [config](/olyrhc/nanometer/wiki/Config). Due to the way FL Studio works, the option only accepts negative float-values in RGBA-format. To get the correct value for a chosen color, you can do the following:
 
-1) Right-click on an empty (not highlighted) track in the mixer. We'll use track 9 in this example.  
-2) Select the "Rename / color..." option in the mixertrack menu.
-3) Select the desired color. In this example, we'll pick Steel Blue. Click **Accept**.  
+1) Right-click on an empty (not highlighted) track in the mixer. We'll use track 9 in this example. Select the "Rename / color..." option in the mixertrack menu.
+2) Select the desired color. In this example, we'll pick Steel Blue. Click **Accept**.  
 ![](images/trackcolor.png)
-4) Enter the View-menu on the menu-bar and click on "Script Output".
-5) Click in the box with the title "_Command to execute_" and type in: `getTrackColor(9)` and press Enter.  
+3) Enter the View-menu on the menu-bar and click on "Script Output".
+4) Click in the box with the title "_Command to execute_" and type in: `getTrackColor(9)` and press Enter.  
 ![](images/script_output1.png)
-6) Look for the negative number in the Output-window. This is the number you want!  
+5) Look for the negative number in the Output-window. This is the number you want!  
 ![](images/script_output2.png)
-7) Write this number in the config-file like this: `HighlightColor = -13279841`.
-8) Save the config and click on the "Reload script" button in the Script Output window. The highlighted mixertracks are now blue!
+6) Write this number in the config-file like this: `HighlightColor = -13279841`.
+7) Save the config and click on the "Reload script" button in the Script Output window. The highlighted mixertracks are now blue!
 
 ##
 #### The volume spikes/jumps when I move a slider or knob on the nanoKONTROL2
