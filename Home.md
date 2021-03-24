@@ -19,7 +19,7 @@ _Scene-data file for the KORG Kontrol Editor_
 
 Before installing the script, your Korg nanoKONTROL2 must be setup to handle the MIDI CC-codes that the script uses to communicate with the device. To do this, you need to download and install the Korg Kontrol Editor first.
 
-Open the included scene-data file "nanometer.nktrl2_data" in the Korg Kontrol Editor and write the scene-data to your unit. This will erase any previous scene-data you had before, so make sure you have a backup of it if you for some reason need to restore it later.
+Open the included scene-data file `nanometer.nktrl2_data` in the Korg Kontrol Editor and write the scene-data to your unit. This will erase any previous scene-data you had before, so make sure you have a backup of it if you for some reason need to restore it later.
 
 Once the scene-data file has been setup, it's time to install the script itself. 
 Copy the entire folder named `KORG nanoKONTROL2` (containing the two .py files) into FL Studios user-data folder at the location where the MIDI-scripts are located.
@@ -30,10 +30,10 @@ In Windows, this usually means:
 When the files are in place, the script needs to be assigned to the KORG nanoKONTROL2 device in FL Studio.
 Launch FL Studio and go to Options -> MIDI settings (in the menu).
 
-Click on nanoKONTROL2 in the **Output** field and set **Port** to a unique number (not in use by any other device).
+Click on nanoKONTROL2 in the **Output** field and set **Port** to a unique number (not in use by any other device).  
 <img src="images/settings_output.png">
   
-Do the same in the **Input** field. Make sure the **Port** number matches the number you chose in the **Output** field above.
+Do the same in the **Input** field. Make sure the **Port** number matches the number you chose in the **Output** field above.  
 <img src="images/settings_input.png">
 
 Click on **Controller type** under the **Input** field.  
@@ -43,7 +43,7 @@ It will bring up a huge list of devices to choose from. Click on the nanometer s
 Lastly, make sure the device is enabled. There should be a green light to the left of **Controller type**. (If it's not green, click on it).  
 <img src="images/settings_enable.png">
 
-If everything was done correctly, it should look something like this:
+If everything was done correctly, it should look something like this:  
 <img src="images/settings_finished.png">
 
 Before you close the MIDI settings window, press **Refresh device list** so the new changes takes hold.
