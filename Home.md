@@ -19,21 +19,21 @@ _Scene-data file for the KORG Kontrol Editor_
 
 Before installing the script, your Korg nanoKONTROL2 must be setup to handle the MIDI CC-codes that the script uses to communicate with the device. To do this, you need to download and install the Korg Kontrol Editor first.
 
-Open the included scene-data file "nanometer.nktrl2_data" in the Korg Kontrol Editor and write the scene-data to your unit. This will erase any previous scene-data you had before, so make sure you have a backup of it if you for some reason need to restore it later.
+Open the included scene-data file `nanometer.nktrl2_data` in the Korg Kontrol Editor and write the scene-data to your unit. This will erase any previous scene-data you had before, so make sure you have a backup of it if you for some reason need to restore it later.
 
 Once the scene-data file has been setup, it's time to install the script itself. 
-Copy the entire folder named `KORG nanoKONTROL 2` (containing the two .py files) into FL Studios user-data folder at the location where the MIDI-scripts are located.
+Copy the entire folder named `KORG nanoKONTROL2` (containing the two .py files) into FL Studios user-data folder at the location where the MIDI-scripts are located.
 
 In Windows, this usually means:
-	**`C:\Users\<Your Name>\Documents\Image-Line\FL Studio\Settings\Hardware\`**
+	**`%username%\Documents\Image-Line\FL Studio\Settings\Hardware\`**
 
 When the files are in place, the script needs to be assigned to the KORG nanoKONTROL2 device in FL Studio.
 Launch FL Studio and go to Options -> MIDI settings (in the menu).
 
-Click on nanoKONTROL2 in the **Output** field and set **Port** to a unique number (not in use by any other device).
+Click on nanoKONTROL2 in the **Output** field and set **Port** to a unique number (not in use by any other device).  
 <img src="images/settings_output.png">
   
-Do the same in the **Input** field. Make sure the **Port** number matches the number you chose in the **Output** field above.
+Do the same in the **Input** field. Make sure the **Port** number matches the number you chose in the **Output** field above.  
 <img src="images/settings_input.png">
 
 Click on **Controller type** under the **Input** field.  
@@ -43,7 +43,7 @@ It will bring up a huge list of devices to choose from. Click on the nanometer s
 Lastly, make sure the device is enabled. There should be a green light to the left of **Controller type**. (If it's not green, click on it).  
 <img src="images/settings_enable.png">
 
-If everything was done correctly, it should look something like this:
+If everything was done correctly, it should look something like this:  
 <img src="images/settings_finished.png">
 
 Before you close the MIDI settings window, press **Refresh device list** so the new changes takes hold.
@@ -51,7 +51,7 @@ Before you close the MIDI settings window, press **Refresh device list** so the 
 The installation is now complete and the script should be active. Try it out by playing a sound in FL Studio and see if the buttons on your KORG nanoKONTROL2 lights up.
 
 _**Notes:**_
-1) _For more detailed instructions on how to install the Korg Kontrol Editor and write the scene-data file, please refer to [this page]()._
+1) _For more detailed instructions on how to install the Korg Kontrol Editor and write the scene-data file, please refer to [this page](/olyrhc/nanometer/wiki/Scene-data-setup)._
 2) _The location of the user-data folder depends on your OS and how it's been set up in FL Studio. You can learn more about how to locate your user-data folder in [FL Studios manual](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/envsettings_files.htm)._
 3) _The script will not work if you set its **Port** number to a number that's already used by another device!_
 
@@ -186,6 +186,6 @@ _**Hint:** Both sliders can be moved simultaneously to zoom horizontally and ver
 
 ### Adjusting the tempo
 
-The knob in the first control group can be used to adjust the tempo from 80 to 206 BPM in 1 BPM steps. The range can be changed in the [config](/olyrhc/nanometer/wiki/Config).  
+The knob in the first control group can be used to adjust the tempo from 80 to 205 BPM in 1 BPM increments. The range can be changed in the [config](/olyrhc/nanometer/wiki/Config).  
 
 _**Note:** This function is also affected by the_ `PickupValues` _option._

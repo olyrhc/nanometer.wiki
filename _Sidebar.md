@@ -27,3 +27,4 @@
 * [Adjusting the tempo](/olyrhc/nanometer/wiki#adjusting-the-tempo)
 ##
 * [Configuration](/olyrhc/nanometer/wiki/Config)
+* [Scene-data setup](/olyrhc/nanometer/wiki/Scene-data-setup)
