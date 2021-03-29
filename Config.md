@@ -4,7 +4,7 @@ The nanometer script can easily be configured through the `config.py` file which
 
 Edit `config.py` in a text-editor of your choice (i.e. Notepad in Windows works fine). Some options takes a numeric value while others consist of a statement that tells the script whether that option is True or False.
 
-_**Note:** The nanometer script needs to be restarted for any changes you've made to take effect. You can restart the script from the **Script Output** window which is located in FL Studios View-menu._  
+_**Note:** The nanometer script needs to be restarted for any changes you've made to take effect. You can restart the script from the **Script output** window which is located in FL Studios View-menu._  
 ![](images/viewmenu.png)
 ![](images/reload_script.png)
 
@@ -32,100 +32,100 @@ _**Note:** The nanometer script needs to be restarted for any changes you've mad
 |**HighlightColor**|
 |Values accepted: -15461356 to -1|
 |Default value: -11835046|
-|Description: This sets the color of the mixer tracks controlled by the script.|
+|Description: This sets the color of the mixer tracks controlled by the script. Please see the [FAQ page](/olyrhc/nanometer/wiki/FAQ) for more details.|
 ||
 ||
 |**MixerMode**|
-|Values accepted: True or False|
-|Default: True|
-|Description: This enables/disables the mixer controls. Set this to False if you for some reason don't want/need to control the mixer from the nanoKONTROL2.|
+|Values accepted: _True_ or _False_|
+|Default: _True_|
+|Description: This enables/disables the mixer controls. Set this to _False_ if you for some reason don't want/need to control the mixer from the nanoKONTROL2.|
 ||
 ||
 |**ChannelrackMode**|
-|Values accepted: True or False|
-|Default: True|
-|Description: This enables/disables the channelrack controls. Set this to False if you for some reason don't want/need to control the channelrack from the nanoKONTROL2.|
+|Values accepted: _True_ or _False_|
+|Default: _True_|
+|Description: This enables/disables the channelrack controls. Set this to _False_ if you for some reason don't want/need to control the channelrack from the nanoKONTROL2.|
 ||
 ||
 |**PlaylistMode**|
-|Values accepted: True or False|
-|Default: True|
-|Description: This enables/disables the playlist controls. Set this to False if you for some reason don't want/need to control the playlist from the nanoKONTROL2.|
+|Values accepted: _True_ or _False_|
+|Default: _True_|
+|Description: This enables/disables the playlist controls. Set this to _False_ if you for some reason don't want/need to control the playlist from the nanoKONTROL2.|
 ||
 ||
 |**PeakMeter**|
-|Values accepted: True or False|
-|Default: True|
-|Description: This enables/disables the peak meter light function. Set this to False if you don't want the Solo, Mute and Rec button lights to be used as a peak meter.|
+|Values accepted: _True_ or _False_|
+|Default: _True_|
+|Description: This enables/disables the peak meter light function. Set this to _False_ if you don't want the Solo, Mute and Rec button lights to be used as a peak meter.|
 ||
 ||
 |**PlayingOnly**|
-|Values accepted: True or False|
-|Default: False|
+|Values accepted: _True_ or _False_|
+|Default: _False_|
 |Description: The Peak meter will only react to sounds while pattern/song mode is playing.|
 ||
 ||
 |**ReversePeak**|
-|Values accepted: True or False|
-|Default: False|
+|Values accepted: _True_ or _False_|
+|Default: _False_|
 |Description: Makes the peak meter lights move in reverse (right to left).|
 ||
 ||
 |**BigMeter**|
-|Values accepted: True or False|
-|Default: False|
-|Description: If set to True, this option will replace the stereo/mono lightbars with one big lightbar that uses all 3 lightrows.|
+|Values accepted: _True_ or _False_|
+|Default: _False_|
+|Description: If set to _True_, this option will replace the stereo/mono lightbars with one big lightbar that uses all 3 lightrows.|
 ||
 ||
 |**Clipping**|
-|Values accepted: True or False|
-|Default: True|
-|Description: Enables/Disables the clipping light-feature on the peak meter. The peak meter reacts to sounds between -48dB to 0dB. When a sound goes above 0dB (i.e is "clipping"), the script will leave the last light on the peak meter lit for 3 seconds to indicate that the signal was clipping. Set this to False if you don't want the lights to react this way when the audiosignal is clipping.|
+|Values accepted: _True_ or _False_|
+|Default: _True_|
+|Description: Enables or disables the clipping feature of the peak meter lightbars. The peak meter reacts to sounds between -48dB to 0dB. When a sound goes above 0dB (i.e is "clipping"), the script will leave the last light on the peak meter lit for 3 seconds to indicate that the signal was clipping. Set this to _False_ if you don't want the lights to react this way when the audiosignal is clipping.|
 ||
 ||
 |**SelectedPeak**|
-|Values accepted: True or False|
-|Default: False|
+|Values accepted: _True_ or _False_|
+|Default: _False_|
 |Description: By default, the peak meter will only react to sound coming out of the master track in the mixer. You can change this so that it reacts to any track that is currently selected, i.e. you can set which track should be the active "peak meter track" by just clicking on it in the mixer.|
 ||
 ||
 |**ArmedTracks**|
-|Values accepted: True or False|
-|Default: False|
+|Values accepted: _True_ or _False_|
+|Default: _False_|
 |Description: Decides what the R-buttons in the 8 control groups should be used for. Enable this to use the R-buttons for arming tracks instead of just selecting tracks.|
 ||
 ||
 |**ExclusiveSelect**|
-|Values accepted: True or False|
-|Default: True|
-|Description: Enables or disables exclusive track selection. Disable this if you want to select more than one track at a time with the R-buttons. This option only works if "ArmedTracks" is set to False.|
+|Values accepted: _True_ or _False_|
+|Default: _True_|
+|Description: Enables or disables exclusive track selection. Disable this if you want to select more than one track at a time with the R-buttons. This option only works if "ArmedTracks" is set to _False_.|
 ||
 ||
 |**TrackRangeOnly**|
-|Values accepted: True or False|
-|Default: False|
+|Values accepted: _True_ or _False_|
+|Default: _False_|
 |Description: By default, the PREV/NEXT TRACK buttons can be used to select any track in the mixer. This option will limit the selection to the mixertracks currently controlled by the nanoKONTROL2.|
 ||
 ||
 |**StickyMaster**|
-|Values accepted: True or False|
-|Default: False|
+|Values accepted: _True_ or _False_|
+|Default: _False_|
 |Description: This option locks the master track to the first control group. This means that when you move the controlled tracks in the mixer, only groups 2 to 8 will be affected. The first group will always control the master track independent of the other 7 groups/tracks.|
 ||
 ||
 |**ColoredRange**|
-|Values accepted: True or False|
-|Default: True|
+|Values accepted: _True_ or _False_|
+|Default: _True_|
 |Description: This enables/disables the coloring of the mixertracks controlled by the nanoKONTROL2. If you feel that the coloring clashes with your own color scheme, you can disable it with this option.|
 ||
 ||
 |**BracketedRange**|
-|Values accepted: True or False|
-|Default: True|
+|Values accepted: _True_ or _False_|
+|Default: _True_|
 |Description: By default, the script will add brackets to the names of the controlled tracks to make them more easy to identify. Disable this if you don't want the brackets.|
 ||
 ||
 |**PickupValues**|
-|Values accepted: True or False|
-|Default: False|
+|Values accepted: _True_ or _False_|
+|Default: _False_|
 |Description: This affects how faders/pan knobs in FL Studio respond to the sliders/knobs on the nanoKONTROL2. By default, they will be set to the same position as the physical slider/knob regardless of what they were set to before. This can sometimes cause massive "jumps" in volume. If enabled, this option will prevent these jumps by freezing the volume/pan in place until the physical slider/knob on the nanoKONTROL2 catches up to the same position. It might not be to everyones liking so it's disabled by default.|
