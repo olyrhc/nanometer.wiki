@@ -4,7 +4,9 @@ The nanometer script can easily be configured through the `config.py` file which
 
 Edit `config.py` in a text-editor of your choice (i.e. Notepad in Windows works fine). Some options takes a numeric value while others consist of a statement that tells the script whether that option is True or False.
 
-_**Note:** The nanometer script needs to be restarted for any changes you've made to take effect. You can restart the script from the **Script Output** window which is located in FL Studios View-menu._
+_**Note:** The nanometer script needs to be restarted for any changes you've made to take effect. You can restart the script from the **Script Output** window which is located in FL Studios View-menu._  
+![](images/viewmenu.png)
+![](images/reload_script.png)
 
 
 |OPTIONS|
@@ -27,7 +29,7 @@ _**Note:** The nanometer script needs to be restarted for any changes you've mad
 |Description: The number of minutes before the nanometer script enters the pause mode. Setting this to 0 will disable the pause-mode.|
 ||
 ||
-|**MarkedTrack**|
+|**HighlightColor**|
 |Values accepted: -15461356 to -1|
 |Default value: -11835046|
 |Description: This sets the color of the mixer tracks controlled by the script.|
