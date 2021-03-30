@@ -8,13 +8,13 @@ There are however a few things you can do to avoid this:
 
  * Use the nanometer quick-save function by holding down the cycle button and pressing the record button.
  * Switch to another mode before you save. The highlighted mixertracks only appear when the mixermode is active.
- * Set the `ColoredRange` option to _False_ in the [config](/olyrhc/nanometer/wiki/Config) to permanently disable the highlights.
+ * Set the `ColoredRange` option to _False_ in the [config](/olyrhc/nanometer/wiki/Config) to disable the highlights permanently.
 
 ---
 #### The script doesn't allow me to change the colors of any highlighted mixertracks!
 ### Solution:
 
-This is intentional. To change the color of one or more tracks that are currently highlighted you must first move the highlighteded area away from the track you want to color. Alternatively, you may switch away from the mixer-mode by pressing the cycle-button and then change the colors of any tracks you want.
+This is intentional. To change the color of one or more tracks that are currently highlighted you must first move the highlighted area away from the track you want to change. Alternatively, you may switch away from the mixer-mode by pressing the cycle-button and then change the colors of any tracks you want.
 
 _**Note:** If you don't want the controlled mixertracks to be highlighted at all, the highlight-feature can be disabled with the `ColoredRange` option in the [config](/olyrhc/nanometer/wiki/Config)._
 
@@ -42,12 +42,12 @@ _**Note:** It's important to write "get" in lowercase and "TrackColor" with capi
 #### The volume spikes/jumps when I move a slider or knob on the nanoKONTROL2
 ### Solution:
 
-This happens when the position of the physical slider or knob is different than the position of the fader/pan-control in the mixer. By default, the nanometer script always update the mixercontrols directly to the positions of the sliders/knobs on the nanoKONTROL2.
+This happens when the position of the physical slider or knob is different than the position of the fader/pan-control in the mixer. By default, the nanometer script always update the mixercontrols directly to the position of the sliders/knobs on the nanoKONTROL2.
 
 If you enable the `PickupValues` option in the [config](/olyrhc/nanometer/wiki/Config), the mixercontrols will instead wait for the position of the physical sliders/knobs to "catch up" before it starts to follow. This approach can feel a little clunky but can sometimes be preferable.
 
 ---
-#### The peak meter lightbars have stopped but it takes forever before the solo/mute buttons respond!
+#### The solo/mute button status-lights takes an unusual amount of time to light back up after I play a sound!
 ### Solution:
 
 The only way for the script to determine if sound playback has stopped is to wait for the sound-signal to die down. This normally takes just a few seconds and as soon as it's quiet, the solo/mute-buttons will become active again. This is not always the case though; If you're using a lot of reverb on a mixertrack, it can take a *very* long time for the sound-signal to die down enough for the script to detect it.
