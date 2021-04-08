@@ -129,3 +129,9 @@ _**Note:** The nanometer script needs to be restarted for any changes you've mad
 |Values accepted: _True_ or _False_|
 |Default: _False_|
 |Description: This affects how faders/pan knobs in FL Studio respond to the sliders/knobs on the nanoKONTROL2. By default, they will be set to the same position as the physical slider/knob regardless of what they were set to before. This can sometimes cause massive "jumps" in volume. If enabled, this option will prevent these jumps by freezing the volume/pan in place until the physical slider/knob on the nanoKONTROL2 catches up to the same position. It might not be to everyones liking so it's disabled by default.|
+||
+||
+|**TempoBase**|
+|Values accepted: 10 to 397|
+|Default: 80|
+|Description: This affects the tempo-knob in the Playlist control-mode. The knob has a range of 125 BPM which means that if you set a base value of 100, the knob will be able to change the tempo between 100 to 225 BPM.
