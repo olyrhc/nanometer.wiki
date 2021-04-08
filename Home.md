@@ -120,7 +120,7 @@ The sliders and knobs on the nanoKONTROL2 controls the faders and the panning in
 
 _**Notes:**_
 1) _The_ `PickupValues` _option affects how the faders/knobs in FL Studio react to the physical sliders/knobs. Please refer to the [config](/olyrhc/nanometer/wiki/Config)._
-2) _Be aware that the colors of the controlled tracks in the mixer can interfere with your own color-scheme, particularly when saving a project while the mixer-mode is active. Please see the [FAQ page](/olyrhc/nanometer/wiki/FAQ) for more details._
+2) _Be aware that the colors of the controlled tracks in the mixer can interfere with your own color-scheme, particularly when saving a project while the mixer-mode is active. Please see the [FAQ & Troubleshooting](/olyrhc/nanometer/wiki/FAQ) page for more details._
 
 ### SOLO and MUTE buttons
 
@@ -189,3 +189,6 @@ _**Hint:** Both sliders can be moved simultaneously to zoom horizontally and ver
 The knob in the first control group can be used to adjust the tempo from 80 to 205 BPM in 1 BPM increments. The range can be changed in the [config](/olyrhc/nanometer/wiki/Config).  
 
 _**Note:** This function is also affected by the_ `PickupValues` _option._
+
+##
+Problems? Please read the [FAQ & Troubleshooting](/olyrhc/nanometer/wiki/FAQ) page.
