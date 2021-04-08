@@ -186,9 +186,11 @@ _**Hint:** Both sliders can be moved simultaneously to zoom horizontally and ver
 
 ### Adjusting the tempo
 
-The knob in the first control group can be used to adjust the tempo from 80 to 205 BPM in 1 BPM increments. The range can be changed in the [config](/olyrhc/nanometer/wiki/Config).  
+The knob in the first control group can be used to adjust the tempo from 80 to 205 BPM in 1 BPM increments.
 
-_**Note:** This function is also affected by the_ `PickupValues` _option._
+_**Notes:**_
+1) _The_ `TempoBase` _option can be used to set the tempo range._
+2) _This function is also affected by the_ `PickupValues` _option. Please refer to the [config](/olyrhc/nanometer/wiki/Config)._
 
 ##
 Problems? Please read the [FAQ & Troubleshooting](/olyrhc/nanometer/wiki/FAQ) page.
