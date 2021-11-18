@@ -125,12 +125,6 @@ _**Note:** The nanometer script needs to be restarted for any changes you've mad
 |Description: By default, the script will add brackets to the names of the controlled tracks to make them more easy to identify. Disable this if you don't want the brackets.|
 ||
 ||
-|**PickupValues**|
-|Values accepted: _True_ or _False_|
-|Default: _False_|
-|Description: This affects how faders/pan knobs in FL Studio respond to the sliders/knobs on the nanoKONTROL2. By default, they will be set to the same position as the physical slider/knob regardless of what they were set to before. This can sometimes cause massive "jumps" in volume. If enabled, this option will prevent these jumps by freezing the volume/pan in place until the physical slider/knob on the nanoKONTROL2 catches up to the same position. It might not be to everyones liking so it's disabled by default.|
-||
-||
 |**TempoBase**|
 |Values accepted: 10 to 397|
 |Default: 80|
