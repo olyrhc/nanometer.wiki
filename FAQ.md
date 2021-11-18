@@ -39,14 +39,6 @@ _**Note:** It's important to write "get" in lowercase and "TrackColor" with capi
 7) Save the config and click on the "Reload script" button in the Script output window. The highlighted mixertracks are now blue!
 
 ---
-#### The volume spikes/jumps when I move a slider or knob on the nanoKONTROL2
-### Solution:
-
-This happens when the position of the physical slider or knob is different than the position of the fader/pan-control in the mixer. By default, the nanometer script always update the mixercontrols directly to the position of the sliders/knobs on the nanoKONTROL2.
-
-If you enable the `PickupValues` option in the [config](/olyrhc/nanometer/wiki/Config), the mixercontrols will instead wait for the position of the physical sliders/knobs to "catch up" before it starts to follow. This approach can feel a little clunky but can sometimes be preferable.
-
----
 #### The solo/mute button status-lights takes an unusual amount of time to light back up after I play a sound!
 ### Solution:
 
