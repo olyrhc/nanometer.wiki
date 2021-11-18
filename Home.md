@@ -118,9 +118,7 @@ _**Note:** This can be changed with the_ `TrackRangeOnly` _option to only step t
 
 The sliders and knobs on the nanoKONTROL2 controls the faders and the panning in the mixer. The default behaviour will instantly move the faders and panning in the mixer to the corresponding position of the physical slider/knob.
 
-_**Notes:**_
-1) _The_ `PickupValues` _option affects how the faders/knobs in FL Studio react to the physical sliders/knobs. Please refer to the [config](/olyrhc/nanometer/wiki/Config)._
-2) _Be aware that the colors of the controlled tracks in the mixer can interfere with your own color-scheme, particularly when saving a project while the mixer-mode is active. Please see the [FAQ & Troubleshooting](/olyrhc/nanometer/wiki/FAQ) page for more details._
+_**Note:**_ Be aware that the colors of the controlled tracks in the mixer can interfere with your own color-scheme, particularly when saving a project while the mixer-mode is active. Please see the [FAQ & Troubleshooting](/olyrhc/nanometer/wiki/FAQ) page for more details._
 
 ### SOLO and MUTE buttons
 
@@ -155,8 +153,6 @@ Press ![SET MARKER](images/set_button.png) to display the plugin window of the s
 
 The knob in the first control group can be used change the mixer track routing of the currently selected channel. Turning the knob will scroll through the targeted tracks in the mixer.
 
-_**Note:** The default setting may cause the targeted tracks to "jump" when the physical knob is not aligned with the targeted track. This can be prevented by enabling the_ `PickupValues` _option. Please refer to the [config](/olyrhc/nanometer/wiki/Config)._
-
 
 ## Playlist controls
 
@@ -188,9 +184,7 @@ _**Hint:** Both sliders can be moved simultaneously to zoom horizontally and ver
 
 The knob in the first control group can be used to adjust the tempo from 80 to 205 BPM in 1 BPM increments.
 
-_**Notes:**_
-1) _The_ `TempoBase` _option can be used to set the tempo range._
-2) _This function is also affected by the_ `PickupValues` _option. Please refer to the [config](/olyrhc/nanometer/wiki/Config)._
+_**Note:** The_ `TempoBase` _option can be used to set the tempo range._
 
 ##
 Problems? Please read the [FAQ & Troubleshooting](/olyrhc/nanometer/wiki/FAQ) page.
