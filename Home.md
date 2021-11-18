@@ -118,7 +118,7 @@ _**Note:** This can be changed with the_ `TrackRangeOnly` _option to only step t
 
 The sliders and knobs on the nanoKONTROL2 controls the faders and the panning in the mixer. The default behaviour will instantly move the faders and panning in the mixer to the corresponding position of the physical slider/knob.
 
-_**Note:**_ Be aware that the colors of the controlled tracks in the mixer can interfere with your own color-scheme, particularly when saving a project while the mixer-mode is active. Please see the [FAQ & Troubleshooting](/olyrhc/nanometer/wiki/FAQ) page for more details._
+_**Note:** Be aware that the colors of the controlled tracks in the mixer can interfere with your own color-scheme, particularly when saving a project while the mixer-mode is active. Please see the [FAQ & Troubleshooting](/olyrhc/nanometer/wiki/FAQ) page for more details._
 
 ### SOLO and MUTE buttons
 
