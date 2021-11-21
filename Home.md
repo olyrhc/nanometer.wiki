@@ -105,7 +105,7 @@ The 8 insert tracks that are currently controlled by the nanoKONTROL2 are marked
 You can also relocate all the controlled tracks anywhere in the mixer by clicking on the track you want to control and pressing the ![SET MARKER](images/set_button.png) button. The marked/controlled tracks will then be moved to the track you selected.
 
 _**Notes:**_
-1) The color marking and name bracketing can be disabled.
+1) _The color marking and name bracketing can be disabled._
 2) _The master track can be locked to the first control group with the_ `StickyMaster` _option. Please refer to the [config](/olyrhc/nanometer/wiki/Config) for more mixer options._
 
 ### Selecting tracks
@@ -116,9 +116,11 @@ _**Note:** This can be changed with the_ `TrackRangeOnly` _option to only step t
 
 ### Sliders and Knobs
 
-The sliders and knobs on the nanoKONTROL2 controls the faders and the panning in the mixer. The default behaviour will instantly move the faders and panning in the mixer to the corresponding position of the physical slider/knob.
+The sliders and knobs on the nanoKONTROL2 controls the faders and the panning in the mixer.
 
-_**Note:** Be aware that the colors of the controlled tracks in the mixer can interfere with your own color-scheme, particularly when saving a project while the mixer-mode is active. Please see the [FAQ & Troubleshooting](/olyrhc/nanometer/wiki/FAQ) page for more details._
+_**Notes:**_
+1) _Pickup mode is supported in FL Studio 20.9+ only._
+2) _Be aware that the colors of the controlled tracks in the mixer can interfere with your own color-scheme, particularly when saving a project while the mixer-mode is active. Please see the [FAQ & Troubleshooting](/olyrhc/nanometer/wiki/FAQ) page for more details._
 
 ### SOLO and MUTE buttons
 
@@ -151,7 +153,9 @@ Press ![SET MARKER](images/set_button.png) to display the plugin window of the s
 
 ### Mixer Track Routing
 
-The knob in the first control group can be used change the mixer track routing of the currently selected channel. Turning the knob will scroll through the targeted tracks in the mixer.
+The knob in the first control group can be used change the mixer track routing of the currently selected channel. Turning the knob will scroll through the targeted tracks in the mixer (the knob first needs to be turned until it picks up the position of the targeted mixer track).
+
+_**Note:** The Mixer Track Routing knob always uses pickup-mode regardless of what it's set to in FL Studios MIDI settings._
 
 
 ## Playlist controls
@@ -182,9 +186,11 @@ _**Hint:** Both sliders can be moved simultaneously to zoom horizontally and ver
 
 ### Adjusting the tempo
 
-The knob in the first control group can be used to adjust the tempo from 80 to 205 BPM in 1 BPM increments.
+The knob in the first control group can be used to adjust the tempo from 80 to 205 BPM in 1 BPM increments. Turn the knob until you find the correct position where it affects the tempo.
 
-_**Note:** The_ `TempoBase` _option can be used to set the tempo range._
+_**Notes:**_
+1) _The Tempo-knob always uses pickup-mode regardless of what it's set to in FL Studios MIDI settings._
+2) _The_ `TempoBase` _option can be used to set the tempo range._
 
 ##
 Problems? Please read the [FAQ & Troubleshooting](/olyrhc/nanometer/wiki/FAQ) page.
