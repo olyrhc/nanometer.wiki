@@ -17,9 +17,9 @@ _Configuration script_
  * **`nanometer.nktrl2_data`**  
 _Scene-data file for the KORG Kontrol Editor_
 
-Before installing the script, your Korg nanoKONTROL2 must be setup to handle the MIDI CC-codes that the script uses to communicate with the device. To do this, you need to download and install the Korg Kontrol Editor first.
+Before installing the script, your Korg nanoKONTROL2 must be setup to handle the MIDI CC-codes that the script uses to communicate with the device. To do this, you need to [download](https://www.korg.com/us/support/download/product/1/133/) and install the Korg Kontrol Editor first.
 
-Open the included scene-data file `nanometer.nktrl2_data` in the Korg Kontrol Editor and write the scene-data to your unit. This will erase any previous scene-data you had before, so make sure you have a backup of it if you for some reason need to restore it later.
+Open the included scene-data file `nanometer.nktrl2_data` in the Korg Kontrol Editor and [write the scene-data to your unit](/olyrhc/nanometer/wiki/Scene-data-setup). This will erase any previous scene-data you had before, so make sure you have a backup of it if you for some reason need to restore it later.
 
 Once the scene-data file has been setup, it's time to install the script itself. 
 Copy the entire folder named `KORG nanoKONTROL2` (containing the two .py files) into FL Studios user-data folder at the location where the MIDI-scripts are located.
