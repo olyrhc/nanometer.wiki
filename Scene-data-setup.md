@@ -21,4 +21,4 @@ Before you launch the Kontrol Editor, make sure that your nanoKONTROL2 is proper
 6) A dialog box will appear that asks you to confirm that you wish to overwrite the old settings. Click OK.  
 ![](images/korg_editor6.png)
 
-The nanometer scene-data settings are now stored on your nanoKontrol2 unit. You can close the Kontrol Editor and resume with the installation of the script.
+The nanometer scene-data settings are now stored on your nanoKontrol2 unit. You can close the Kontrol Editor and [resume](https://github.com/olyrhc/nanometer/wiki#prerequisites-and-installation) with the installation of the script.
