@@ -57,7 +57,7 @@ _**Notes:**_
 
 
 ## Peak meter lights
-The KORG nanoKONTROL2 has 3 horizontal rows of ![SOLO](images/solo_button.png#gh-light-mode-only)![SOLO](images/solo_button.png#gh-dark-mode-only), ![MUTE](images/mute_button.png#gh-light-mode-only) and ![REC](images/rec_button.png#gh-light-mode-only) buttons with lights. The nanometer-script triggers these lights on and off which gives the effect of lightbars, or "peak meters" that react to the sound output from FL Studio.
+The KORG nanoKONTROL2 has 3 horizontal rows of ![SOLO](images/solo_button.png#gh-light-mode-only)![SOLO](images/solo_button_dark.png#gh-dark-mode-only), ![MUTE](images/mute_button.png#gh-light-mode-only) and ![REC](images/rec_button.png#gh-light-mode-only) buttons with lights. The nanometer-script triggers these lights on and off which gives the effect of lightbars, or "peak meters" that react to the sound output from FL Studio.
 
 Stereo sounds will be indicated by two lightbars, one each on the ![SOLO](images/solo_button.png) and ![REC](images/rec_button.png) rows, the former for the left channel and the latter for the right channel. Mono sounds will instead be indicated by a single lightbar on the ![MUTE](images/mute_button.png) row. The nanometer script automatically distinguishes between stereo/mono and will switch between the lightbars immediately when the signal changes.
 
