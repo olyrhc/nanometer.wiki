@@ -26,6 +26,7 @@
 * [Scrolling between markers](/olyrhc/nanometer/wiki#scrolling-between-markers)
 * [Zooming horizontally and vertically](/olyrhc/nanometer/wiki#zooming-horizontally-and-vertically)
 * [Adjusting the tempo](/olyrhc/nanometer/wiki#adjusting-the-tempo)
+* [Controller link mode](/olyrhc/nanometer/wiki#controller-link-mode)
 ##
 * [Configuration](/olyrhc/nanometer/wiki/Config)
 * [FAQ & Troubleshooting](/olyrhc/nanometer/wiki/FAQ)
