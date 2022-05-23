@@ -70,7 +70,14 @@ _**Notes:**_
 
 ## Transport-buttons
 
-The transport-buttons consists of REWIND: ![](images/rewind_button.png), FORWARD: ![](images/forward_button.png), STOP: ![](images/stop_button.png), PLAY: ![](images/play_button.png) and RECORD: ![](images/record_button.png). They will trigger the corresponding functions in FL Studio.  
+The transport-buttons consists of:
+* REWIND: ![](images/rewind_button.png)
+* FORWARD: ![](images/forward_button.png)
+* STOP: ![](images/stop_button.png)
+* PLAY: ![](images/play_button.png)
+* RECORD: ![](images/record_button.png)  
+
+They will trigger the corresponding functions in FL Studio.  
 
 _**Note:** The ![RECORD](images/record_button.png) button will flash in sync to the tempo while recording._
 
