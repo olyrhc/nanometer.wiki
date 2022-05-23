@@ -9,6 +9,7 @@
 * [Control modes](/olyrhc/nanometer/wiki#control-modes)
 * [**Mixer controls**](/olyrhc/nanometer/wiki#mixer-controls)
 * [Moving controlled tracks](/olyrhc/nanometer/wiki#moving-controlled-tracks)
+* [Locking the master track](/olyrhc/nanometer/wiki#locking-the-master-track)
 * [Selecting tracks](/olyrhc/nanometer/wiki#selecting-tracks)
 * [Sliders and knobs](/olyrhc/nanometer/wiki#sliders-and-knobs)
 * [SOLO and MUTE buttons](/olyrhc/nanometer/wiki#solo-and-mute-buttons)
