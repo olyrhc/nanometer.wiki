@@ -57,7 +57,7 @@ _**Notes:**_
 
 
 ## Peak meter lights
-The KORG nanoKONTROL2 has 3 horizontal rows of ![SOLO](https://github.com/olyrhc/nanometer/wiki/images/solo_button.png), ![MUTE](images/mute_button.png) and ![REC](images/rec_button.png) buttons with lights. The nanometer-script triggers these lights on and off which gives the effect of lightbars, or "peak meters" that react to the sound output from FL Studio.
+The KORG nanoKONTROL2 has 3 horizontal rows of ![SOLO](images/solo_button.png), ![MUTE](images/mute_button.png) and ![REC](images/rec_button.png) buttons with lights. The nanometer-script triggers these lights on and off which gives the effect of lightbars, or "peak meters" that react to the sound output from FL Studio.
 
 Stereo sounds will be indicated by two lightbars, one each on the ![SOLO](images/solo_button.png) and ![REC](images/rec_button.png) rows, the former for the left channel and the latter for the right channel. Mono sounds will instead be indicated by a single lightbar on the ![MUTE](images/mute_button.png) row. The nanometer script automatically distinguishes between stereo/mono and will switch between the lightbars immediately when the signal changes.
 
@@ -89,7 +89,9 @@ _**Note:** The inactivity time can be changed with the_ `SleepTimer` _option. Pl
 
 ## Control modes
 
-The nanometer script currently has three individual control-modes: The mixer, the channelrack and the Playlist. At startup, the mixer mode is active. To switch mode, press the ![CYCLE](images/cycle_button.png) button.
+By default, the nanometer script uses three individual control-modes: The mixer, the channelrack and the playlist. At startup, the mixer mode is active. To switch mode, press the ![CYCLE](images/cycle_button.png) button.
+
+There's an optional fourth control mode: the controller link mode (disabled by default) that can be activated in the [config](/olyrhc/nanometer/wiki/Config).
 
 _**Note:** Each individual control mode can be disabled permanently. Please refer to the [config](/olyrhc/nanometer/wiki/Config)._
 
@@ -104,9 +106,11 @@ The 8 insert tracks that are currently controlled by the nanoKONTROL2 are marked
 
 You can also relocate all the controlled tracks anywhere in the mixer by clicking on the track you want to control and pressing the ![SET MARKER](images/set_button.png) button. The marked/controlled tracks will then be moved to the track you selected.
 
-_**Notes:**_
-1) _The color marking and name bracketing can be disabled._
-2) _The master track can be locked to the first control group with the_ `StickyMaster` _option. Please refer to the [config](/olyrhc/nanometer/wiki/Config) for more mixer options._
+### Locking the master track
+
+Hold ![CYCLE](images/cycle_button.png) and press ![SET MARKER](images/set_button.png) to lock the master track to the first control group. Any subsequent moving of the controlled tracks will only move the tracks assigned to control groups 2 to 8. To remove the lock, hold ![CYCLE](images/cycle_button.png) and press ![SET MARKER](images/set_button.png) again.
+
+_**Note:** The color marking and name bracketing can be disabled._
 
 ### Selecting tracks
 
@@ -191,6 +195,17 @@ The knob in the first control group can be used to adjust the tempo from 80 to 2
 _**Notes:**_
 1) _The Tempo-knob always uses pickup-mode regardless of what it's set to in FL Studios MIDI settings._
 2) _The_ `TempoBase` _option can be used to set the tempo range._
+
+
+## Controller link mode
+
+The nanometer script supports [FL Studios controller link](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/automation_linking.htm) feature.
+The ![SOLO](images/solo_button.png), ![MUTE](images/mute_button.png), ![REC](images/rec_button.png) buttons and the sliders + knobs can be linked and used in two ways:
+
+1. From the mixer, channel rack or playlist mode.  
+Hold down ![CYCLE](images/cycle_button.png) and press/move the desired button, slider or knob to use the link.
+2. From the optional controller link mode (_disabled by default, please see the_ [config](/olyrhc/nanometer/wiki/Config) _options_).  
+When enabled, the script inserts an extra control mode (after the playlist) that can be switched to by quick-pressing ![CYCLE](images/cycle_button.png). This mode gives access to the linked buttons, slider & knobs directly (no need to hold ![CYCLE](images/cycle_button.png)).
 
 ##
 Problems? Please read the [FAQ & Troubleshooting](/olyrhc/nanometer/wiki/FAQ) page.
