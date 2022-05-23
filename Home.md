@@ -71,11 +71,11 @@ _**Notes:**_
 ## Transport-buttons
 
 The transport-buttons consists of:
-* REWIND: ![](images/rewind_button.png)
-* FORWARD: ![](images/forward_button.png)
-* STOP: ![](images/stop_button.png)
-* PLAY: ![](images/play_button.png)
-* RECORD: ![](images/record_button.png)  
+* ![](images/rewind_button.png) (REWIND)
+* ![](images/forward_button.png) (FORWARD)
+* ![](images/stop_button.png) (STOP)
+* ![](images/play_button.png) (PLAY)
+* ![](images/record_button.png) (RECORD)  
 
 They will trigger the corresponding functions in FL Studio.  
 
