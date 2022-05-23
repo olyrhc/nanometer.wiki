@@ -210,9 +210,9 @@ The nanometer script supports [FL Studios controller link](https://www.image-lin
 The ![SOLO](images/solo_button.png), ![MUTE](images/mute_button.png), ![REC](images/rec_button.png) buttons and the sliders + knobs can be linked and used in two ways:
 
 1. From the mixer, channel rack or playlist mode.  
-Hold down ![CYCLE](images/cycle_button.png) and press/move the desired button, slider or knob to use the link.
+Hold down ![CYCLE](images/cycle_button.png) and press/move the desired button, slider or knob simultaneously. Its midi-CC will be picked up by FL Studio and can be linked.
 2. From the optional controller link mode (_disabled by default, please see the_ [config](/olyrhc/nanometer/wiki/Config) _options_).  
-When enabled, the script inserts an extra control mode (after the playlist) that can be switched to by quick-pressing ![CYCLE](images/cycle_button.png). This mode gives access to the linked buttons, slider & knobs directly (no need to hold ![CYCLE](images/cycle_button.png)).
+When enabled, the script inserts an extra control mode (placed after the playlist mode) that can be switched to by quick-pressing ![CYCLE](images/cycle_button.png). When this mode is active, midi-CC will be sent from the ![SOLO](images/solo_button.png), ![MUTE](images/mute_button.png) and ![REC](images/rec_button.png) buttons + the sliders and knobs _directly_ (i.e. without the need to simultaneously hold ![CYCLE](images/cycle_button.png)).
 
 ##
 Problems? Please read the [FAQ & Troubleshooting](/olyrhc/nanometer/wiki/FAQ) page.
