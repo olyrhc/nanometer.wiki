@@ -53,6 +53,12 @@ _**Note:** The nanometer script needs to be restarted for any changes you've mad
 |Description: This enables/disables the playlist controls. Set this to _False_ if you for some reason don't want/need to control the playlist from the nanoKONTROL2.|
 ||
 ||
+|**ControllerLinkMode**|
+|Values accepted: _True_ or _False_|
+|Default: _False_|
+|Description: This enables/disables the controller link mode. Set this to _True_ if you want an extra control mode that gives exclusive control over the linked buttons, sliders and knobs.|
+||
+||
 |**PeakMeter**|
 |Values accepted: _True_ or _False_|
 |Default: _True_|
