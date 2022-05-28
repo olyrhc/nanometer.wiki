@@ -4,6 +4,7 @@
 * [Peak meter lights](/olyrhc/nanometer/wiki#peak-meter-lights)
 * [Transport buttons](/olyrhc/nanometer/wiki#transport-buttons)
 * [Pattern or song mode](/olyrhc/nanometer/wiki#pattern-or-song-mode)
+* [Metronome](/olyrhc/nanometer/wiki#metronome)
 * [Quick save](/olyrhc/nanometer/wiki#quick-save)
 * [Pause mode](/olyrhc/nanometer/wiki#pause-mode)
 * [Control modes](/olyrhc/nanometer/wiki#control-modes)
