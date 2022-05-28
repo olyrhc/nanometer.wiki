@@ -1,8 +1,8 @@
 ## Configuration
 
-The nanometer script can easily be configured through the `config.py` file which contains various options and settings that can be enabled or disabled.
+* The nanometer script can easily be configured through the `config.py` file which contains various options and settings that can be enabled or disabled.
 
-Edit `config.py` in a text-editor of your choice (i.e. Notepad in Windows works fine). Some options takes a numeric value while others consist of a statement that tells the script whether that option is True or False.
+* Edit `config.py` in a text-editor of your choice (i.e. Notepad in Windows works fine). Some options takes a numeric value while others consist of a statement that tells the script whether that option is True or False.
 
 _**Note:** The nanometer script needs to be restarted for any changes you've made to take effect. You can restart the script from the **Script output** window which is located in FL Studios View-menu._  
 ![](images/viewmenu.png)
@@ -36,10 +36,10 @@ _**Note:** The nanometer script needs to be restarted for any changes you've mad
 ||
 ||
 ||
-|**HighlightColor**|
-|Values accepted: -15461356 to -1|
-|Default value: -11835046|
-|Description: This sets the color of the mixer tracks controlled by the script. Please see the [FAQ page](/olyrhc/nanometer/wiki/FAQ) for more details.|
+|**PlayBlinkTempo**|
+|Values accepted: _True_ or _False_|
+|Default: _True_|
+|Description: This enables/disables the flashing of the Play button during playback. If you set this to _False_, the Play button will stay lit during playback and the Record button will instead flash in sync with the tempo during recording.|
 ||
 ||
 ||
@@ -156,10 +156,26 @@ _**Note:** The nanometer script needs to be restarted for any changes you've mad
 ||
 ||
 ||
+|**RangeDisplayRect**|
+|Values accepted: _True_ or _False_|
+|Default: _True_|
+|Description: This toggles whether the mixer tracks controlled by the script should be marked with a red rectangle that doesn't interfere with the tracks coloring. Set this to _False_ if you want the script to use the ColoredRange option instead.|
+||
+||
+||
+||
 |**ColoredRange**|
 |Values accepted: _True_ or _False_|
 |Default: _True_|
 |Description: This enables/disables the coloring of the mixertracks controlled by the nanoKONTROL2. If you feel that the coloring clashes with your own color scheme, you can disable it with this option.|
+||
+||
+||
+||
+|**HighlightColor**|
+|Values accepted: -15461356 to -1|
+|Default value: -11835046|
+|Description: This sets the color of the mixer tracks controlled by the script. Please see the [FAQ page](/olyrhc/nanometer/wiki/FAQ) for more details.|
 ||
 ||
 ||
