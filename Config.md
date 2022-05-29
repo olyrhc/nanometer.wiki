@@ -8,188 +8,117 @@ _**Note:** The nanometer script needs to be restarted for any changes you've mad
 ![](images/viewmenu.png)
 ![](images/reload_script.png)
 
+#### MIDIChannel  
+|Values accepted:|Default value:|Description:|
+|:--|:--|:--|
+|1 to 16|1|This tells the script which MIDI channel is used for communication with the nanoKONTROL2 unit. Don't change this unless you know what you're doing.|
 
-|OPTIONS|
-| --- |
-||
-|**MIDIChannel**|
-|Values accepted: 1 to 16|
-|Default value: 1|
-|Description: This tells the script which MIDI channel is used for communication with the nanoKONTROL2 unit. Don't change this unless you know what you're doing.|
-||
-||
-||
-||
-|**TransportChan**|
-|Values accepted: 1 to 16|
-|Default value: 14|
-|Description: The MIDI channel used for the transport controls. Don't change this unless you have a reason to.|
-||
-||
-||
-||
-|**SleepTimer**|
-|Values accepted: 0 to 300|
-|Default value: 5|
-|Description: The number of minutes before the nanometer script enters the pause mode. Setting this to 0 will disable the pause-mode.|
-||
-||
-||
-||
-|**PlayBlinkTempo**|
-|Values accepted: _True_ or _False_|
-|Default: _True_|
-|Description: This enables/disables the flashing of the Play button during playback. If you set this to _False_, the Play button will stay lit during playback and the Record button will instead flash in sync with the tempo during recording.|
-||
-||
-||
-||
-|**MixerMode**|
-|Values accepted: _True_ or _False_|
-|Default: _True_|
-|Description: This enables/disables the mixer controls. Set this to _False_ if you for some reason don't want/need to control the mixer from the nanoKONTROL2.|
-||
-||
-||
-||
-|**ChannelrackMode**|
-|Values accepted: _True_ or _False_|
-|Default: _True_|
-|Description: This enables/disables the channelrack controls. Set this to _False_ if you for some reason don't want/need to control the channelrack from the nanoKONTROL2.|
-||
-||
-||
-||
-|**PlaylistMode**|
-|Values accepted: _True_ or _False_|
-|Default: _True_|
-|Description: This enables/disables the playlist controls. Set this to _False_ if you for some reason don't want/need to control the playlist from the nanoKONTROL2.|
-||
-||
-||
-||
-|**ControllerLinkMode**|
-|Values accepted: _True_ or _False_|
-|Default: _False_|
-|Description: This enables/disables the controller link mode. Set this to _True_ if you want an extra control mode that gives exclusive control over the linked buttons, sliders and knobs.|
-||
-||
-||
-||
-|**PeakMeter**|
-|Values accepted: _True_ or _False_|
-|Default: _True_|
-|Description: This enables/disables the peak meter light function. Set this to _False_ if you don't want the Solo, Mute and Rec button lights to be used as a peak meter.|
-||
-||
-||
-||
-|**PlayingOnly**|
-|Values accepted: _True_ or _False_|
-|Default: _False_|
-|Description: The Peak meter will only react to sounds while pattern/song mode is playing.|
-||
-||
-||
-||
-|**ReversePeak**|
-|Values accepted: _True_ or _False_|
-|Default: _False_|
-|Description: Makes the peak meter lights move in reverse (right to left).|
-||
-||
-||
-||
-|**BigMeter**|
-|Values accepted: _True_ or _False_|
-|Default: _False_|
-|Description: If set to _True_, this option will replace the stereo/mono lightbars with one big lightbar that uses all 3 lightrows.|
-||
-||
-||
-||
-|**Clipping**|
-|Values accepted: _True_ or _False_|
-|Default: _True_|
-|Description: Enables or disables the clipping feature of the peak meter lightbars. The peak meter reacts to sounds between -48dB to 0dB. When a sound goes above 0dB (i.e is "clipping"), the script will leave the last light on the peak meter lit for 3 seconds to indicate that the signal was clipping. Set this to _False_ if you don't want the lights to react this way when the audiosignal is clipping.|
-||
-||
-||
-||
-|**SelectedPeak**|
-|Values accepted: _True_ or _False_|
-|Default: _False_|
-|Description: By default, the peak meter will only react to sound coming out of the master track in the mixer. You can change this so that it reacts to any track that is currently selected, i.e. you can set which track should be the active "peak meter track" by just clicking on it in the mixer.|
-||
-||
-||
-||
-|**ArmedTracks**|
-|Values accepted: _True_ or _False_|
-|Default: _False_|
-|Description: Decides what the R-buttons in the 8 control groups should be used for. Enable this to use the R-buttons for arming tracks instead of just selecting tracks.|
-||
-||
-||
-||
-|**ExclusiveSelect**|
-|Values accepted: _True_ or _False_|
-|Default: _True_|
-|Description: Enables or disables exclusive track selection. Disable this if you want to select more than one track at a time with the R-buttons. This option only works if "ArmedTracks" is set to _False_.|
-||
-||
-||
-||
-|**TrackRangeOnly**|
-|Values accepted: _True_ or _False_|
-|Default: _False_|
-|Description: By default, the PREV/NEXT TRACK buttons can be used to select any track in the mixer. This option will limit the selection to the mixertracks currently controlled by the nanoKONTROL2.|
-||
-||
-||
-||
-|**StickyMaster**|
-|Values accepted: _True_ or _False_|
-|Default: _False_|
-|Description: This option locks the master track to the first control group. This means that when you move the controlled tracks in the mixer, only groups 2 to 8 will be affected. The first group will always control the master track independent of the other 7 groups/tracks.|
-||
-||
-||
-||
-|**RangeDisplayRect**|
-|Values accepted: _True_ or _False_|
-|Default: _True_|
-|Description: This toggles whether the mixer tracks controlled by the script should be marked with a red rectangle that doesn't interfere with the tracks coloring. Set this to _False_ if you want the script to use the ColoredRange option instead.|
-||
-||
-||
-||
-|**ColoredRange**|
-|Values accepted: _True_ or _False_|
-|Default: _True_|
-|Description: This enables/disables the coloring of the mixertracks controlled by the nanoKONTROL2. If you feel that the coloring clashes with your own color scheme, you can disable it with this option.|
-||
-||
-||
-||
-|**HighlightColor**|
-|Values accepted: -15461356 to -1|
-|Default value: -11835046|
-|Description: This sets the color of the mixer tracks controlled by the script. Please see the [FAQ page](/olyrhc/nanometer/wiki/FAQ) for more details.|
-||
-||
-||
-||
-|**BracketedRange**|
-|Values accepted: _True_ or _False_|
-|Default: _True_|
-|Description: By default, the script will add brackets to the names of the controlled tracks to make them more easy to identify. Disable this if you don't want the brackets.|
-||
-||
-||
-||
-|**TempoBase**|
-|Values accepted: 10 to 397|
-|Default: 80|
-|Description: This affects the tempo-knob in the Playlist control-mode. The knob has a range of 125 BPM which means that if you set a base value of 100, the knob will be able to change the tempo between 100 to 225 BPM.
-||
+#### TransportChan
+|Values accepted:|Default value:|Description:|
+|:--|:--|:--|
+|1 to 16|14|The MIDI channel used for the transport controls. Don't change this unless you have a reason to.|
+
+#### SleepTimer
+|Values accepted:|Default value:|Description:|
+|:--|:--|:--|
+|0 to 300|5|The number of minutes before the nanometer script enters the pause mode. Setting this to 0 will disable the pause-mode.|
+
+#### PlayBlinkTempo
+|Values accepted:|Default value:|Description:|
+|:--|:--|:--|
+|_**True**_ or _**False**_|_**True**_|This enables/disables the flashing of the Play button during playback. If you set this to _False_, the Play button will stay lit during playback and the Record button will instead flash in sync with the tempo during recording.|
+
+#### MixerMode
+|Values accepted:|Default value:|Description:|
+|:--|:--|:--|
+|_**True**_ or _**False**_|_**True**_|This enables/disables the mixer controls. Set this to _False_ if you for some reason don't want/need to control the mixer from the nanoKONTROL2.|
+
+#### ChannelrackMode
+|Values accepted:|Default value:|Description:|
+|:--|:--|:--|
+|_**True**_ or _**False**_|_**True**_|This enables/disables the channelrack controls. Set this to _False_ if you for some reason don't want/need to control the channelrack from the nanoKONTROL2.|
+
+#### PlaylistMode
+|Values accepted:|Default value:|Description:|
+|:--|:--|:--|
+|_**True**_ or _**False**_|_**True**_|This enables/disables the playlist controls. Set this to _False_ if you for some reason don't want/need to control the playlist from the nanoKONTROL2.|
+
+#### ControllerLinkMode
+|Values accepted:|Default value:|Description:|
+|:--|:--|:--|
+|_**True**_ or _**False**_|_**False**_|This enables/disables the controller link mode. Set this to _True_ if you want an extra control mode that gives exclusive control over the linked buttons, sliders and knobs.|
+
+#### PeakMeter
+|Values accepted:|Default value:|Description:|
+|:--|:--|:--|
+|_**True**_ or _**False**_|_**True**_|This enables/disables the peak meter light function. Set this to _False_ if you don't want the Solo, Mute and Rec button lights to be used as a peak meter.|
+
+#### PlayingOnly
+|Values accepted:|Default value:|Description:|
+|:--|:--|:--|
+|_**True**_ or _**False**_|_**False**_|The Peak meter will only react to sounds while pattern/song mode is playing.|
+
+#### ReversePeak
+|Values accepted:|Default value:|Description:|
+|:--|:--|:--|
+|_**True**_ or _**False**_|_**False**_|Makes the peak meter lights move in reverse (right to left).|
+
+#### BigMeter
+|Values accepted:|Default value:|Description:|
+|:--|:--|:--|
+|_**True**_ or _**False**_|_**False**_|If set to _True_, this option will replace the stereo/mono lightbars with one big lightbar that uses all 3 lightrows.|
+
+#### Clipping
+|Values accepted:|Default value:|Description:|
+|:--|:--|:--|
+|_**True**_ or _**False**_|_**True**_|Enables or disables the clipping feature of the peak meter lightbars. The peak meter reacts to sounds between -48dB to 0dB. When a sound goes above 0dB (i.e is "clipping"), the script will leave the last light on the peak meter lit for 3 seconds to indicate that the signal was clipping. Set this to _False_ if you don't want the lights to react this way when the audiosignal is clipping.|
+
+#### SelectedPeak
+|Values accepted:|Default value:|Description:|
+|:--|:--|:--|
+|_**True**_ or _**False**_|_**False**_|By default, the peak meter will only react to sound coming out of the master track in the mixer. You can change this so that it reacts to any track that is currently selected, i.e. you can set which track should be the active "peak meter track" by just clicking on it in the mixer.|
+
+#### ArmedTracks
+|Values accepted:|Default value:|Description:|
+|:--|:--|:--|
+|_**True**_ or _**False**_|_**False**_|Decides what the R-buttons in the 8 control groups should be used for. Enable this to use the R-buttons for arming tracks instead of just selecting tracks.|
+
+#### ExclusiveSelect
+|Values accepted:|Default value:|Description:|
+|:--|:--|:--|
+|_**True**_ or _**False**_|_**True**_|Enables or disables exclusive track selection. Disable this if you want to select more than one track at a time with the R-buttons. This option only works if "ArmedTracks" is set to _False_.|
+
+#### TrackRangeOnly
+|Values accepted:|Default value:|Description:|
+|:--|:--|:--|
+|_**True**_ or _**False**_|_**False**_|By default, the PREV/NEXT TRACK buttons can be used to select any track in the mixer. This option will limit the selection to the mixertracks currently controlled by the nanoKONTROL2.|
+
+#### StickyMaster
+|Values accepted:|Default value:|Description:|
+|:--|:--|:--|
+|_**True**_ or _**False**_|_**False**_|This option locks the master track to the first control group. This means that when you move the controlled tracks in the mixer, only groups 2 to 8 will be affected. The first group will always control the master track independent of the other 7 groups/tracks.|
+
+#### RangeDisplayRect
+|Values accepted:|Default value:|Description:|
+|:--|:--|:--|
+|_**True**_ or _**False**_|_**True**_|This toggles whether the mixer tracks controlled by the script should be marked with a red rectangle that doesn't interfere with the tracks coloring. Set this to _False_ if you want the script to use the ColoredRange option instead.|
+
+#### ColoredRange
+|Values accepted:|Default value:|Description:|
+|:--|:--|:--|
+|_**True**_ or _**False**_|_**True**_|This enables/disables the coloring of the mixertracks controlled by the nanoKONTROL2. If you feel that the coloring clashes with your own color scheme, you can disable it with this option.|
+
+#### HighlightColor
+|Values accepted:|Default value:|Description:|
+|:--|:--|:--|
+|-15461356 to -1|-11835046|This sets the color of the mixer tracks controlled by the script. Please see the [FAQ page](/olyrhc/nanometer/wiki/FAQ) for more details.|
+
+#### BracketedRange
+|Values accepted:|Default value:|Description:|
+|:--|:--|:--|
+|_**True**_ or _**False**_|_**True**_|By default, the script will add brackets to the names of the controlled tracks to make them more easy to identify. Disable this if you don't want the brackets.|
+
+#### TempoBase
+|Values accepted:|Default value:|Description:|
+|:--|:--|:--|
+|10 to 397|80|This affects the tempo-knob in the Playlist control-mode. The knob has a range of 125 BPM which means that if you set a base value of 100, the knob will be able to change the tempo between 100 to 225 BPM.|
