@@ -66,7 +66,7 @@ _**Notes:**_
 _**Notes:**_
 1) _The_ `BigMeter` _option can be used to replace the stereo/mono lightbars with a single lightbar that engages all three rows simultaneously._
 2) _The clipping-feature can be disabled with the_ `Clipping` _option._
-3) _The peak meter function is always enabled by default and will react to any sound coming out of the Master-track. This can be changed with the_ `SelectedPeak` _option. Please refer to the [config](/olyrhc/nanometer/wiki/Config) for more peak meter options._
+3) _The peak meter function is always enabled by default and will react to any sound coming out of the Master-track. This can be changed with the_ `SelectedPeak` _option. Please see the [config](/olyrhc/nanometer/wiki/Config) for more peak meter options._
 
 ## Transport-buttons
 
@@ -96,7 +96,7 @@ _**Note:** From v1.2 the ![PLAY](images/play_button.png) button will now flash i
 ## Pause mode
 * Pause mode automatically becomes active when FL Studio and the nanoKONTROL2 has been inactive for a period of at least 5 minutes. In this mode, the ![SOLO](images/solo_button.png), ![MUTE](images/mute_button.png) and ![REC](images/rec_button.png) buttons will light up randomly in intervals until either a button is pressed or the script detects some activity in FL Studio.
 
-_**Note:** The inactivity time can be changed with the_ `SleepTimer` _option. Please refer to the [config](/olyrhc/nanometer/wiki/Config)._
+_**Note:** The inactivity time can be changed with the_ `SleepTimer` _option. Please see the [config](/olyrhc/nanometer/wiki/Config)._
 
 ## Control modes
 
@@ -104,7 +104,7 @@ _**Note:** The inactivity time can be changed with the_ `SleepTimer` _option. Pl
 
 * There's an optional fourth control mode: the controller link mode (disabled by default) that can be activated in the [config](/olyrhc/nanometer/wiki/Config).
 
-_**Note:** Each individual control mode can be disabled permanently. Please refer to the [config](/olyrhc/nanometer/wiki/Config)._
+_**Note:** Each individual control mode can be disabled permanently. Please see the [config](/olyrhc/nanometer/wiki/Config)._
 
 ## Mixer controls
 
@@ -118,7 +118,7 @@ track. The nanoKONTROL2 has 8 control groups, each with it's own slider, knob an
 * You can also relocate all the controlled tracks anywhere in the mixer by clicking on the track you want to control and pressing the ![SET MARKER](images/set_button.png) button. The marked/controlled tracks will then be moved to the track you selected.
 
 _**Notes:**_
-1) _Since v1.2 of the script, the control tracks are marked by a red rectangle. This requires at least v20.9+ of FL Studio to work. In earlier versions, the script will change the color of the marked tracks to green._
+1) _Since v1.2 of the script, the control tracks are marked by a red rectangle. This requires at least v20.9+ of FL Studio to work. In earlier versions, the script will mark the tracks by setting their color to green._
 2) _Be aware that the green coloring of the controlled tracks can interfere with your own color-scheme, particularly when saving a project while the mixer-mode is active. Please see the [FAQ & Troubleshooting](/olyrhc/nanometer/wiki/FAQ) page for more details._
 
 ### Locking the master track
@@ -129,7 +129,7 @@ _**Notes:**_
 
 * Press the ![PREV/NEXT TRACK](images/track_buttons.png) buttons to select the previous or next track in the mixer. By default, it steps through all the tracks in the mixer.  
 
-_**Note:** This can be changed with the_ `TrackRangeOnly` _option to only step through the tracks within the current controlled group instead. Please refer to the [config](/olyrhc/nanometer/wiki/Config)._
+_**Note:** This can be changed with the_ `TrackRangeOnly` _option to only step through the tracks within the current controlled group instead. Please see the [config](/olyrhc/nanometer/wiki/Config)._
 
 ### Sliders and Knobs
 
@@ -143,7 +143,7 @@ _**Notes:**_
 
 * The ![SOLO](images/solo_button.png) and ![MUTE](images/mute_button.png) buttons are used to toggle Solo/Mute for each of the 8 insert tracks marked in the mixer. The buttons will be lit while the tracks are in their respective soloed/muted state. This only works while the peak meter lightbars are inactive.
 
-_**Note:** The peak meter lightbars can be disabled permanently with the_ `PeakMeter` _option. Please refer to the [config](/olyrhc/nanometer/wiki/Config)._
+_**Note:** The peak meter lightbars can be disabled permanently with the_ `PeakMeter` _option. Please see the [config](/olyrhc/nanometer/wiki/Config)._
 
 ### REC button
 
@@ -210,7 +210,7 @@ _**Notes:**_
 2) _The_ `TempoBase` _option can be used to set the tempo range._
 
 
-## Controller link mode
+## Controller linking
 
 * The nanometer script supports [FL Studios controller link](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/automation_linking.htm) feature.
 The ![SOLO](images/solo_button.png), ![MUTE](images/mute_button.png), ![REC](images/rec_button.png) buttons and the sliders + knobs can be linked and used in two ways:
