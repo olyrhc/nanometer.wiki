@@ -64,9 +64,9 @@ _**Notes:**_
 * The lights react to sound starting at -48dB and above. If the signal goes above 0dB (i.e. is "clipping"), the nanometer-script will indicate this by keeping the last button in that respective row lit for approximately 2-3 seconds.
 
 _**Notes:**_
-1) _The_ `BigMeter` _option can be used to replace the stereo/mono lightbars with a single lightbar that engages all three rows simultaneously._
-2) _The clipping-feature can be disabled with the_ `Clipping` _option._
-3) _The peak meter function is always enabled by default and will react to any sound coming out of the Master-track. This can be changed with the_ `SelectedPeak` _option. Please see the [config](/olyrhc/nanometer/wiki/Config) for more peak meter options._
+1) _The [BigMeter](/olyrhc/nanometer/wiki/Config#BigMeter) option can be used to replace the stereo/mono lightbars with a single lightbar that engages all three rows simultaneously._
+2) _The clipping-feature can be disabled with the [Clipping](/olyrhc/nanometer/wiki/Config#Clipping) option._
+3) _The peak meter function is always enabled by default and will react to any sound coming out of the Master-track. This can be changed with the [SelectedPeak](/olyrhc/nanometer/wiki/Config#SelectedPeak) option. Please see the [config](/olyrhc/nanometer/wiki/Config) for more peak meter options._
 
 ## Transport-buttons
 
@@ -79,7 +79,7 @@ The transport-buttons consists of:
 
 They will trigger the corresponding functions in FL Studio.  
 
-_**Note:** From v1.2 the ![PLAY](images/play_button.png) button will now flash in sync with the tempo during playback. This can be changed via the PlayBlinkTempo option to get the old behaviour where the Play button stays lit during playback and the ![RECORD](images/record_button.png) button flashes in sync to the tempo while recording. Please see the [config](/olyrhc/nanometer/wiki/Config)._
+_**Note:** From v1.2 the ![PLAY](images/play_button.png) button will now flash in sync with the tempo during playback. This can be changed via the [PlayBlinkTempo](/olyrhc/nanometer/wiki/Config#PlayBlinkTempo) option to get the old behaviour where the Play button stays lit during playback and the ![RECORD](images/record_button.png) button flashes in sync to the tempo while recording._
 
 ### Pattern or Song mode
 
@@ -96,13 +96,13 @@ _**Note:** From v1.2 the ![PLAY](images/play_button.png) button will now flash i
 ## Pause mode
 * Pause mode automatically becomes active when FL Studio and the nanoKONTROL2 has been inactive for a period of at least 5 minutes. In this mode, the ![SOLO](images/solo_button.png), ![MUTE](images/mute_button.png) and ![REC](images/rec_button.png) buttons will light up randomly in intervals until either a button is pressed or the script detects some activity in FL Studio.
 
-_**Note:** The inactivity time can be changed with the_ `SleepTimer` _option. Please see the [config](/olyrhc/nanometer/wiki/Config)._
+_**Note:** The inactivity time can be changed with the [SleepTimer](/olyrhc/nanometer/wiki/Config#SleepTimer) option._
 
 ## Control modes
 
 * By default, the nanometer script uses three individual control-modes: The mixer, the channelrack and the playlist. At startup, the mixer mode is active. To switch mode, press the ![CYCLE](images/cycle_button.png) button.
 
-* There's an optional fourth control mode: the controller link mode (disabled by default) that can be activated in the [config](/olyrhc/nanometer/wiki/Config).
+* There's an optional fourth control mode: the controller link mode (disabled by default) that can be activated in the [config](/olyrhc/nanometer/wiki/Config#ControllerLinkMode).
 
 _**Note:** Each individual control mode can be disabled permanently. Please see the [config](/olyrhc/nanometer/wiki/Config)._
 
@@ -129,7 +129,7 @@ _**Notes:**_
 
 * Press the ![PREV/NEXT TRACK](images/track_buttons.png) buttons to select the previous or next track in the mixer. By default, it steps through all the tracks in the mixer.  
 
-_**Note:** This can be changed with the_ `TrackRangeOnly` _option to only step through the tracks within the current controlled group instead. Please see the [config](/olyrhc/nanometer/wiki/Config)._
+_**Note:** This can be changed with the [TrackRangeOnly](/olyrhc/nanometer/wiki/Config#TrackRangeOnly) option to only step through the tracks within the current controlled group instead._
 
 ### Sliders and Knobs
 
@@ -137,19 +137,19 @@ _**Note:** This can be changed with the_ `TrackRangeOnly` _option to only step t
 
 _**Notes:**_
 1) _Pickup mode is supported in FL Studio 20.9+ only._
-2) _Stereo separation only works when the knobs are not [linked](/olyrhc/nanometer/wiki#controller-link-mode) to something in FL Studio._
+2) _Stereo separation only works when the knobs are not [linked](/olyrhc/nanometer/wiki#controller-linking) to something in FL Studio._
 
 ### SOLO and MUTE buttons
 
 * The ![SOLO](images/solo_button.png) and ![MUTE](images/mute_button.png) buttons are used to toggle Solo/Mute for each of the 8 insert tracks marked in the mixer. The buttons will be lit while the tracks are in their respective soloed/muted state. This only works while the peak meter lightbars are inactive.
 
-_**Note:** The peak meter lightbars can be disabled permanently with the_ `PeakMeter` _option. Please see the [config](/olyrhc/nanometer/wiki/Config)._
+_**Note:** The peak meter lightbars can be disabled permanently with the [PeakMeter](/olyrhc/nanometer/wiki/Config#PeakMeter) option._
 
 ### REC button
 
 * Press the ![REC](images/rec_button.png) button in each of the control groups to select the mixer track of that particular group.  
 
-_**Note:** This behaviour can be changed with the_ `ArmedTracks` _option to control the arm switch of each track instead. Please refer to the [config](/olyrhc/nanometer/wiki/Config)._
+_**Note:** This behaviour can be changed with the [ArmedTracks](/olyrhc/nanometer/wiki/Config#ArmedTracks) option to control the arm switch of each track instead._
 
 
 ## Channelrack controls
@@ -207,7 +207,7 @@ _**Hint:** Both sliders can be moved simultaneously to zoom horizontally and ver
 
 _**Notes:**_
 1) _The Tempo-knob always uses pickup-mode regardless of what it's set to in FL Studios MIDI settings._
-2) _The_ `TempoBase` _option can be used to set the tempo range._
+2) _The [TempoBase](/olyrhc/nanometer/wiki/Config#TempoBase) option can be used to set the tempo range._
 
 
 ## Controller linking
@@ -217,7 +217,7 @@ The ![SOLO](images/solo_button.png), ![MUTE](images/mute_button.png), ![REC](ima
 
 1. From the mixer, channel rack or playlist mode.  
 Hold down ![CYCLE](images/cycle_button.png) and press/move the desired button, slider or knob simultaneously. Its midi-CC will be picked up by FL Studio and can be linked.
-2. From the optional controller link mode (_disabled by default, please see the_ [config](/olyrhc/nanometer/wiki/Config) _options_).  
+2. From the optional controller link mode (_disabled by default, please see the [config](/olyrhc/nanometer/wiki/Config#ControllerLinkMode) option_).  
 When enabled, the script inserts an extra control mode (placed after the playlist mode) that can be switched to by quick-pressing ![CYCLE](images/cycle_button.png). When this mode is active, midi-CC will be sent from the ![SOLO](images/solo_button.png), ![MUTE](images/mute_button.png) and ![REC](images/rec_button.png) buttons + the sliders and knobs _directly_ (i.e. without the need to simultaneously hold ![CYCLE](images/cycle_button.png)).
 
 ##
