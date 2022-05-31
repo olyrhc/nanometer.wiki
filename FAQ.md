@@ -1,6 +1,6 @@
 ## Troubleshooting
-#### When I load my project, some of my mixer-track colors are missing!
-### Solution:
+### When I load my project, some of my mixer-track colors are missing!
+#### Solution:
 
 The 8 mixertracks that are highlighted by the script will unfortunately be saved with the project because FL Studio can't differentiate between colors that were set by the user and colors that were set by the script. This means that any projects you saved while the script was running most likely won't retain the correct colors for the 8 mixertracks that was highlighted at the time.
 
@@ -11,16 +11,16 @@ There are however a few things you can do to avoid this:
  * Set the `ColoredRange` option to _False_ in the [config](/olyrhc/nanometer/wiki/Config) to disable the highlights permanently.
 
 ---
-#### The script doesn't allow me to change the colors of any highlighted mixertracks!
-### Solution:
+### The script doesn't allow me to change the colors of any highlighted mixertracks!
+#### Solution:
 
 This is intentional. To change the color of one or more tracks that are currently highlighted you must first move the highlighted area away from the track you want to change. Alternatively, you may switch away from the mixer-mode by pressing the cycle-button and then change the colors of any tracks you want.
 
 _**Note:** If you don't want the controlled mixertracks to be highlighted at all, the highlight-feature can be disabled with the `ColoredRange` option in the [config](/olyrhc/nanometer/wiki/Config)._
 
 ---
-#### I don't like the color used for the highlighted tracks!
-### Solution:
+### I don't like the color used for the highlighted tracks!
+#### Solution:
 
 You can set it to your prefered color with the `HighlightColor` option in the [config](/olyrhc/nanometer/wiki/Config). Due to the way FL Studio works, the option only accepts negative float-values in RGBA-format. To get the correct value for a chosen color, you can do the following:
 
@@ -39,8 +39,8 @@ _**Note:** It's important to write "get" in lowercase and "TrackColor" with capi
 7) Save the config and click on the "Reload script" button in the Script output window. The highlighted mixertracks are now blue!
 
 ---
-#### The solo/mute button status-lights takes an unusual amount of time to light back up after I play a sound!
-### Solution:
+### The solo/mute button status-lights takes an unusual amount of time to light back up after I play a sound!
+#### Solution:
 
 The only way for the script to determine if sound playback has stopped is to wait for the sound-signal to die down. This normally takes just a few seconds and as soon as it's quiet, the solo/mute-buttons will become active again. This is not always the case though; If you're using a lot of reverb on a mixertrack, it can take a *very* long time for the sound-signal to die down enough for the script to detect it.
 
