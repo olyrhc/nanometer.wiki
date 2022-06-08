@@ -76,7 +76,7 @@ _**Note:** The nanometer script needs to be restarted for any changes you've mad
 #### SelectedPeak
 |Values accepted:|Default value:|Description:|
 |:--|:--|:--|
-|_**True**_ or _**False**_|_**False**_|By default, the peak meter will only react to sound coming out of the master track in the mixer. You can change this so that it reacts to any track that is currently selected, i.e. you can set which track should be the active "peak meter track" by just clicking on it in the mixer.|
+|_**True**_ or _**False**_|_**False**_|By default, the peak meter will only react to sound coming out of the master track in the mixer. Set this to _False_ to make it react to the currently selected track instead, i.e. you can set which track should be the active "peak meter track" by just clicking on it in the mixer.|
 
 #### ArmedTracks
 |Values accepted:|Default value:|Description:|
