@@ -56,12 +56,12 @@ _**Note:** The nanometer script needs to be restarted for any changes you've mad
 #### PlayingOnly
 |Values accepted:|Default value:|Description:|
 |:--|:--|:--|
-|_**True**_ or _**False**_|_**False**_|The Peak meter will only react to sounds while pattern/song mode is playing.|
+|_**True**_ or _**False**_|_**False**_|If you set this to _True_, the peak meter will only react to sounds while pattern/song mode is playing.|
 
 #### ReversePeak
 |Values accepted:|Default value:|Description:|
 |:--|:--|:--|
-|_**True**_ or _**False**_|_**False**_|Makes the peak meter lights move in reverse (right to left).|
+|_**True**_ or _**False**_|_**False**_|Set this to _True_ if you want the peak meter lights to move in the reverse direction (right to left).|
 
 #### BigMeter
 |Values accepted:|Default value:|Description:|
@@ -86,17 +86,17 @@ _**Note:** The nanometer script needs to be restarted for any changes you've mad
 #### ExclusiveSelect
 |Values accepted:|Default value:|Description:|
 |:--|:--|:--|
-|_**True**_ or _**False**_|_**True**_|Enables or disables exclusive track selection. Disable this if you want to select more than one track at a time with the R-buttons. This option only works if "ArmedTracks" is set to _False_.|
+|_**True**_ or _**False**_|_**True**_|Enables or disables exclusive track selection. Disable this if you want to be able to select more than one track at a time with the R-buttons. This option only works if "ArmedTracks" is set to _False_.|
 
 #### TrackRangeOnly
 |Values accepted:|Default value:|Description:|
 |:--|:--|:--|
-|_**True**_ or _**False**_|_**False**_|By default, the PREV/NEXT TRACK buttons can be used to select any track in the mixer. This option will limit the selection to the mixertracks currently controlled by the nanoKONTROL2.|
+|_**True**_ or _**False**_|_**False**_|By default, the PREV/NEXT TRACK buttons can be used to select any track in the mixer. This option (when enabled) will limit the selection to the mixertracks currently controlled by the nanoKONTROL2.|
 
 #### StickyMaster
 |Values accepted:|Default value:|Description:|
 |:--|:--|:--|
-|_**True**_ or _**False**_|_**False**_|This option locks the master track to the first control group. This means that when you move the controlled tracks in the mixer, only groups 2 to 8 will be affected. The first group will always control the master track independent of the other 7 groups/tracks.|
+|_**True**_ or _**False**_|_**False**_|Setting this to _True_ will lock the master track to the first control group.|
 
 #### RangeDisplayRect
 |Values accepted:|Default value:|Description:|
