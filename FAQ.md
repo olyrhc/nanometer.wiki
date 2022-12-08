@@ -11,7 +11,7 @@ Follow these steps:
 4. On the nanoKontrol2, use the cycle button to switch to the Controller Link Mode (it's located after the Playlist mode).
 5. Press/Move the button/slider/knob you want to use to control the selected feature. If successful, the link-window will close and the link should then be active/working.  
 
-_**Note:** Instead of using the Controller Link Mode described above, you can also hold down the cycle button and move a slider or press a button (the knobs can not be linked this way, it will be fixed in a later version)._
+_**Note:** Instead of using the Controller Link Mode described above, you can also hold down the cycle button and then move a slider / press a button in step 4-5. (the knobs can not be linked this way, it will be fixed in a later version)._
 
 ---
 ### When I load my project, some of my mixer-track colors are missing!
