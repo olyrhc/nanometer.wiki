@@ -1,4 +1,19 @@
 ## Troubleshooting
+### How do I assign the sliders, knobs and buttons on the nanoKontrol2 to a specific plugin parameter or function in FL Studio?
+#### Solution:
+First, edit the [config](/olyrhc/nanometer/wiki/Config) and change **ControllerLinkMode** to _True_ (Don't forget to save the file and reload the script).
+Next, you need to setup a controller link for each button, slider and knob you want to link.  
+Follow these steps:
+
+1. First, use the mouse to move/change the desired parameter/function in FL Studio or a plugin window.
+2. In the TOOLS menu, select "Last tweaked" and then click "Link to controller...".
+3. Make sure "Omni" is selected in the Link-window.
+4. On the nanoKontrol2, use the cycle button to switch to the Controller Link Mode (it's located after the Playlist mode).
+5. Press/Move the button/slider/knob you want to use to control the selected feature. If successful, the link-window will close and the link should then be active/working.  
+
+_**Note:** Instead of using the Controller Link Mode described above, you can also hold down the cycle button and move a slider or press a button (the knobs can not be linked this way, it will be fixed in a later version)._
+
+---
 ### When I load my project, some of my mixer-track colors are missing!
 #### Solution:
 
