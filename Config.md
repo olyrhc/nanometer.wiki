@@ -4,11 +4,14 @@
 
 * Edit `config.py` in a text-editor of your choice (i.e. Notepad in Windows works fine). Some options takes a numeric value while others consist of a statement that tells the script whether that option is True or False.
 
-_**Note:** The nanometer script needs to be restarted for any changes you've made to take effect. You can restart the script from the **Script output** window which is located in FL Studios View-menu._  
+_**Notes:**_
+1) _True and False must always be written with capital letters to be recognized correctly. If you write it: "true" or "FALSE" etc, the option will simply be ignored and will fall back to its defalt value._
+
+2) _The nanometer script needs to be restarted for any changes you've made to take effect. You can restart the script from the **Script output** window which is located in FL Studios View-menu._  
 ![](images/viewmenu.png)
 ![](images/reload_script.png)
 
-#### MIDIChannel  
+#### MIDIChannel
 |Values accepted:|Default value:|Description:|
 |:--|:--|:--|
 |1 to 16|1|This tells the script which MIDI channel is used for communication with the nanoKONTROL2 unit. Don't change this unless you know what you're doing.|
@@ -27,6 +30,16 @@ _**Note:** The nanometer script needs to be restarted for any changes you've mad
 |Values accepted:|Default value:|Description:|
 |:--|:--|:--|
 |_**True**_ or _**False**_|_**True**_|This enables/disables the flashing of the Play button during playback. If you set this to _False_, the Play button will stay lit during playback and the Record button will instead flash in sync with the tempo during recording.|
+
+#### BlinkFullTempo
+|Values accepted:|Default value:|Description:|
+|:--|:--|:--|
+|_**True**_ or _**False**_|_**False**_|This changes the speed of the flashing of the Play/Record button (depending on the option PlayBlinkTempo). If you set this to _True_, the flashes will be synced to full tempo. When set to _False_ the flashes will instead be synced to half tempo.|
+
+#### ModeBlink
+|Values accepted:|Default value:|Description:|
+|:--|:--|:--|
+|_**True**_ or _**False**_|_**True**_|This enables/disables the flashing effect on the transport buttons when switching modes with the Cycle button.|
 
 #### MixerMode
 |Values accepted:|Default value:|Description:|
@@ -83,10 +96,15 @@ _**Note:** The nanometer script needs to be restarted for any changes you've mad
 |:--|:--|:--|
 |_**True**_ or _**False**_|_**False**_|Decides what the R-buttons in the 8 control groups should be used for. Enable this to use the R-buttons for arming tracks instead of just selecting tracks.|
 
-#### ExclusiveSelect
+#### MultiSelect
 |Values accepted:|Default value:|Description:|
 |:--|:--|:--|
-|_**True**_ or _**False**_|_**True**_|Enables or disables exclusive track selection. Disable this if you want to be able to select more than one track at a time with the R-buttons. This option only works if "ArmedTracks" is set to _False_.|
+|_**True**_ or _**False**_|_**False**_|Enables or disables multiple track selection. Enable this if you want to select more than one track at a time with the R-buttons. This option only works if "ArmedTracks" is set to _False_.|
+
+#### ExclusiveSelect ** DEPRECATED **
+|Values accepted:|Default value:|Description:|
+|:--|:--|:--|
+|_**True**_ or _**False**_|_**True**_|Enables or disables exclusive track selection. Disable this if you want to select more than one track at a time with the R-buttons. This option is deprecated since v1.3. Use MultiSelect instead.|
 
 #### TrackRangeOnly
 |Values accepted:|Default value:|Description:|
@@ -102,6 +120,11 @@ _**Note:** The nanometer script needs to be restarted for any changes you've mad
 |Values accepted:|Default value:|Description:|
 |:--|:--|:--|
 |_**True**_ or _**False**_|_**True**_|This toggles whether the mixer tracks controlled by the script should be marked with a red rectangle that doesn't interfere with the tracks coloring. Set this to _False_ if you want the script to use the ColoredRange option instead.|
+
+#### RangeRectTimer
+|Values accepted:|Default value:|Description:|
+|:--|:--|:--|
+|0 to 10|0| Sets the number of seconds the mixer controls can stay idle before the RangeRectDisplay rectangle is hidden. If set to 0, the RangeRectDisplay rectangle will be visible permanently.|
 
 #### ColoredRange
 |Values accepted:|Default value:|Description:|
@@ -122,3 +145,56 @@ _**Note:** The nanometer script needs to be restarted for any changes you've mad
 |Values accepted:|Default value:|Description:|
 |:--|:--|:--|
 |10 to 397|80|This affects the tempo-knob in the Playlist control-mode. The knob has a range of 125 BPM which means that if you set a base value of 100, the knob will be able to change the tempo between 100 to 225 BPM.|
+
+#### PreserveMixDiff
+|Values accepted:|Default value:|Description:|
+|:--|:--|:--|
+|_**True**_ or _**False**_|_**False**_|Sets the default behaviour of the multi volume control. Setting this to _True_ will stop all the mixer tracks when the loudest track reach +5.6dB. This also reverses the function of the Set Marker button (i.e. hold it down to NOT preserve the volume).|
+
+### Support for multiple units ** EXPERIMENTAL **
+The options below can be used to set up additional nanoKONTROL2 units with the script. These options should be omitted when only one unit is installed. Please read more about using additional units [here](/olyrhc/nanometer/wiki/Additional_units).
+
+#### MIDIChannel_Unit2
+|Values accepted:|Default value:|Description:|
+|:--|:--|:--|
+|1 to 16|N/A|This tells the script which MIDI channel is used for communication with the second nanoKONTROL2 unit.|
+
+#### MIDIChannel_Unit3
+|Values accepted:|Default value:|Description:|
+|:--|:--|:--|
+|1 to 16|N/A|This tells the script which MIDI channel is used for communication with the third nanoKONTROL2 unit.|
+
+#### MIDIChannel_Unit4
+|Values accepted:|Default value:|Description:|
+|:--|:--|:--|
+|1 to 16|N/A|This tells the script which MIDI channel is used for communication with the fourth nanoKONTROL2 unit.|
+
+#### TransportChan_Unit2
+|Values accepted:|Default value:|Description:|
+|:--|:--|:--|
+|1 to 16|N/A|The MIDI channel used for the transport controls on the second nanoKONTROL2 unit.|
+
+#### TransportChan_Unit3
+|Values accepted:|Default value:|Description:|
+|:--|:--|:--|
+|1 to 16|N/A|The MIDI channel used for the transport controls on the third nanoKONTROL2 unit.|
+
+#### TransportChan_Unit4
+|Values accepted:|Default value:|Description:|
+|:--|:--|:--|
+|1 to 16|N/A|The MIDI channel used for the transport controls on the fourth nanoKONTROL2 unit.|
+
+#### Port_Unit2
+|Values accepted:|Default value:|Description:|
+|:--|:--|:--|
+|0 to 255|N/A|The PORT number in FL Studio used for the second nanoKONTROL2 unit.|
+
+#### Port_Unit3
+|Values accepted:|Default value:|Description:|
+|:--|:--|:--|
+|0 to 255|N/A|The PORT number in FL Studio used for the third nanoKONTROL2 unit.|
+
+#### Port_Unit4
+|Values accepted:|Default value:|Description:|
+|:--|:--|:--|
+|0 to 255|N/A|The PORT number in FL Studio used for the fourth nanoKONTROL2 unit.|
