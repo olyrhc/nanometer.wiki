@@ -5,7 +5,7 @@
 * Edit `config.py` in a text-editor of your choice (i.e. Notepad in Windows works fine). Some options takes a numeric value while others consist of a statement that tells the script whether that option is True or False.
 
 _**Notes:**_
-1) _True and False must always be written with capital letters to be recognized correctly. If you write it: "true" or "FALSE" etc, the option will simply be ignored and will fall back to its defalt value._
+1) _True and False must always begin with capital letters to be recognized correctly. If you write it: "true" or "FALSE" etc, the option will simply be ignored and will fall back to its default value._
 
 2) _The nanometer script needs to be restarted for any changes you've made to take effect. You can restart the script from the **Script output** window which is located in FL Studios View-menu._  
 ![](images/viewmenu.png)
