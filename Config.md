@@ -152,7 +152,7 @@ _**Notes:**_
 |_**True**_ or _**False**_|_**False**_|Sets the default behaviour of the multi volume control. Setting this to _True_ will stop all the mixer tracks when the loudest track reach +5.6dB. This also reverses the function of the Set Marker button (i.e. hold it down to NOT preserve the volume).|
 
 ### Support for multiple units ** EXPERIMENTAL **
-The options below can be used to set up additional nanoKONTROL2 units with the script. These options should be omitted when only one unit is installed. Please read more about using additional units [here](/olyrhc/nanometer/wiki/Additional_units).
+The options below can be used to set up additional nanoKONTROL2 units with the script. These options should be omitted when only one unit is installed. Please read more about using additional units [here](/olyrhc/nanometer/wiki/Additional-units).
 
 #### MIDIChannel_Unit2
 |Values accepted:|Default value:|Description:|
