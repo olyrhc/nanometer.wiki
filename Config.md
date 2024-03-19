@@ -41,26 +41,6 @@ _**Notes:**_
 |:--|:--|:--|
 |_**True**_ or _**False**_|_**True**_|This enables/disables the flashing effect on the transport buttons when switching modes with the Cycle button.|
 
-#### MixerMode
-|Values accepted:|Default value:|Description:|
-|:--|:--|:--|
-|_**True**_ or _**False**_|_**True**_|This enables/disables the mixer controls. Set this to _False_ if you for some reason don't want/need to control the mixer from the nanoKONTROL2.|
-
-#### ChannelrackMode
-|Values accepted:|Default value:|Description:|
-|:--|:--|:--|
-|_**True**_ or _**False**_|_**True**_|This enables/disables the channelrack controls. Set this to _False_ if you for some reason don't want/need to control the channelrack from the nanoKONTROL2.|
-
-#### PlaylistMode
-|Values accepted:|Default value:|Description:|
-|:--|:--|:--|
-|_**True**_ or _**False**_|_**True**_|This enables/disables the playlist controls. Set this to _False_ if you for some reason don't want/need to control the playlist from the nanoKONTROL2.|
-
-#### ControllerLinkMode
-|Values accepted:|Default value:|Description:|
-|:--|:--|:--|
-|_**True**_ or _**False**_|_**False**_|This enables/disables the controller link mode. Set this to _True_ if you want an extra control mode that gives exclusive control over the linked buttons, sliders and knobs.|
-
 #### PeakMeter
 |Values accepted:|Default value:|Description:|
 |:--|:--|:--|
@@ -90,6 +70,11 @@ _**Notes:**_
 |Values accepted:|Default value:|Description:|
 |:--|:--|:--|
 |_**True**_ or _**False**_|_**False**_|By default, the peak meter will only react to sound coming out of the master track in the mixer. Set this to _False_ to make it react to the currently selected track instead, i.e. you can set which track should be the active "peak meter track" by just clicking on it in the mixer.|
+
+#### MixerMode
+|Values accepted:|Default value:|Description:|
+|:--|:--|:--|
+|_**True**_ or _**False**_|_**True**_|This enables/disables the mixer controls. Set this to _False_ if you for some reason don't want/need to control the mixer from the nanoKONTROL2.|
 
 #### ArmedTracks
 |Values accepted:|Default value:|Description:|
@@ -141,15 +126,45 @@ _**Notes:**_
 |:--|:--|:--|
 |_**True**_ or _**False**_|_**True**_|By default, the script will add brackets to the names of the controlled tracks to make them more easy to identify. Disable this if you don't want the brackets.|
 
+#### PreserveMixDiff
+|Values accepted:|Default value:|Description:|
+|:--|:--|:--|
+|_**True**_ or _**False**_|_**False**_|Sets the default behaviour of the multi volume control. Setting this to _True_ will stop all the mixer tracks when the loudest track reach +5.6dB. This also reverses the function of the Set Marker button (i.e. hold it down to NOT preserve the volume).|
+
+#### ChannelrackMode
+|Values accepted:|Default value:|Description:|
+|:--|:--|:--|
+|_**True**_ or _**False**_|_**True**_|This enables/disables the channelrack controls. Set this to _False_ if you for some reason don't want/need to control the channelrack from the nanoKONTROL2.|
+
+#### ChannelRectCtrl
+|Values accepted:|Default value:|Description:|
+|:--|:--|:--|
+|_**True**_ or _**False**_|_**False**_|Sets the default behaviour of the Channel Rectangle. Setting this to _True_ will enable the channel rectangle when the script starts.|
+
+#### PlaylistMode
+|Values accepted:|Default value:|Description:|
+|:--|:--|:--|
+|_**True**_ or _**False**_|_**True**_|This enables/disables the playlist controls. Set this to _False_ if you for some reason don't want/need to control the playlist from the nanoKONTROL2.|
+
 #### TempoBase
 |Values accepted:|Default value:|Description:|
 |:--|:--|:--|
 |10 to 397|80|This affects the tempo-knob in the Playlist control-mode. The knob has a range of 125 BPM which means that if you set a base value of 100, the knob will be able to change the tempo between 100 to 225 BPM.|
 
-#### PreserveMixDiff
+#### ControllerLinkMode
 |Values accepted:|Default value:|Description:|
 |:--|:--|:--|
-|_**True**_ or _**False**_|_**False**_|Sets the default behaviour of the multi volume control. Setting this to _True_ will stop all the mixer tracks when the loudest track reach +5.6dB. This also reverses the function of the Set Marker button (i.e. hold it down to NOT preserve the volume).|
+|_**True**_ or _**False**_|_**False**_|This enables/disables the controller link mode. Set this to _True_ if you want an extra control mode that gives exclusive control over the linked buttons, sliders and knobs. This only works if "LinkOverriding" is set to _False_.|
+
+#### LinkOverriding
+|Values accepted:|Default value:|Description:|
+|:--|:--|:--|
+|_**True**_ or _**False**_|_**False**_|If enabled, this will make it possible to link buttons, sliders and knobs directly from any mode without holding down the Cycle button at the same time. Use with caution as the links will override the scripts normal functions.|
+
+#### TranspBtnLink
+|Values accepted:|Default value:|Description:|
+|:--|:--|:--|
+|_**True**_ or _**False**_|_**False**_|By default, the transport buttons cannot be linked while the script is active. If you wish to link the transport buttons to other things, set this option to _True_. CAUTION: the transport buttons will be unassigned by default if this is used as the same time as "LinkOverriding" or when using the Controller Link Mode.|
 
 ### Support for multiple units ** EXPERIMENTAL **
 The options below can be used to set up additional nanoKONTROL2 units with the script. These options should be omitted when only one unit is installed. Please read more about using additional units [here](/olyrhc/nanometer/wiki/Additional-units).
