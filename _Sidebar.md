@@ -18,7 +18,7 @@
 * [SOLO and MUTE buttons](/olyrhc/nanometer/wiki#solo-and-mute-buttons)
 * [Selecting or arming tracks](/olyrhc/nanometer/wiki#selecting-or-arming-tracks)
 * [**Channelrack controls**](/olyrhc/nanometer/wiki#channelrack-controls)
-* [Channel selection](/olyrhc/nanometer/wiki#channel-selection)
+* [Channel selection](/olyrhc/nanometer/wiki#channel-selection-control)
 * [Soloing and muting the selected channel](/olyrhc/nanometer/wiki#soloing-and-muting-the-selected-channel)
 * [Displaying the window of the selected channel](/olyrhc/nanometer/wiki#displaying-the-window-of-the-selected-channel)
 * [Adjusting the pan and volume of the selected channel](/olyrhc/nanometer/wiki#adjusting-the-pan-and-volume-of-the-selected-channel)
