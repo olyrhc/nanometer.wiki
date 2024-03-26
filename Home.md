@@ -196,7 +196,7 @@ The script gives you two ways to control the channel rack: By selection or by th
 
 First, let's go over the selection controls.
 
-### Channel selection
+### Channel selection control
 
 Pressing the ![PREV/NEXT MARKER](images/marker_buttons.png) buttons will change the currently selected channel to the previous/next channel in the channel rack.
 
@@ -227,15 +227,14 @@ Turn the knob in the fourth control group (i.e. the 4th knob from the left) to c
 
 The second/alternative way of controlling the channel rack is by using the channel rectangle marker. This will control the volume and panning of up to 8 channels designated by the rectangle marker.
 
-Press the ![LEFT TRACK](images/track_left.png) button to enable the channel rectangle marker. The marker (shown in red in the channel rack) will highlight the channels that are currently controlled by the KORG nanoKONTROL2.
+Press the ![LEFT TRACK](images/track_left.png) button to enable the channel rectangle marker. The marker (shown in red in the channel rack) will highlight the 1-8 channels that are currently controlled by the KORG nanoKONTROL2.
 
-While the rectangle control is enabled, some of the selection controls will be disabled.  
-These include:
-1) Displaying the window of the selected channel
-2) Adjusting the mixer track routing of the selected channel
-3) Adjusting the pitch of the selected channel
+The ![LEFT TRACK](images/track_left.png) button actually toggles between channel rectangle control and selection control. Please note that the following selection controls are disabled while the channel rectangle is enabled:
 
-To enable them again, simply disable the rectangle marker by pressing the ![LEFT TRACK](images/track_left.png) button again.
+* Adjusting the panning of the selected channel
+* Adjusting the volume of the selected channel
+* Adjusting the mixer track routing of the selected channel
+* Adjusting the pitch of the selected channel
 
 _**Note:** The default setting of the channel rectangle marker can be toggled with the [ChannelRectCtrl](/olyrhc/nanometer/wiki/Config#ChannelRectCtrl) option._
 
