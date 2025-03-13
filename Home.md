@@ -26,8 +26,10 @@ _**Note:** Don't skip installing the scene-data file. The script needs it to fun
 Once the scene-data file has been setup, it's time to install the script itself. 
 Copy the entire folder named `KORG nanoKONTROL2` (containing the two .py files) into FL Studios user-data folder at the location where the MIDI-scripts are located.
 
-In Windows, this usually means:
+* In Windows, this usually means:
 	**`%username%\Documents\Image-Line\FL Studio\Settings\Hardware\`**
+* In MacOS, the folder should be located here:
+	**`~/Library/Preferences/Image-Line/FL Studio/Settings/Hardware/`**
 
 When the files are in place, the script needs to be assigned to the KORG nanoKONTROL2 device in FL Studio.
 Launch FL Studio and go to Options -> MIDI settings (in the menu).
