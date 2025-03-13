@@ -42,7 +42,7 @@ Do the same in the **Input** field. Make sure the **Port** number matches the nu
 
 Click on **Controller type** under the **Input** field.  
 ![](images/settings_controltype.png)  
-It will bring up a huge list of devices to choose from. Click on the nanometer script in the list. If the script was installed correctly, it should show up as: `nanometer (KORG nanoKONTROL2)(user)`
+It will bring up a huge list of devices to choose from. Click on the nanometer script in the list. If the script was installed correctly, it should show up as: `nanometer (KORG nanoKONTROL2)`
 
 Lastly, make sure the device is enabled. There should be a green light to the left of **Controller type**. (If it's not green, click on it).  
 ![](images/settings_enable.png)
