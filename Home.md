@@ -8,6 +8,9 @@ The script also mirrors the peak meter in FL Studios mixer by rapid toggling of 
 
 ## Prerequisites and installation
 
+> **Note:** Before proceeding with the following instructions, please make sure to download and install the KORG nanoKONTROL2 driver **if you haven't done so already**:
+> [Download the latest driver from KORG](https://www.korg.com/us/support/download/product/1/285/)
+
 The nanometer-script consists of three files:
 
  * **`device_nanoKONTROL2.py`**  
@@ -21,7 +24,7 @@ Before installing the script, your Korg nanoKONTROL2 must be setup to handle the
 
 Open the included scene-data file `nanometer.nktrl2_data` in the Korg Kontrol Editor and [write the scene-data to your unit](/olyrhc/nanometer/wiki/Scene-data-setup). This will erase any previous scene-data you had before, so make sure you have a backup of it if you for some reason need to restore it later.
 
-_**Note:** Don't skip installing the scene-data file. The script needs it to function correctly!_
+>**Note:** Don't skip installing the scene-data file. The script needs it to function correctly!
 
 Once the scene-data file has been setup, it's time to install the script itself. 
 Copy the entire folder named `KORG nanoKONTROL2` (containing the two .py files) into FL Studios user-data folder at the location where the MIDI-scripts are located.
