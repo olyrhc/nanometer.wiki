@@ -20,7 +20,7 @@
 * [Arming tracks](/olyrhc/nanometer/wiki#arming-tracks)
 * [**Channel rack mode**](/olyrhc/nanometer/wiki#channel-rack-mode)
 * [Channel rack controls overview](/olyrhc/nanometer/wiki#channel-rack-controls-overview)
-* [**Playlist controls**](/olyrhc/nanometer/wiki#playlist-controls)
+* [**Playlist mode**](/olyrhc/nanometer/wiki#playlist-mode)
 * [Selecting patterns](/olyrhc/nanometer/wiki#selecting-patterns)
 * [Opening the piano roll](/olyrhc/nanometer/wiki#opening-the-piano-roll)
 * [Adding and deleting markers](/olyrhc/nanometer/wiki#adding-and-deleting-markers)
