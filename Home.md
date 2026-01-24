@@ -1,323 +1,451 @@
-**Welcome to the nanometer wiki!**
+# Welcome to the nanometer wiki!
 
 ## Introduction
 
-nanometer is a script/program written in Python for FL Studio 20.7.3 and later. The main purpose of the script is to turn the Korg nanoKONTROL2 MIDI-device into a multi-functional control tool that not only controls the mixer but a number of other things as well.
+**nanometer** is a Python script designed for **FL Studio 20.7.3 and later**. Its purpose is to transform the **Korg nanoKONTROL2** MIDI controller into a multi-functional control surface that controls not only the mixer but also several other areas of FL Studio.
 
-The script also mirrors the peak meter in FL Studios mixer by rapid toggling of the light-buttons on the nanoKONTROL2 which together creates a cohesive peak meter made of lights. It works quite well and is made to be as accurate as possible, but is mainly intended as eye-candy.
+The script also mirrors FL Studio’s mixer peak meter by rapidly toggling the nanoKONTROL2’s illuminated buttons. This creates a cohesive visual light-based peak meter. While primarily aesthetic, it is designed to reflect the audio signal as accurately as possible.
 
-## Prerequisites and installation
+---
 
-> **Note:** Before proceeding with the following instructions, please make sure to download and install the KORG nanoKONTROL2 driver **if you haven't done so already**:
-> [Download the latest driver from KORG](https://www.korg.com/us/support/download/product/1/285/)
+## Prerequisites
 
-The nanometer-script consists of three files:
+Before installing and using **nanometer**, the **Korg nanoKONTROL2** must be properly prepared with both the required USB driver and the correct scene-data configuration.
 
- * **`device_nanoKONTROL2.py`**  
-_The main script_
- * **`config.py`**  
-_Configuration script_
- * **`nanometer.nktrl2_data`**  
-_Scene-data file for the KORG Kontrol Editor_
+If you have **not** previously installed the **KORG nanoKONTROL2 USB-MIDI driver** *and* the **Korg Kontrol Editor**, download and install both before continuing:  
+- Driver → https://www.korg.com/us/support/download/product/1/285/  
+- Kontrol Editor → https://www.korg.com/us/support/download/product/1/133/
 
-Before installing the script, your Korg nanoKONTROL2 must be setup to handle the MIDI CC-codes that the script uses to communicate with the device. To do this, you need to [download](https://www.korg.com/us/support/download/product/1/133/) and install the Korg Kontrol Editor first.
+The nanometer script package contains three files:
 
-Open the included scene-data file `nanometer.nktrl2_data` in the Korg Kontrol Editor and [write the scene-data to your unit](/olyrhc/nanometer/wiki/Scene-data-setup). This will erase any previous scene-data you had before, so make sure you have a backup of it if you for some reason need to restore it later.
+• `device_nanoKONTROL2.py` → main script  
+• `config.py` → configuration script  
+• `nanometer.nktrl2_data` → scene-data file for Korg Kontrol Editor
 
->**Note:** Don't skip installing the scene-data file. The script needs it to function correctly!
+Before installing the script itself, your nanoKONTROL2 must be configured to use the included scene-data.
 
-Once the scene-data file has been setup, it's time to install the script itself. 
-Copy the entire folder named `KORG nanoKONTROL2` (containing the two .py files) into FL Studios user-data folder at the location where the MIDI-scripts are located.
+Open the included `nanometer.nktrl2_data` file in the Korg Kontrol Editor and write the scene-data to your device.  
+Detailed steps are available here: https://github.com/olyrhc/nanometer/wiki/Scene-data-setup  
 
-* In Windows, the default location is:
-	**`%username%\Documents\Image-Line\FL Studio\Settings\Hardware\`**
-* In MacOS, the default location should be located here:
-	**`~/Library/Preferences/Image-Line/FL Studio/Settings/Hardware/`**
+⚠️ **Note:**  
+• Installing the scene-data file is **required** — the script will not operate correctly without it.  
 
-When the files are in place, the script needs to be assigned to the KORG nanoKONTROL2 device in FL Studio.
-Launch FL Studio and go to Options -> MIDI settings (in the menu).
+💡 **Tip:**  
+• Writing the scene-data will overwrite any existing configuration. Make a backup beforehand if you want to restore your previous layout.
 
-Click on nanoKONTROL2 in the **Output** field and set **Port** to a unique number (not in use by any other device).  
+## Installation
+
+Installation of the script itself is done by copying (or drag & drop) the folder **`KORG nanoKONTROL2`** (containing both `.py` files) into FL Studio’s user-data Hardware directory:
+
+• **Windows:**  
+`%username%\Documents\Image-Line\FL Studio\Settings\Hardware\`
+
+• **macOS:**  
+`~/Library/Preferences/Image-Line/FL Studio/Settings/Hardware/`
+
+### Assigning the script in FL Studio
+
+1. Launch FL Studio  
+2. Go to **Options → MIDI settings**  
+3. In **Output**, select *nanoKONTROL2* and assign a **unique Port**  
 ![](images/settings_output.png)
-  
-Do the same in the **Input** field. Make sure the **Port** number matches the number you chose in the **Output** field above.  
+
+4. In **Input**, select *nanoKONTROL2* using the **SAME Port**  
 ![](images/settings_input.png)
 
-Click on **Controller type** under the **Input** field.  
-![](images/settings_controltype.png)  
-It will bring up a huge list of devices to choose from. Click on the nanometer script in the list. If the script was installed correctly, it should show up as: `nanometer (KORG nanoKONTROL2)`
+5. Under **Controller type**, select:  
+`nanometer (KORG nanoKONTROL2)`  
+![](images/settings_controltype.png)
 
-Lastly, make sure the device is enabled. There should be a green light to the left of **Controller type**. (If it's not green, click on it).  
+6. Ensure the device is **enabled (green indicator)**  
 ![](images/settings_enable.png)
 
-If everything was done correctly, it should look something like this:  
+7. Press **Refresh device list**  
+8. Close the window
+
+If set correctly, your setup should look like this:  
 ![](images/settings_finished.png)
 
-Before you close the MIDI settings window, press **Refresh device list** so the new changes takes hold.
+Play audio in FL Studio and confirm that the nanoKONTROL2 lights respond.
 
-The installation is now complete and the script should be active. Try it out by playing a sound in FL Studio and see if the buttons on your KORG nanoKONTROL2 lights up.
+💡 **Tip:**  
+• Ensure the script port number is the same for both input/output and not shared with other devices  
+• User-data directory may vary depending on FL Studio installation or OS settings  
 
-_**Notes:**_
-1) _For more detailed instructions on how to install the Korg Kontrol Editor and write the scene-data file, please see [this page](/olyrhc/nanometer/wiki/Scene-data-setup)._
-2) _The location of the user-data folder depends on your OS and how it's been set up in FL Studio. You can learn more about how to locate your user-data folder in [FL Studios manual](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/envsettings_files.htm)._
-3) _The script will not work if you set its **Port** number to a number that's already used by another device!_
-
+---
 
 ## Peak meter lights
-The KORG nanoKONTROL2 has 3 horizontal rows of ![SOLO](images/solo_button.png), ![MUTE](images/mute_button.png) and ![REC](images/rec_button.png) buttons with lights. The nanometer-script triggers these lights on and off which gives the effect of lightbars, or "peak meters" that react to the sound output from FL Studio.
 
-Stereo sounds will be indicated by two lightbars, one each on the ![SOLO](images/solo_button.png) and ![REC](images/rec_button.png) rows, the former for the left channel and the latter for the right channel. Mono sounds will instead be indicated by a single lightbar on the ![MUTE](images/mute_button.png) row. The nanometer script automatically distinguishes between stereo/mono and will switch between the lightbars immediately when the signal changes.
+The nanoKONTROL2 features three horizontal rows of illuminated buttons: ![SOLO](images/solo_button.png), ![MUTE](images/mute_button.png) and ![REC](images/rec_button.png). Nanometer uses these to create peak-meter style lightbars.
 
-The lights react to sound starting at -48dB and above. If the signal goes above 0dB (i.e. is "clipping"), the nanometer-script will indicate this by keeping the last button in that respective row lit for approximately 2-3 seconds.
+### Light behavior
 
-_**Notes:**_
-1) _The [BigMeter](/olyrhc/nanometer/wiki/Config#BigMeter) option can be used to replace the stereo/mono lightbars with a single lightbar that engages all three rows simultaneously._
-2) _The clipping-feature can be disabled with the [Clipping](/olyrhc/nanometer/wiki/Config#Clipping) option._
-3) _The peak meter function is always enabled by default and will react to any sound coming out of the Master-track. This can be changed with the [SelectedPeak](/olyrhc/nanometer/wiki/Config#SelectedPeak) option. Please see the [config](/olyrhc/nanometer/wiki/Config) for more peak meter options._
+| Audio type | Lightbars used | Row |
+|------------|----------------|-----|
+| Stereo     | Two            | ![SOLO](images/solo_button.png) (left) + ![REC](images/rec_button.png) (right) |
+| Mono       | One            | ![MUTE](images/mute_button.png) |
+
+If the audio signal exceeds **0 dB (clipping)**, the last button in the row remains lit for approximately **2–3 seconds**.
+
+💡 **Tip:** You can customize these behaviors in the Configuration:  
+• Enable the [BigMeter](/olyrhc/nanometer/wiki/Config#BigMeter) option to merge all rows into a single light bar  
+• Enable the [ReversePeak](/olyrhc/nanometer/wiki/Config#ReversePeak) option to reverse the direction of the light bar  
+• Enable the [PlayingOnly](/olyrhc/nanometer/wiki/Config#PlayingOnly) option to to have the peak meter respond only in Pattern or Song mode  
+• Change the monitored sound-source with the [SelectedPeak](/olyrhc/nanometer/wiki/Config#SelectedPeak) option  
+• Disable the clipping indicator with the [Clipping](/olyrhc/nanometer/wiki/Config#Clipping) option  
+• Disable the peak meter altogether with the [PeakMeter](/olyrhc/nanometer/wiki/Config#Clipping) option
+
+---
 
 ## Transport-buttons
 
-The transport-buttons consists of:
-* ![](images/rewind_button.png) (REWIND)
-* ![](images/forward_button.png) (FORWARD)
-* ![](images/stop_button.png) (STOP)
-* ![](images/play_button.png) (PLAY)
-* ![](images/record_button.png) (RECORD)  
+The transport buttons directly trigger FL Studio playback functions:
 
-They will trigger the corresponding functions in FL Studio.  
+• ![](images/rewind_button.png) REWIND  
+• ![](images/forward_button.png) FAST FORWARD  
+• ![](images/stop_button.png) STOP  
+• ![](images/play_button.png) PLAY  
+• ![](images/record_button.png) RECORD  
 
-_**Note:** From v1.2 the ![PLAY](images/play_button.png) button will now flash in sync with the tempo during playback. This can be changed via the [PlayBlinkTempo](/olyrhc/nanometer/wiki/Config#PlayBlinkTempo) option to get the old behaviour where the Play button stays lit during playback and the ![RECORD](images/record_button.png) button flashes in sync to the tempo while recording._
+From v1.2, the ![PLAY](images/play_button.png) button flashes in tempo-sync.  
+This can be reverted using the [PlayBlinkTempo](/olyrhc/nanometer/wiki/Config#PlayBlinkTempo) configuration option.
 
 ### Pattern or Song mode
 
-The ![STOP](images/stop_button.png) button doubles as the pattern/song mode toggle switch. To change between pattern/song mode; press the button and hold it down for 1 second.
+Hold ![STOP](images/stop_button.png) for 1 second to toggle between Pattern and Song mode.
 
 ### Metronome
 
-Press & hold the ![PLAY](images/play_button.png) button for approximately 1 second to toggle the metronome on or off.
+Hold ![PLAY](images/play_button.png) for ~1 second to toggle the metronome.
 
 ### Quick save
 
-Hold down ![CYCLE](images/cycle_button.png) and press the ![RECORD](images/record_button.png) button to save the current project in FL Studio. The button will flash 3 times to indicate that the save was triggered.
+Hold ![CYCLE](images/cycle_button.png) and press ![RECORD](images/record_button.png).  
+The button will flash three times to confirm the save.
 
-## Pause mode
-Pause mode automatically becomes active when FL Studio and the nanoKONTROL2 has been inactive for a period of at least 5 minutes. In this mode, the ![SOLO](images/solo_button.png), ![MUTE](images/mute_button.png) and ![REC](images/rec_button.png) buttons will light up randomly in intervals until either a button is pressed or the script detects some activity in FL Studio.
+---
 
-_**Note:** The inactivity time can be changed with the [SleepTimer](/olyrhc/nanometer/wiki/Config#SleepTimer) option._
+## Pause state
+
+If both FL Studio and the nanoKONTROL2 remain inactive for at least **5 minutes**, nanometer enters **Pause state**, during which the three rows of buttons animate randomly until activity resumes.
+
+💡 **Tip:**  
+• Adjust the inactivity time using the [SleepTimer](/olyrhc/nanometer/wiki/Config#SleepTimer) configuration option.
+
+---
 
 ## Control modes
 
-By default, the nanometer script uses three individual control-modes: The mixer, the channelrack and the playlist. At startup, the mixer mode is active. To switch mode, press the ![CYCLE](images/cycle_button.png) button.
+nanometer features three primary control modes:
 
-When switching modes, the transport buttons will flash rapidly to indicate the active mode:
-* One flashing button means that the first mode (default: the mixer) is active.
-* Two flashing buttons means the second mode
-* ...and so on.
+1. Mixer mode (default)
+2. Channelrack mode
+3. Playlist mode
 
-Apart from the three default modes, there's an optional fourth control mode: the controller link mode (disabled by default) that can be activated in the [config](/olyrhc/nanometer/wiki/Config#ControllerLinkMode).
+Switch modes by pressing the ![CYCLE](images/cycle_button.png) button. Each press will switch to the next mode, i.e. "Mixer"→"Channelrack"→"Playlist" and then restart from Mixer again.
 
+The transport buttons flash to indicate the active mode:
 
-_**Notes:**_
-1) _Each individual control mode can be disabled permanently (i.e. you can remove one or several control modes you're not interested in). Please see the [config](/olyrhc/nanometer/wiki/Config)._
-2) _The flashing effect of the transport buttons can be disabled with the [ModeBlink](/olyrhc/nanometer/wiki/Config#ModeBlink) option._
+• 1 flashing button = Mixer mode  
+• 2 flashing buttons = Channelrack mode  
+• 3 flashing buttons = Playlist mode  
 
-## Mixer controls
+💡 **Tip:**  
+You can customize these behaviors in the Configuration:  
+• Disable the [Mixer mode](/olyrhc/nanometer/wiki/Config#MixerMode).  
+• Disable the [Channelrack mode](/olyrhc/nanometer/wiki/Config#ChannelrackMode).  
+• Disable the [Playlist mode](/olyrhc/nanometer/wiki/Config#PlaylistMode).  
+• Enable the optional fourth [Controller Link mode](/olyrhc/nanometer/wiki/Config#ControllerLinkMode).  
+• Disable the flashing effect of the transport buttons with the [ModeBlink](/olyrhc/nanometer/wiki/Config#ModeBlink) option.
 
-The nanometer script gives you full control of all the insert tracks in the mixer including the master
-track. The nanoKONTROL2 has 8 control groups, each with it's own slider, knob and buttons for SOLO: ![](images/solo_button.png), MUTE: ![](images/mute_button.png) and REC: ![](images/rec_button.png). At startup, the control groups will control insert tracks 1 to 8.
+---
+
+## Mixer mode
+
+Nanometer provides full control over **all mixer insert tracks**, including the **Master** track.  
+The nanoKONTROL2 includes **8 control groups**, each containing:
+
+• 1 volume slider  
+• 1 pan knob  
+• 3 buttons (![SOLO](images/solo_button.png), ![MUTE](images/mute_button.png) and ![REC](images/rec_button.png))  
+
+At startup, groups control **insert tracks 1–8** in the mixer.
 
 ### Moving controlled tracks
 
-The 8 insert tracks that are currently controlled by the nanoKONTROL2 are marked in either red or green by default (see the notes below). Press the ![PREV/NEXT MARKER](images/marker_buttons.png) buttons to move the marked tracks left or right of their current position by 1 track for each press.
+Controlled tracks are visually marked using a **red rectangle** (FL Studio 20.9+) or **green tint** (older versions).
 
-You can also relocate all the controlled tracks anywhere in the mixer by clicking on the track you want to control and pressing the ![SET MARKER](images/set_button.png) button. The marked/controlled tracks will then be moved to the track you selected.
+Use ![The MARKER buttons](images/marker_buttons.png) to move the rectangle (i.e. change which 8 tracks are controlled).
 
-_**Notes:**_
-1) _Since v1.2 of the script, the control tracks are marked by a red rectangle. This requires at least v20.9+ of FL Studio to work. In earlier versions, the script will mark the tracks by setting their color to green._
-2) _Be aware that the green coloring of the controlled tracks can interfere with your own color-scheme, particularly when saving a project while the mixer-mode is active. Please see the [FAQ & Troubleshooting](/olyrhc/nanometer/wiki/FAQ) page for more details._
+Click any track and press ![SET](images/set_button.png) to move the rectangle to that track.
+
+💡 **Tip:**  
+• Older versions of FL Studio + nanometer use green tinted tracks  
+• Tint may affect saved project colors — see the [FAQ](/olyrhc/nanometer/wiki/FAQ)
 
 ### Locking the master track
 
-Hold ![CYCLE](images/cycle_button.png) and press ![SET MARKER](images/set_button.png) to lock the master track to the first control group. Any subsequent moving of the controlled tracks will only move the tracks assigned to control groups 2 to 8. To remove the lock, hold ![CYCLE](images/cycle_button.png) and press ![SET MARKER](images/set_button.png) again.
+Hold ![CYCLE](images/cycle_button.png) and press ![SET](images/set_button.png) to lock/assign the master track to the first control group. Any subsequent moving of the controlled tracks will only move the tracks assigned to control groups 2 to 8. To remove the lock, hold ![CYCLE](images/cycle_button.png) and press ![SET](images/set_button.png) again.
 
 ### Selecting tracks
-
 There are two ways you can select tracks:
 
-* Pressing the ![PREV/NEXT TRACK](images/track_buttons.png) buttons will select the previous or next track. The default setting will step through all the tracks in the mixer. 
+1. Use ![PREV/NEXT TRACK](images/track_buttons.png) buttons to select the previous or next track.  
+2. Pressing one of the ![REC](images/rec_button.png) buttons will select the track of the corresponding group.
 
-* By default, pressing one of the ![REC](images/rec_button.png) buttons will select the track in each particular control group from the tracks in the currently controlled track-range.
+💡 **Tip:**  
+You can customize these behaviors in the Configuration:  
+• The [TrackRangeOnly](/olyrhc/nanometer/wiki/Config#TrackRangeOnly) option limits the selection to tracks within the red rectangle  
+• The [ArmedTracks](/olyrhc/nanometer/wiki/Config#ArmedTracks) option switches REC into arm-mode  
+• The [MultiSelect](/olyrhc/nanometer/wiki/Config#MultiSelect) option enables multi-track selection  
 
-_**Notes:**_
+### Volume and Pan Controls
 
-1) _The [TrackRangeOnly](/olyrhc/nanometer/wiki/Config#TrackRangeOnly) config option can be set to limit the Track-buttons to only step through the tracks that are currently controlled._	
-2) _If the [ArmedTracks](/olyrhc/nanometer/wiki/Config#ArmedTracks) config option is enabled, the ![REC](images/rec_button.png) buttons can no longer be used to select tracks._
-3) _If the [MultiSelect](/olyrhc/nanometer/wiki/Config#MultiSelect) config option is enabled, the script will let you select multiple tracks. This can be used in conjunction with the Multi volume control function._
-4) _The [HighlightTimer](/olyrhc/nanometer/wiki/Config#HighlightTimer) config option can be set to automatically disable the highlighting of the mixer tracks if no controls have been touched within a specified time._
- 
-### Volume and pan controls
+The sliders on the nanoKONTROL2 control the volume of the corresponding mixer tracks inside the red-highlighted mixer area. Likewise, the knobs adjust the panning for those same tracks. Holding the ![CYCLE](images/cycle_button.png) button while turning the knobs will control **Stereo separation** instead of panning.  
 
-The sliders and knobs on the nanoKONTROL2 controls the volume and the panning in the mixer. From v1.2 of the script, you may also control the stereo separation by holding down ![CYCLE](images/cycle_button.png) and turning the knobs.
+⚠️ **Note:**  
+• Only works only when the knobs are **not** [linked](/olyrhc/nanometer/wiki#controller-linking) to anything in FL Studio.  
 
-_**Notes:**_
-1) _Pickup mode is supported in FL Studio 20.9+ only._
-2) _Stereo separation only works when the knobs are not [linked](/olyrhc/nanometer/wiki#controller-linking) to something in FL Studio._
+💡 **Tip:**  
+• **Pickup mode** is supported if it's enabled in FL Studio's settings (requires **FL Studio v20.9+**).
 
 ### Multi volume control
 
-From v1.3 of the script, multiple tracks can be controlled simultaneously. To do this, you must first select more than one track (from anywhere in the mixer) by either Control+Shift clicking on the tracks or by selecting them with the ![REC](images/rec_button.png) buttons (only works when the [MultiSelect](/olyrhc/nanometer/wiki/Config#MultiSelect) config option is enabled). After the selection is complete, all the selected tracks will respond in unison when one (any) of the sliders on the nanoKontrol2 is moved.
+The script also makes it possible to control multiple tracks at the same time.  
+To do this:
 
-When raising the volume of multiple tracks, the volume of all the faders will max out at +5.6dB. To prevent the volume difference between the tracks to "collapse", you can hold down the ![SET MARKER](images/set_button.png) button to make the faders stop as soon as the loudest of the selected tracks has reached its maximum point at 5.6dB. This can be set as the default behaviour in the config with the [PreserveMixDiff](/olyrhc/nanometer/wiki/Config#PreserveMixDiff) option.
+1. **Select multiple tracks** anywhere in the mixer by either:  
+   - `Control+Shift click` on the tracks, or  
+   - Using the ![REC](images/rec_button.png) buttons  
+⚠️ This only works if the [MultiSelect](/olyrhc/nanometer/wiki/Config#MultiSelect) option is enabled.
+
+2. Once your tracks are selected, moving **any** slider on the `nanoKontrol2` will adjust **all selected tracks simultaneously**.
+
+To preserve the relative volume differences between multiple tracks, hold down the ![SET](images/set_button.png) button while adjusting the faders. This stops the faders as soon as the loudest track reaches its maximum of **+5.6 dB**.
+
+💡 **Tip:**  
+• Enable the [PreserveMixDiff](/olyrhc/nanometer/wiki/Config#PreserveMixDiff) option to make preserving volume differences automatic, so you don’t need to hold the ![SET](images/set_button.png) button.
 
 ### Volume fine tuning
 
-From v1.3 of the script, the volume of the currently selected track/tracks can be fine-tuned by holding down the ![SET MARKER](images/set_button.png) button and pressing one of the ![PREV/NEXT TRACK](images/track_buttons.png) buttons.
+Fine-tune the volume of the currently selected track or group of tracks.  
+From version **1.4**, you can also fine-tune the volume of the eight controlled mixer tracks.
 
-From v1.4 of the script, you may also finetune the volume of the 8 controlled mixer tracks by holding the ![SET MARKER](images/set_button.png) button and moving the slider in each respective control group.
+- For the selected track(s):  
+  Hold the ![SET MARKER](images/set_button.png) button and press the ![PREV/NEXT TRACK](images/track_buttons.png) buttons.  
+- For the eight controlled tracks (v1.4+):  
+  Hold the ![SET MARKER](images/set_button.png) button and move the slider in each corresponding control group.
 
-_**Notes:**_
-1) _The volume will be increased/decreased in steps of 0.1dB. When finetuning the volume on selected tracks, the fine-tuning will repeat infinitely until the buttons are released._
+⚠️ **Note:**  
+• Volume adjustments are made in **0.1 dB steps**.  
+• When fine-tuning selected tracks, the adjustments continue repeatedly as long as the buttons remain pressed.
+
+💡 **Tip:**  
+• Use fine-tuning to make precise volume adjustments without affecting other tracks.
+
+### Solo and Mute buttons
+
+The ![SOLO](images/solo_button.png) and ![MUTE](images/mute_button.png) buttons toggle solo and mute for the corresponding mixer tracks in the **red-highlighted rectangle**. Each button lights up while its track is in the corresponding soloed or muted state.
+
+⚠️ **Note:**  
+• These buttons work only when the peak meter light bars are inactive.
+
+💡 **Tip:**  
+• Use the buttons to quickly isolate or silence tracks while mixing.
+
+### Arming Tracks
+
+The script allows controlling the **arm switch** of each track.  
+To enable arming (which replaces the default track-selection behavior):  
+- Enable the [ArmedTracks](/olyrhc/nanometer/wiki/Config#ArmedTracks) option in the config.  
+- Press the ![REC](images/rec_button.png) buttons to toggle arm on each track.
+
+⚠️ **Note:**  
+• Enabling arming disables normal track selection.
+
+💡 **Tip:**  
+• Use arming mode to quickly prepare multiple tracks for recording in Pattern or Song mode.
+
+---
+
+## Channelrack mode
+
+The nanometer script treats the Channel Rack controls as a dedicated mode. While Channel Rack mode is active, the Mixer and Playlist controls are disabled.  
+
+⚠️ **Note:**  
+• You can switch between modes at any time by pressing the ![CYCLE](images/cycle_button.png) button.  
+
+The Channel Rack can be controlled in two different ways:
+
+1. **By selection**  
+2. **By using the rectangle marker**
+
+Both control methods belong to **Channel Rack mode** and determine how the nanoKONTROL2 interacts with channels.
+
+Press the ![LEFT TRACK](images/track_buttons.png) button to toggle between:
+
+- **Selection-based Channel Rack control** (default)
+- **Rectangle-based Channel Rack control**
+
+⚠️ **Note:**  
+• Selection-based behaviour is default but you can change it by enabling the [ChannelRectCtrl](/olyrhc/nanometer/wiki/Config#ChannelRectCtrl) option in the config.
+
+### Channel Rack controls overview
+
+The table below shows how each hardware control behaves depending on whether **selection-based control** or **rectangle-based control** is active.
+
+| Control | Channel selection control | Rectangle marker control |
+|--------|---------------------------|--------------------------|
+| ![PREV/NEXT MARKER](images/marker_buttons.png) | Changes the currently selected channel in the Channel Rack | Moves the rectangle marker up/down to target a different group of (up to 8) channels |
+| Sliders | The first slider adjusts the **volume** of the selected channel | Adjusts the **volume** of each channel within the red rectangle |
+| Knobs | The first 4 knobs adjusts channel-specific parameters (in order): **Pan**, **volume**, **mixer routing** and **pitch** for the selected channel | Adjusts the **panning** of each channel within the red rectangle |
+| ![SOLO](images/solo_button.png) | The solo button in the 1st control group solos the selected channel | Solos the channel assigned to each control group within the red rectangle. |
+| ![MUTE](images/mute_button.png) | The mute button in the 1st control group mutes the selected channel | Mutes the channel assigned to each control group within the red rectangle. |
+| ![SET](images/set_button.png) | Toggles the window (* see below) of the selected channel | Moves the rectangle so it starts at the currently selected channel |
+
+\* The toggled window depends on the channel type:
+
+- **Plugin channel** → opens the **plugin window**  
+  e.g. a generator plugin or instrument VST  
+
+- **Sampler channel** → opens the **sampler window**  
+  e.g. any audio sample loaded into the Channel Rack  
+
+- **Automation channel** → opens the **automation editor**  
+  edits the automation clip’s shape and points
 
 
-### SOLO and MUTE buttons
+⚠️ **Note:**  
+• While rectangle-based control is active, selection-based channel adjustments are disabled to ensure all controls are dedicated to the channels inside the rectangle.
 
-The ![SOLO](images/solo_button.png) and ![MUTE](images/mute_button.png) buttons are used to toggle Solo/Mute for each of the 8 insert tracks marked in the mixer. The buttons will be lit while the tracks are in their respective soloed/muted state. This only works while the peak meter lightbars are inactive.
+💡 **Tip:**  
+• Selection-based control is ideal for detailed sound design and routing, while rectangle-based control excels at balancing levels or stereo placement across multiple channels.
 
-_**Note:** The peak meter lightbars can be disabled permanently with the [PeakMeter](/olyrhc/nanometer/wiki/Config#PeakMeter) option._
+---
 
-### Selecting or arming tracks
+## Playlist mode
 
-By default, the ![REC](images/rec_button.png) buttons are used to select tracks within the currently controlled track-range.
+The nanometer script treats the Playlist controls as a dedicated mode. While Playlist mode is active, the Mixer and Channel Rack controls are disabled.
 
-Alternatively, the ![REC](images/rec_button.png) buttons can be used to control the arm switch of each track by setting the [ArmedTracks](/olyrhc/nanometer/wiki/Config#ArmedTracks) option in the config. This will disable the track-selection though.
-
-
-## Channelrack controls
-
-_**Notes:**_
-1) _The nanometer script treats the channelrack controls as an individual mode. While the channelrack control mode is active, the mixer and playlist controls will be disabled. You can easily switch between the modes by pressing the ![CYCLE](images/cycle_button.png) button._
-
-2) _The controls described for this mode requires v1.4 of the script. For earlier versions, please refer to [this page](/olyrhc/nanometer/wiki/Channelrack)._
-
-The script gives you two ways to control the channel rack: By selection or by the rectangle marker. The latter will map 1-8 channels to the control groups of the nanoKONTROL2 but by doing so, you will be limited to only controlling the volume and panning.
-
-First, let's go over the selection controls.
-
-### Channel selection control
-
-Pressing the ![PREV/NEXT MARKER](images/marker_buttons.png) buttons will change the currently selected channel to the previous/next channel in the channel rack.
-
-### Soloing and muting the selected channel
-
-The ![SOLO](images/solo_button.png) and ![MUTE](images/mute_button.png) buttons in the first control group will Solo/Mute the currently selected channel. When soloed/muted, the buttons will be lit to indicate the current state.
-
-### Displaying the window of the selected channel
-
-Press ![SET MARKER](images/set_button.png) to toggle the window of the selected channel. The window is either a plugin window, a sampler-window or the automation editor depending on the content of the selected channel.
-
-### Adjusting the pan and volume of the selected channel
-
-Turn the knob in the first control group (i.e. the 1st knob from the left) to control the panning of the selected channel. To control the volume of the selected channel, turn the knob in the second control group (i.e. the 2nd knob from the left).
-
-### Adjusting the mixer track routing of the selected channel
-
-The knob in the third control group (i.e. the 3rd knob from the left) can be used change the mixer track routing of the currently selected channel. Turning the knob slowly will scroll quickly through the targeted tracks in the mixer (the knob first needs to be turned until it picks up the position of the targeted mixer track).
-
-_**Note:** This knob always uses pickup-mode regardless of what it's set to in FL Studios MIDI settings._
-
-
-### Adjusting the pitch of the selected channel
-
-Turn the knob in the fourth control group (i.e. the 4th knob from the left) to control the pitch of the selected channel.
-
-### Rectangle marker control
-
-The second/alternative way of controlling the channel rack is by using the channel rectangle marker. This will control the volume and panning of up to 8 channels designated by the rectangle marker.
-
-Press the ![LEFT TRACK](images/track_left.png) button to enable the channel rectangle marker. The marker (shown in red in the channel rack) will highlight the 1-8 channels that are currently controlled by the KORG nanoKONTROL2.
-
-The ![LEFT TRACK](images/track_left.png) button actually toggles between channel rectangle control and selection control. Please note that the following selection controls are disabled while the channel rectangle is enabled:
-
-* Adjusting the panning of the selected channel
-* Adjusting the volume of the selected channel
-* Adjusting the mixer track routing of the selected channel
-* Adjusting the pitch of the selected channel
-
-_**Note:** The default setting of the channel rectangle marker can be toggled with the [ChannelRectCtrl](/olyrhc/nanometer/wiki/Config#ChannelRectCtrl) option._
-
-### Moving the channel rectangle marker
-
-While the channel rectangle marker is enabled, it can be moved by pressing the ![PREV/NEXT MARKER](images/marker_buttons.png) buttons. The left marker button will move the rectangle upwards and the right marker button will move it downwards. This only works when the number of channels is greater than eight.
-
-You can also relocate the rectangle marker to the currently selected track by pressing the ![SET MARKER](images/set_button.png) button.
-
-### Controlling volume and panning within the rectangle marker
-
-While the channel rectangle marker is enabled, the volume of each of the channels within the red rectangle can be controlled by moving the slider of the respective control group on the KORG nanoKONTROL2.
-
-Similarly, the panning of each channel in the rectangle can be controlled by turning the knob in each control group.
-
-### Solo and Mute channels within the channel rectangle marker
-
-Press the ![SOLO](images/solo_button.png) and ![MUTE](images/mute_button.png) buttons in each control group to solo and mute the channels within the channel rectangle marker.
- 
-## Playlist controls
-
-_**Note:** The nanometer script treats the playlist controls as an individual mode. While the playlist control mode is active, the mixer and channelrack controls will be disabled. You can easily switch between the modes by pressing the ![CYCLE](images/cycle_button.png) button._
+⚠️ **Note:**  
+• You can switch between modes at any time by pressing the ![CYCLE](images/cycle_button.png) button.
 
 ### Selecting patterns
 
-Press the ![PREV/NEXT TRACK](images/track_buttons.png) buttons to step between patterns in the pattern panel / picker panel.
+Press the ![PREV/NEXT TRACK](images/track_buttons.png) buttons to step through patterns in the **Pattern Picker / Pattern Panel**.
 
-### Opening the Pianoroll
+💡 Tip:  
+• This allows you to quickly change the active pattern without using the mouse.
 
-Press ![SET MARKER](images/set_button.png) to toggle the pianoroll window on or off.
+### Opening the Piano Roll
+
+Press ![SET](images/set_button.png) to toggle the **Piano Roll** window for the currently selected pattern.
+
+- Press once to open  
+- Press again to close
 
 ### Adding and deleting markers
 
-Hold down ![CYCLE](images/cycle_button.png) and press ![SET MARKER](images/set_button.png) to add a new marker at the current position in the playlist. If the current position already has a marker, it will be deleted instead.
+Hold ![CYCLE](images/cycle_button.png) and press ![SET MARKER](images/set_button.png) to manage Playlist markers at the current playhead position:
+
+- If no marker exists → a **new marker is added**
+- If a marker already exists → the **marker is removed**
+
+💡 **Tip:**  
+• This toggle makes it quick and easy to add or remove markers, streamlining marker management in the Playlist.
 
 ### Scrolling between markers
 
-Press the ![PREV/NEXT MARKER](images/marker_buttons.png) buttons to move the playhead between any markers present in the playlist. If there are no markers, the playhead will move to the previous or next bar instead.
+Press the ![PREV/NEXT MARKER](images/marker_buttons.png) buttons to move the playhead between markers in the Playlist.
+
+- If markers exist → jumps to the **previous or next marker**
+- If no markers exist → moves to the **previous or next bar**
+
+💡 **Tip:**  
+• Markers are useful for navigating large arrangements and jumping between song sections during playback.
 
 ### Zooming horizontally and vertically
 
-Move the slider in the first control group to zoom horizontally in/out of the playlist view. The slider in the second control group will zoom vertically.
+Use the sliders to control the Playlist zoom level:
 
-_**Hint:** Both sliders can be moved simultaneously to zoom horizontally and vertically at the same time!_
+- **First control group slider:** zooms **horizontally** (time axis)
+- **Second control group slider:** zooms **vertically** (track height)
+
+💡 **Tip:**  
+• Both sliders can be moved simultaneously to zoom horizontally and vertically at the same time.
 
 ### Adjusting the tempo
 
-The knob in the first control group can be used to adjust the tempo from 80 to 205 BPM in 1 BPM increments. Turn the knob until you find the correct position where it affects the tempo.
+The knob in the **first control group** adjusts the project tempo:
 
-_**Notes:**_
-1) _The Tempo-knob always uses pickup-mode regardless of what it's set to in FL Studios MIDI settings._
-2) _The [TempoBase](/olyrhc/nanometer/wiki/Config#TempoBase) option can be used to set the tempo range._
+- Default range: **80–205 BPM**
+- Changes the global project tempo and takes effect immediately during playback
 
+Turn the knob until it reaches the pickup point where it begins affecting the tempo.
 
-## Controller linking
+⚠️ **Note:**  
+• The tempo knob always uses **pickup mode**, regardless of the MIDI pickup setting in FL Studio.  
+• The default range can be changed with the [TempoBase](/olyrhc/nanometer/wiki/Config#TempoBase) option in the config.
 
-The nanometer script supports [FL Studios controller link](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/automation_linking.htm) feature.
-By default, the ![SOLO](images/solo_button.png), ![MUTE](images/mute_button.png), ![REC](images/rec_button.png) buttons and the sliders + knobs can be linked and used in three ways:
+---
 
-1. Indirectly, from the mixer, channel rack or playlist mode.  
-Hold down ![CYCLE](images/cycle_button.png) and press/move the desired button, slider or knob simultaneously. Its midi-CC will be picked up by FL Studio and can be linked. This is the default way the script handles linking.
-2. From the optional controller link mode. (_disabled by default, please see the [config](/olyrhc/nanometer/wiki/Config#ControllerLinkMode) option_).
-3. Directly, from the mixer, channel rack or playlist mode.  
-From v1.4 of the script, it's possible to link the desired buttons, sliders or knobs directly, without holding the ![CYCLE](images/cycle_button.png) button. This is disabled by default since it can interfere with the normal functionality of the script. To enable it, see the [LinkOverriding](/olyrhc/nanometer/wiki/Config#TranspBtnLink) option in the config.
+## Controller Linking
 
-It's also possible to link the transport buttons (_from v1.4 of the script_). This is disabled by default (to prevent them from accidentally being linked) but it can be enabled in the config by changing the [TranspBtnLink](/olyrhc/nanometer/wiki/Config#TranspBtnLink) option).
+The nanometer script fully supports [FL Studio's controller linking](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/automation_linking.htm) feature.  
+
+By default, the ![SOLO](images/solo_button.png), ![MUTE](images/mute_button.png), ![REC](images/rec_button.png) buttons, as well as the **sliders** and **knobs**, can be linked in three ways:
+
+1. **Indirectly** (default method)  
+   - Hold down ![CYCLE](images/cycle_button.png) and press or move the desired button, slider, or knob simultaneously.  
+   - FL Studio will pick up its MIDI-CC and allow you to link it.  
+   - This is the standard way the script handles linking from the mixer, channel rack, or playlist mode.
+
+2. **Controller Link Mode** (_optional, disabled by default_)   
+   - Controller Link Mode provides an **extra mode** where all linking is performed separately from the other modes.
+   - To enable it, see the [ControllerLinkMode](/olyrhc/nanometer/wiki/Config#ControllerLinkMode) config option.
+   - Read more in the [Controller Link Mode](#controller-link-mode) section below.
+
+3. **Direct linking** (_v1.4+, disabled by default_)  
+   - Allows you to link buttons, sliders, or knobs globally in all modes.  
+   - The link **overrides the control's previous function** in any mode.  
+   - This is disabled by default as it can interfere with normal script functionality. Enable via the [LinkOverriding](/olyrhc/nanometer/wiki/Config#TranspBtnLink) option in the config.  
+   - Transport buttons can also be linked, but are disabled by default to prevent accidental linking. Enable them in the config via [TranspBtnLink](/olyrhc/nanometer/wiki/Config#TranspBtnLink).
+   - ⚠️ It is **not recommended** for general use, as it can interfere with the normal operation of the script. Use this feature **at your own risk**!
 
 ### Controller Link Mode
 
-When enabled in the [config](/olyrhc/nanometer/wiki/Config#ControllerLinkMode), the script inserts an extra control mode (placed after the playlist mode) that can be switched to by quick-pressing ![CYCLE](images/cycle_button.png). When this mode is active, midi-CC will be sent from the ![SOLO](images/solo_button.png), ![MUTE](images/mute_button.png) and ![REC](images/rec_button.png) buttons + the sliders and knobs _directly_ (i.e. without the need to simultaneously hold ![CYCLE](images/cycle_button.png)).
+The nanometer script treats the Controller Link Mode controls as a dedicated mode. While Controller Link Mode mode is active, the Mixer, Channel Rack and Playlist controls are disabled.
 
-From v1.4 of the script, this mode has a couple of extra features:
+⚠️ **Note:**  
+• You can switch between modes at any time by pressing the ![CYCLE](images/cycle_button.png) button.
 
-The ![PREV/NEXT MARKER](images/marker_buttons.png) buttons can be used to navigate between the channels in the channel rack. This makes it easier to use controls that have been linked to instruments in the channel rack (i.e. no need to use the mouse to select a different instrument in the channel rack while the Controller Link Mode is active.)
+While in Controller Link Mode, all Solo/Mute/Rec buttons, knobs and sliders are **unassigned by default**. Once linked, they send MIDI-CC directly and remain active as long as you stay in this mode.  
 
-Global links to the last tweaked control can be assigned directly from the nanoKONTROL2 by pressing and holding the ![SET MARKER](images/set_button.png) button and then press or move the button, knob or slider that you wish to assign the last tweaked control to. If the script managed to assign the control successfully, it will indicate this by flashing the light on the ![RECORD](images/record_button.png) button.
+#### Navigate channels in the Channel Rack
 
-##
-Problems? Please read the [FAQ & Troubleshooting](/olyrhc/nanometer/wiki/FAQ) page.
+Use the PREV/NEXT MARKER buttons to step through channels in the Channel Rack. This makes it easier to work with linked controls without having to manually select channels with the mouse.
+
+#### Assign last tweaked control
+
+This allows you to link any parameter in FL Studio—such as a control on an instrument, effect, plugin, or automation—to a button, knob, or slider on the nanoKONTROL2.
+
+**How it works:**
+
+1. **Tweak a control in FL Studio**  
+   - Move or adjust the parameter (on an instrument, effect, plugin, or automation) you want to control so it becomes the *last tweaked control*.
+2. **Assign it on the nanoKONTROL2**  
+   - Press and hold ![SET](images/set_button.png)  
+   - Press or move the desired Solo/Mute/Rec-button, knob, or slider  
+   - The selected FL Studio parameter is now mapped to that control.
+3. **Confirmation**  
+   - The ![RECORD](images/record_button.png) light flashes briefly when the assignment is successful.
+
+💡 **Tip:**  
+• Use Controller Link Mode to quickly assign and manage links directly from the nanoKONTROL2, reducing mouse usage and speeding up workflow.
+
+---
+
+## Problems?
+
+Please check the FAQ:  
+https://github.com/olyrhc/nanometer/wiki/FAQ
