@@ -110,7 +110,7 @@ The transport buttons directly trigger FL Studio playback functions:
 From v1.2, the ![PLAY](images/play_button.png) button flashes in tempo-sync.  
 This can be reverted using the [PlayBlinkTempo](/olyrhc/nanometer/wiki/Config#PlayBlinkTempo) configuration option.
 
-### Pattern or Song mode
+### Pattern or song mode
 
 Hold ![STOP](images/stop_button.png) for 1 second to toggle between Pattern and Song mode.
 
@@ -199,7 +199,7 @@ You can customize these behaviors in the Configuration:
 • The [ArmedTracks](/olyrhc/nanometer/wiki/Config#ArmedTracks) option switches REC into arm-mode  
 • The [MultiSelect](/olyrhc/nanometer/wiki/Config#MultiSelect) option enables multi-track selection  
 
-### Volume and Pan Controls
+### Volume and pan controls
 
 The sliders on the nanoKONTROL2 control the volume of the corresponding mixer tracks inside the red-highlighted mixer area. Likewise, the knobs adjust the panning for those same tracks. Holding the ![CYCLE](images/cycle_button.png) button while turning the knobs will control **Stereo separation** instead of panning.  
 
@@ -243,7 +243,7 @@ From version **1.4**, you can also fine-tune the volume of the eight controlled 
 💡 **Tip:**  
 • Use fine-tuning to make precise volume adjustments without affecting other tracks.
 
-### Solo and Mute buttons
+### Solo and mute buttons
 
 The ![SOLO](images/solo_button.png) and ![MUTE](images/mute_button.png) buttons toggle solo and mute for the corresponding mixer tracks in the **red-highlighted rectangle**. Each button lights up while its track is in the corresponding soloed or muted state.
 
@@ -253,7 +253,7 @@ The ![SOLO](images/solo_button.png) and ![MUTE](images/mute_button.png) buttons 
 💡 **Tip:**  
 • Use the buttons to quickly isolate or silence tracks while mixing.
 
-### Arming Tracks
+### Arming tracks
 
 The script allows controlling the **arm switch** of each track.  
 To enable arming (which replaces the default track-selection behavior):  
@@ -268,7 +268,7 @@ To enable arming (which replaces the default track-selection behavior):
 
 ---
 
-## Channelrack mode
+## Channel rack mode
 
 The nanometer script treats the Channel Rack controls as a dedicated mode. While Channel Rack mode is active, the Mixer and Playlist controls are disabled.  
 
@@ -290,7 +290,7 @@ Press the ![LEFT TRACK](images/track_buttons.png) button to toggle between:
 ⚠️ **Note:**  
 • Selection-based behaviour is default but you can change it by enabling the [ChannelRectCtrl](/olyrhc/nanometer/wiki/Config#ChannelRectCtrl) option in the config.
 
-### Channel Rack controls overview
+### Channel rack controls overview
 
 The table below shows how each hardware control behaves depending on whether **selection-based control** or **rectangle-based control** is active.
 
@@ -337,7 +337,7 @@ Press the ![PREV/NEXT TRACK](images/track_buttons.png) buttons to step through p
 💡 Tip:  
 • This allows you to quickly change the active pattern without using the mouse.
 
-### Opening the Piano Roll
+### Opening the piano roll
 
 Press ![SET](images/set_button.png) to toggle the **Piano Roll** window for the currently selected pattern.
 
@@ -389,7 +389,7 @@ Turn the knob until it reaches the pickup point where it begins affecting the te
 
 ---
 
-## Controller Linking
+## Controller linking
 
 The nanometer script fully supports [FL Studio's controller linking](https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/automation_linking.htm) feature.  
 
@@ -412,7 +412,7 @@ By default, the ![SOLO](images/solo_button.png), ![MUTE](images/mute_button.png)
    - Transport buttons can also be linked, but are disabled by default to prevent accidental linking. Enable them in the config via [TranspBtnLink](/olyrhc/nanometer/wiki/Config#TranspBtnLink).
    - ⚠️ It is **not recommended** for general use, as it can interfere with the normal operation of the script. Use this feature **at your own risk**!
 
-### Controller Link Mode
+### Controller link mode
 
 The nanometer script treats the Controller Link Mode controls as a dedicated mode. While Controller Link Mode mode is active, the Mixer, Channel Rack and Playlist controls are disabled.
 
