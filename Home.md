@@ -60,11 +60,11 @@ Installation of the script itself is done by copying (or drag & drop) the folder
 6. Ensure the device is **enabled (green indicator)**  
 ![](images/settings_enable.png)
 
-7. Press **Refresh device list**  
-8. Close the window
-
 If set correctly, your setup should look like this:  
 ![](images/settings_finished.png)
+
+7. Press **Refresh device list**  
+8. Close the window
 
 Play audio in FL Studio and confirm that the nanoKONTROL2 lights respond.
 
