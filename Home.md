@@ -282,7 +282,7 @@ The Channel Rack can be controlled in two different ways:
 
 Both control methods belong to **Channel Rack mode** and determine how the nanoKONTROL2 interacts with channels.
 
-Press the ![LEFT TRACK](images/track_buttons.png) button to toggle between:
+Press the left-arrow ![TRACK](images/track_buttons.png) button to toggle between:
 
 - **Selection-based Channel Rack control** (default)
 - **Rectangle-based Channel Rack control**
