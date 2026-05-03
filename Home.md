@@ -41,7 +41,7 @@ Installation of the script itself is done by copying (or drag & drop) the folder
 `%username%\Documents\Image-Line\FL Studio\Settings\Hardware\`
 
 • **macOS:**  
-`~/Library/Preferences/Image-Line/FL Studio/Settings/Hardware/`
+`~/Documents/Image-Line/FL Studio/Settings/Hardware/`
 
 ### Assigning the script in FL Studio
 
